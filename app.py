@@ -147,6 +147,10 @@ else:
     st.title(f"Hi, {display_name}.")
     st.write("What would you like to know about studying and living in Rijeka?")
 
+# The answers are shown here, above the sample questions, so that a student who
+# clicks a sample question sees the answer at once without scrolling down.
+answer_area = st.container()
+
 quick_questions = [
     (
         "🍲 Affordable food",
@@ -245,7 +249,8 @@ query = st.chat_input("Ask anything about studying and living in Rijeka")
 if st.session_state.get("suggested_query"):
     query = st.session_state.pop("suggested_query")
 
-if query and query.strip():
+new_answer = bool(query and query.strip())
+if new_answer:
     query = query.strip()
     decision, results, unknown = retriever.decide(query, method, thresholds[method], k=3)
     best, score = results[0]
@@ -276,39 +281,68 @@ if query and query.strip():
               passage_id=best["id"], passage_title=best["title"], score="overview" if score != score else f"{score:.3f}",
               unknown_words=" ".join(unknown))
 
-if st.session_state.history:
-    st.markdown("### Your conversation")
-    for index, message in enumerate(st.session_state.history):
-        with st.chat_message(message["role"], avatar="🎓" if message["role"] == "assistant" else None):
-            if message["role"] == "user":
-                st.write(message["content"])
-                continue
-            if message.get("entry"):
-                if message.get("unknown"):
-                    words = ", ".join(f"\"{word}\"" for word in message["unknown"])
-                    st.warning(
-                        f"I'm not sure this answers your question. My guide has no information "
-                        f"about {words}. This is the closest passage I found:",
-                        icon="🤔",
-                    )
-                show_entry(message["entry"], sources)
-                if show_more and message.get("alternatives"):
-                    with st.expander("Explore other relevant passages"):
-                        for alternative, _score in message["alternatives"]:
-                            with st.container(border=True):
-                                show_entry(alternative, sources)
-            else:
-                st.info(message["content"])
+def render_message(index, message):
+    with st.chat_message(message["role"], avatar="🎓" if message["role"] == "assistant" else None):
+        if message["role"] == "user":
+            st.write(message["content"])
+            return
+        if message.get("entry"):
+            if message.get("unknown"):
+                words = ", ".join(f"\"{word}\"" for word in message["unknown"])
+                st.warning(
+                    f"I'm not sure this answers your question. My guide has no information "
+                    f"about {words}. This is the closest passage I found:",
+                    icon="🤔",
+                )
+            show_entry(message["entry"], sources)
+            if show_more and message.get("alternatives"):
+                with st.expander("Explore other relevant passages"):
+                    for alternative, _score in message["alternatives"]:
+                        with st.container(border=True):
+                            show_entry(alternative, sources)
+        else:
+            st.info(message["content"])
+        if "feedback" in message:
+            st.caption("Thanks for your feedback!")
+        else:
+            left, right, _ = st.columns([1, 1, 6])
+            if left.button("👍", key=f"up_{index}", help="This answered my question"):
+                message["feedback"] = "helpful"
+            if right.button("👎", key=f"down_{index}", help="This did not answer my question"):
+                message["feedback"] = "not helpful"
             if "feedback" in message:
-                st.caption("Thanks for your feedback!")
-            else:
-                left, right, _ = st.columns([1, 1, 6])
-                if left.button("👍", key=f"up_{index}", help="This answered my question"):
-                    message["feedback"] = "helpful"
-                if right.button("👎", key=f"down_{index}", help="This did not answer my question"):
-                    message["feedback"] = "not helpful"
-                if "feedback" in message:
-                    log_event(turn=message.get("turn", ""), event="feedback", method=method,
-                              question=st.session_state.history[index - 1]["content"],
-                              feedback=message["feedback"])
-                    st.rerun()
+                log_event(turn=message.get("turn", ""), event="feedback", method=method,
+                          question=st.session_state.history[index - 1]["content"],
+                          feedback=message["feedback"])
+                st.rerun()
+
+
+history = st.session_state.history
+if history:
+    with answer_area:
+        # The newest question and answer come first; older ones are folded away.
+        st.markdown('<div id="latest-answer" style="scroll-margin-top: 80px"></div>', unsafe_allow_html=True)
+        st.markdown("#### Latest answer")
+        last_user = max(i for i, m in enumerate(history) if m["role"] == "user")
+        for index in range(last_user, len(history)):
+            render_message(index, history[index])
+        if last_user > 0:
+            with st.expander(f"Earlier questions ({last_user // 2})"):
+                for index in range(last_user):
+                    render_message(index, history[index])
+        st.divider()
+
+if new_answer:
+    # Scroll the page back to the latest answer (plain JavaScript, no extra package).
+    # The turn number makes the script different each time, so the browser runs it again.
+    script = (f"<script>/* turn {len(history)} */"
+              "const go = () => { for (const doc of [document, window.parent.document]) {"
+              "  const target = doc && doc.getElementById('latest-answer');"
+              "  if (target) { target.scrollIntoView({block: 'start'}); return; } } };"
+              "[100, 400, 900, 1500].forEach(ms => setTimeout(go, ms));</script>")
+    # A new iframe is loaded for every new answer, so the script runs each time.
+    if hasattr(st, "iframe"):
+        st.iframe(script, height=1)  # newer Streamlit versions
+    else:
+        import streamlit.components.v1 as components  # older Streamlit versions
+        components.html(script, height=0)

@@ -1,18 +1,90 @@
-# Erasmus Helper — Rijeka
+<div align="center">
 
-A small, source-grounded chatbot for incoming exchange students at the University of Rijeka. It retrieves short passages summarised from university, student-centre, city and transport sources and displays the source links with each answer. It does not generate answers with a language model.
+# 🎓 Erasmus Helper — Rijeka
+
+**A friendly, source-linked chatbot for exchange students at the University of Rijeka.**
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-web%20app-FF4B4B?logo=streamlit&logoColor=white)
+![No LLM](https://img.shields.io/badge/answers-retrieval%20only%2C%20no%20LLM-2E7D32)
+![No API key](https://img.shields.io/badge/API%20key-not%20needed-555555)
+![Knowledge base](https://img.shields.io/badge/knowledge%20base-75%20passages%20%C2%B7%2025%20sources-F08A24)
+
+<img src="docs/figures/demo.gif" alt="Clicking a sample question and getting the answer at the top of the page" width="820">
+
+*Click a question, get a short answer with its official source.*
+
+</div>
+
+---
+
+## 💡 Why I built this
+
+When I arrived in Rijeka as an Erasmus student, I had many small questions: Where do I register my address? How do I get a bus pass? Where can I eat cheaply? The answers existed, but they were spread over long PDFs and many websites. Erasmus Helper puts them in one place. It does **not** invent answers: it finds the best matching passage from official university, student-centre, city and transport sources and always shows the link, so you can check it yourself.
+
+## 📸 What it looks like
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/figures/screen_home.png" alt="Start screen"><br><b>Start screen.</b> Quick-start cards and 33 sample questions.</td>
+    <td width="50%"><img src="docs/figures/screen_answer_overview.png" alt="Answer about where Rijeka is"><br><b>A clear answer.</b> The newest answer is always at the top, with its source.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/figures/screen_answer_bus.png" alt="Answer with a caution note"><br><b>Honest about conflicts.</b> When official sources disagree, a caution note says so.</td>
+    <td><img src="docs/figures/screen_warning.png" alt="Answer with a warning"><br><b>Careful when unsure.</b> Unknown words (here "password") trigger a warning.</td>
+  </tr>
+  <tr>
+    <td><img src="docs/figures/screen_refusal.png" alt="Refusal of an off-topic question"><br><b>Says "I don't know".</b> Off-topic questions are refused instead of guessed.</td>
+    <td><img src="docs/figures/screen_welcome.png" alt="Welcome screen"><br><b>Welcome.</b> An optional first name; nothing else is asked.</td>
+  </tr>
+</table>
+
+## 🚀 Try it in one minute (Windows)
+
+1. Install [Python 3.10 or newer](https://www.python.org/downloads/) and tick **"Add Python to PATH"**.
+2. Download this repository (green **Code** button → **Download ZIP**) and unzip it.
+3. Double-click **`start_chatbot.bat`**. The chatbot opens in your browser.
+
+Prefer the terminal? Run `py -m pip install -r requirements.txt` and then `py -m streamlit run app.py` (on macOS or Linux use `python3`).
+
+## ⚙️ How it works
+
+<img src="docs/figures/fig1_architecture.png" alt="Architecture of the Erasmus Helper" width="820">
+
+| The chatbot... | When |
+|---|---|
+| ✅ **answers** with the passage and its source | the best match is strong enough (or every topic word of a short question is in the passage) |
+| 🤔 **warns** and shows the closest passage | the question has words that never appear in the knowledge base |
+| 🙅 **refuses** and points to the International Mobility Office | nothing in the knowledge base matches well |
+
+Three search methods are written in plain Python, with no compiled libraries: **BM25**, **TF-IDF** on words and **TF-IDF on character n-grams**. You can switch between them in the sidebar.
+
+## 📊 Results at a glance
+
+On 30 held-out questions that were frozen before the final changes (first run):
+
+| Method | Correct passage first | Correct passage in top 3 | Off-topic questions answered with confidence |
+|---|---|---|---|
+| TF-IDF | 28/30 | 30/30 | 0/16 |
+| **BM25** | **29/30** | **30/30** | **0/16** |
+| Character n-grams | 28/30 | 30/30 | 0/16 |
+
+The full evaluation, including what still fails, is in the seminar paper in [`docs/`](docs/) and in the sections below.
+
+---
 
 ## Features
 
 - Works locally after installation; no API key or account is required.
 - Offers a Streamlit chat interface and a simple command-line interface.
-- Provides quick-start cards plus 29 clickable sample questions grouped by topic, conversation controls, and visible source-conflict notes in the web interface.
+- Provides quick-start cards plus 33 clickable sample questions grouped by topic, conversation controls, and visible source-conflict notes in the web interface.
 - Opens with an optional name prompt; the name is used only to personalize the current chat session.
 - Includes three retrieval methods implemented in plain Python: BM25, TF-IDF on words, and TF-IDF on character n-grams (parts of words).
 - Shows a warning instead of a confident answer when the question contains words that never appear in the knowledge base.
 - Has 👍/👎 buttons and saves every question, answer decision and feedback to `feedback_log.csv` for user testing.
 - Refuses questions when the best match falls below the selected method's threshold, unless every topic word of a short question appears in the best passage.
 - Answers questions that only name the city ("Where is Rijeka?", "Tell me about Rijeka") with a short city overview.
+- Shows the newest answer at the top of the page and scrolls to it, so you never have to search for the answer.
 - Includes a reproducible evaluation set and script for comparing retrieval quality.
 
 ## Run the web app
@@ -56,7 +128,7 @@ The saved `results.json` belongs to the final version (75 passages, 78 answerabl
 |---|---|
 | `app.py` | Streamlit chat interface |
 | `chat.py` | Terminal chat interface |
-| `retriever.py` | Plain-Python BM25 and TF-IDF retrieval |
+| `retriever.py` | Plain-Python BM25, TF-IDF and character n-gram retrieval |
 | `kb.json` | Knowledge base and official source links |
 | `tests.json` | Development set: 78 answerable and 16 out-of-scope questions |
 | `tests_heldout.json` | Held-out set: 30 answerable and 16 out-of-scope questions |
@@ -103,10 +175,6 @@ For testers in other places, the app can be put online for free with Streamlit C
 - The summaries and source documents can become outdated. Check the linked official source for current rules, prices, and deadlines.
 - The chatbot is currently English-only and does not cover every faculty-specific question.
 
-## Quick start on Windows
+## 📄 Documents
 
-Double-click `start_chatbot.bat`. It installs Streamlit (first time only) and opens the chatbot in the browser. Testers find simple instructions in `HOW_TO_RUN.txt`.
-
-## Documents
-
-The seminar paper and the figures are in the `docs` folder.
+The seminar paper and all figures are in the [`docs`](docs/) folder. Testers can find simple instructions in [`HOW_TO_RUN.txt`](HOW_TO_RUN.txt).
