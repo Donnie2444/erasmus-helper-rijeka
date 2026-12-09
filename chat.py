@@ -30,15 +30,17 @@ def main():
             break
         if query.lower() in {"quit", "exit", ""}:
             break
-        decision, results, unknown = retriever.decide(query, METHOD, threshold, k=1)
+        decision, results, unknown = retriever.decide(query, METHOD, threshold, k=3)
         entry = results[0][0]
         if decision == "refuse":
-            print("Bot: I could not find this in my sources. "
-                  "Please contact international@uniri.hr.\n")
+            print("Bot: Sorry, I don't have a reliable answer to this question, so I won't guess.")
+            print("     Did you mean one of these topics? "
+                  + " | ".join(e["title"] for e, _score in results))
+            print("     You can also ask with other words, or e-mail international@uniri.hr.\n")
             continue
         if decision == "warning":
-            print("Bot: I'm not sure this answers your question. My guide has no information about "
-                  + ", ".join(unknown) + ". This is the closest passage I found:")
+            print("Bot: This may not answer your question. My guide has nothing about "
+                  + ", ".join(unknown) + ". Here is the closest passage I found:")
         print(f"Bot: {entry['title']}\n     {entry['text']}")
         print("     Source: " + "; ".join(sources[k]["url"] for k in entry["sources"]) + "\n")
 

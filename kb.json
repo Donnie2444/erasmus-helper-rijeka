@@ -448,7 +448,8 @@
         "monthly expenses",
         "how much money",
         "prices"
-      ]
+      ],
+      "intent": "cost"
     },
     {
       "id": "kb21",
@@ -580,7 +581,8 @@
         "how to get to Rijeka",
         "get to Rijeka",
         "how far from Zagreb"
-      ]
+      ],
+      "intent": "travel"
     },
     {
       "id": "kb29",

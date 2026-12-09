@@ -249,8 +249,21 @@ query = st.chat_input("Ask anything about studying and living in Rijeka")
 if st.session_state.get("suggested_query"):
     query = st.session_state.pop("suggested_query")
 
-new_answer = bool(query and query.strip())
-if new_answer:
+entries_by_id = {entry["id"]: entry for entry in entries}
+
+# A click on one of the suggested topics under a "not sure" answer shows that passage.
+picked_id = st.session_state.pop("picked_suggestion", None)
+if picked_id in entries_by_id and not (query and query.strip()):
+    picked = entries_by_id[picked_id]
+    turn = len(st.session_state.history) // 2 + 1
+    st.session_state.history.append({"role": "user", "content": f"Show me: {picked['title']}"})
+    st.session_state.history.append({"role": "assistant", "turn": turn, "entry": picked,
+                                     "unknown": [], "alternatives": []})
+    log_event(turn=turn, event="suggestion", method=method, question=f"Show me: {picked['title']}",
+              decision="suggestion", passage_id=picked["id"], passage_title=picked["title"])
+
+new_answer = bool(query and query.strip()) or picked_id in entries_by_id
+if query and query.strip():
     query = query.strip()
     decision, results, unknown = retriever.decide(query, method, thresholds[method], k=3)
     best, score = results[0]
@@ -262,12 +275,12 @@ if new_answer:
             "role": "assistant",
             "turn": turn,
             "content": (
-                "I couldn't find a reliable match in my Rijeka guide. Try asking another way, "
-                "or check the University of Rijeka sources and contact the International "
-                "Mobility Office at international@uniri.hr for university-specific questions."
+                "**Sorry, I don't have a reliable answer to this question,** so I won't guess. "
+                "My guide only covers studying and living in Rijeka."
             ),
             "entry": None,
             "alternatives": [],
+            "suggestions": [entry["id"] for entry, _score in results[:3]],
         })
     else:
         st.session_state.history.append({
@@ -276,9 +289,10 @@ if new_answer:
             "entry": best,
             "unknown": unknown,
             "alternatives": results[1:],
+            "suggestions": [entry["id"] for entry, _score in results[1:3]] if unknown else [],
         })
     log_event(turn=turn, event="question", method=method, question=query, decision=decision,
-              passage_id=best["id"], passage_title=best["title"], score="overview" if score != score else f"{score:.3f}",
+              passage_id=best["id"], passage_title=best["title"], score="rule" if score != score else f"{score:.3f}",
               unknown_words=" ".join(unknown))
 
 def render_message(index, message):
@@ -290,8 +304,8 @@ def render_message(index, message):
             if message.get("unknown"):
                 words = ", ".join(f"\"{word}\"" for word in message["unknown"])
                 st.warning(
-                    f"I'm not sure this answers your question. My guide has no information "
-                    f"about {words}. This is the closest passage I found:",
+                    f"**This may not answer your question.** My guide has nothing about {words}. "
+                    f"Here is the closest passage I found:",
                     icon="🤔",
                 )
             show_entry(message["entry"], sources)
@@ -301,7 +315,20 @@ def render_message(index, message):
                         with st.container(border=True):
                             show_entry(alternative, sources)
         else:
-            st.info(message["content"])
+            st.info(message["content"], icon="🙁")
+        if message.get("suggestions"):
+            st.markdown("**Did you mean one of these topics?**" if not message.get("entry")
+                        else "**Other topics that might help:**")
+            columns = st.columns(len(message["suggestions"]))
+            for number, (column, entry_id) in enumerate(zip(columns, message["suggestions"])):
+                if entry_id in entries_by_id and column.button(
+                        entries_by_id[entry_id]["title"], key=f"suggest_{index}_{number}",
+                        use_container_width=True):
+                    st.session_state["picked_suggestion"] = entry_id
+                    st.rerun()
+            if not message.get("entry"):
+                st.caption("You can also ask with other words, or e-mail the International "
+                           "Mobility Office at international@uniri.hr.")
         if "feedback" in message:
             st.caption("Thanks for your feedback!")
         else:

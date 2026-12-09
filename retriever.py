@@ -74,6 +74,18 @@ GENERIC_WORDS = set(
 CITY_WORDS = {"rijeka", "croatia", "croatian", "city"}
 OVERVIEW_TRIGGERS = {"where", "about", "what"}
 
+# Two more short city questions that the search methods missed in the pilot
+# test: "How do I get to Rijeka?" and "How expensive is it to live here?".
+# Their important words ("get", "expensive") are so common that they are
+# ignored, and "Rijeka" appears in most passages. A question made only of city
+# words, the filler words below and one of these trigger words gets the
+# passage marked with the matching "intent" in kb.json.
+CITY_FILLER = {"live", "living", "life", "here", "stay", "staying"}
+CITY_INTENTS = {
+    "travel": {"get", "reach", "arrive", "travel", "come", "go"},
+    "cost": {"expensive", "cheap", "cost", "costs", "afford", "affordable", "pricey"},
+}
+
 
 def char_ngrams(text, low=3, high=5):
     """Character n-grams inside each word, with a space marking the word edges."""
@@ -224,6 +236,16 @@ class Retriever:
         tokens = tokenize(query)
         return bool(tokens) and set(tokens) <= CITY_WORDS and bool(raw & OVERVIEW_TRIGGERS)
 
+    def city_intent(self, query):
+        """Return "travel" or "cost" for a short city question, otherwise None."""
+        raw = set(re.findall(r"[a-z0-9]+", strip_accents(query.lower())))
+        rest = set(tokenize(query)) - CITY_WORDS - {light_stem(w) for w in CITY_FILLER}
+        for intent, triggers in CITY_INTENTS.items():
+            stems = {light_stem(w) for w in triggers}
+            if raw & triggers and rest <= stems | triggers:
+                return intent
+        return None
+
     def full_match(self, query, index):
         """True if every topic word of the question appears in passage `index`."""
         words = self.content_words(query)
@@ -234,7 +256,9 @@ class Retriever:
 
         decision is "answer", "warning" or "refuse"; results are the top k
         (entry, score) pairs, with the shown passage first.
-          1. A question that only names the city gets the overview passage.
+          1. A question that only names the city gets the overview passage, and
+             a short city question about travel or cost gets the passage
+             marked with that intent.
           2. Score >= threshold: answer, or warning if the question has words
              that never appear in the knowledge base.
           3. Score < threshold: a short question can still be answered if it
@@ -248,6 +272,12 @@ class Retriever:
             if overview:
                 rest = [r for r in results if r[0]["id"] != overview[0]["id"]]
                 return "answer", [(overview[0], float("nan"))] + rest[:k - 1], unknown
+        intent = self.city_intent(query)
+        if intent:
+            marked = [e for e in self.entries if e.get("intent") == intent]
+            if marked:
+                rest = [r for r in results if r[0]["id"] != marked[0]["id"]]
+                return "answer", [(marked[0], float("nan"))] + rest[:k - 1], unknown
         best, score = results[0]
         if score >= threshold:
             return ("warning" if unknown else "answer"), results, unknown

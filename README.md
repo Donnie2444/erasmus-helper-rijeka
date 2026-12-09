@@ -31,10 +31,10 @@ When I arrived in Rijeka as an Erasmus student, I had many small questions: Wher
   </tr>
   <tr>
     <td><img src="docs/figures/screen_answer_bus.png" alt="Answer with a caution note"><br><b>Honest about conflicts.</b> When official sources disagree, a caution note says so.</td>
-    <td><img src="docs/figures/screen_warning.png" alt="Answer with a warning"><br><b>Careful when unsure.</b> Unknown words (here "password") trigger a warning.</td>
+    <td><img src="docs/figures/screen_warning.png" alt="Answer with a warning"><br><b>Careful when unsure.</b> Unknown words (here "password") trigger a warning, with other topics to click.</td>
   </tr>
   <tr>
-    <td><img src="docs/figures/screen_refusal.png" alt="Refusal of an off-topic question"><br><b>Says "I don't know".</b> Off-topic questions are refused instead of guessed.</td>
+    <td><img src="docs/figures/screen_refusal.png" alt="Refusal of an off-topic question"><br><b>Says "I don't know".</b> Off-topic questions are refused instead of guessed, with the closest topics as buttons.</td>
     <td><img src="docs/figures/screen_welcome.png" alt="Welcome screen"><br><b>Welcome.</b> An optional first name; nothing else is asked.</td>
   </tr>
 </table>
@@ -68,6 +68,18 @@ On 30 held-out questions that were frozen before the final changes (first run):
 | TF-IDF | 28/30 | 30/30 | 0/16 |
 | **BM25** | **29/30** | **30/30** | **0/16** |
 | Character n-grams | 28/30 | 30/30 | 0/16 |
+
+### Pilot test with six students
+
+Six students (3 Erasmus, 2 local, 1 other international) tried the chatbot and filled in an anonymous form. All six gave consent.
+
+<p align="center"><img src="docs/figures/fig6_ratings.png" width="640" alt="Mean ratings from the pilot test"></p>
+
+All six fully trusted the answers because they show the official source. The "not sure" message was the weakest point (3.5 of 5). For the open questions the testers had a printed list of example answers, so those answers are not independent.
+
+After the pilot I made the "not sure" message clearer, added clickable topic suggestions, and made short questions such as "How do I get to Rijeka?" and "Is Rijeka expensive?" find the right passage. The held-out results did not change.
+
+**Tried the chatbot? Please leave feedback:** [anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdgFRZOhyJs2mDYsgUMjmmrLOcQr1sx7Xehui9F8FJEHXHVWg/viewform)
 
 The full evaluation, including what still fails, is in the seminar paper in [`docs/`](docs/) and in the sections below.
 
@@ -144,7 +156,7 @@ The saved `results.json` belongs to the final version (75 passages, 78 answerabl
 
 ## How answers are selected
 
-The retriever normalizes the question and knowledge-base passages (title, text and a short keyword list of synonyms for each passage), ranks passages with the selected method, and returns the highest-ranked match. A question that only names the city gets the overview passage. If the score is below the method's threshold and the question is short, the chatbot still answers when every topic word of the question is in the best passage and none of its words is unknown. Otherwise, if the score is below the threshold, the chatbot asks the student to contact the International Mobility Office. If the score is high enough but the question contains words that never appear in the knowledge base (for example "password"), it shows the closest passage with a warning. Otherwise, it shows the passage and its official source. Related passages can also be opened for comparison.
+The retriever normalizes the question and knowledge-base passages (title, text and a short keyword list of synonyms for each passage), ranks passages with the selected method, and returns the highest-ranked match. A question that only names the city gets the overview passage. A short city question about travel or cost ("How do I get to Rijeka?", "Is Rijeka expensive?") gets the passage marked with that `intent` in `kb.json` (added after the pilot test). If the score is below the method's threshold and the question is short, the chatbot still answers when every topic word of the question is in the best passage and none of its words is unknown. Otherwise, if the score is below the threshold, the chatbot says it has no reliable answer, offers the three closest topics as buttons, and gives the International Mobility Office e-mail. If the score is high enough but the question contains words that never appear in the knowledge base (for example "password"), it shows the closest passage with a warning and two other topics as buttons. Otherwise, it shows the passage and its official source. Related passages can also be opened for comparison.
 
 The knowledge base contains 75 short summaries from University of Rijeka and Student Centre Rijeka resources, city and tourism pages, and transport providers. The summaries are not university-approved. Some official resources contain conflicting details, including address-registration deadlines, the OIB office address, and student bus prices and requirements; the chatbot flags those conflicts and directs students to confirm current requirements with the relevant office. Newly added source links display when the page was checked.
 
