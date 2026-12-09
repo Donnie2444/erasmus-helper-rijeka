@@ -1,5 +1,6 @@
 """Streamlit interface for the source-grounded Erasmus Helper."""
 import csv
+import html
 import json
 import os
 import uuid
@@ -34,29 +35,87 @@ def get_thresholds():
     return defaults
 
 
-def source_markdown(entry, sources):
+ACCENT = "#E8590C"
+
+STYLE = """
+<style>
+.block-container {padding-top: 2.2rem; max-width: 860px;}
+.eh-hero {background: linear-gradient(135deg, #FFF4EC 0%, #FFFFFF 60%, #EEF4FF 100%);
+  border: 1px solid #F3D9C6; border-radius: 18px; padding: 1.6rem 1.8rem 1.3rem; margin-bottom: 1.1rem;}
+.eh-kicker {color: #E8590C; font-weight: 700; letter-spacing: .08em; font-size: .78rem; text-transform: uppercase;}
+.eh-hero h1 {font-size: 2.1rem; line-height: 1.15; margin: .35rem 0 .5rem; padding: 0;}
+.eh-hero p {color: #4A4F57; font-size: 1.02rem; margin: 0 0 .9rem;}
+.eh-chips {display: flex; flex-wrap: wrap; gap: .45rem;}
+.eh-chip {background: #FFFFFF; border: 1px solid #E6E8EC; border-radius: 999px; padding: .25rem .7rem;
+  font-size: .82rem; color: #3A3F47; white-space: nowrap;}
+.eh-section {font-weight: 700; font-size: 1.05rem; margin: .6rem 0 .4rem;}
+.eh-tile {font-size: 1.6rem; line-height: 1;}
+.eh-tile-title {font-weight: 700; margin: .35rem 0 .15rem;}
+.eh-tile-text {color: #6B7079; font-size: .86rem; min-height: 2.6em;}
+.eh-card {border: 1px solid #E6E8EC; border-left: 5px solid #2F9E44; border-radius: 12px;
+  padding: .9rem 1.1rem .8rem; background: #FFFFFF; margin: .2rem 0 .5rem;}
+.eh-card.warn {border-left-color: #F08C00;}
+.eh-card.alt {border-left-color: #ADB5BD;}
+.eh-card h4 {margin: .35rem 0 .35rem; padding: 0; font-size: 1.15rem;}
+.eh-card p {margin: 0 0 .55rem; color: #2B2F36; line-height: 1.55;}
+.eh-badges {display: flex; flex-wrap: wrap; gap: .4rem; align-items: center;}
+.eh-badge {font-size: .74rem; font-weight: 600; border-radius: 999px; padding: .12rem .6rem;}
+.eh-ok {background: #EBFBEE; color: #2B8A3E;}
+.eh-maybe {background: #FFF4E6; color: #D9480F;}
+.eh-topic {background: #F1F3F5; color: #495057; text-transform: capitalize;}
+.eh-caution {background: #FFF9DB; border: 1px solid #FFE066; border-radius: 8px; padding: .5rem .7rem;
+  font-size: .9rem; color: #5C4A00; margin: 0 0 .6rem;}
+.eh-source {font-size: .88rem; color: #495057; border-top: 1px dashed #DEE2E6; padding-top: .5rem;}
+.eh-source a {color: #1C7ED6; text-decoration: none; font-weight: 600;}
+.eh-checked {color: #868E96; font-size: .8rem;}
+.eh-notsure {border: 1px solid #D0EBFF; background: #F3F9FF; border-radius: 12px; padding: .85rem 1.1rem;
+  color: #1C3D5A; margin-bottom: .5rem;}
+.eh-footer {color: #868E96; font-size: .8rem; text-align: center; margin-top: 2rem;}
+@media (max-width: 640px) {
+  .block-container {padding-top: 1rem;}
+  .eh-hero {padding: 1.1rem 1.1rem 1rem;}
+  .eh-hero h1 {font-size: 1.6rem;}
+}
+</style>
+"""
+
+
+def put_html(markup):
+    """Show trusted HTML built by this app (all knowledge-base text is escaped)."""
+    st.markdown(markup, unsafe_allow_html=True)
+
+
+def source_html(entry, sources):
     source_ids = [source_id for source_id in entry.get("sources", []) if source_id in sources]
-    links = [
-        f"[{sources[source_id]['name']}]({sources[source_id]['url']})"
-        for source_id in source_ids
-    ]
-    if links:
-        st.markdown("**Official source:** " + " · ".join(links))
-        checked_dates = sorted({
-            sources[source_id]["checked_on"]
-            for source_id in source_ids
-            if sources[source_id].get("checked_on")
-        })
-        if checked_dates:
-            st.caption("Source pages checked: " + ", ".join(checked_dates))
+    if not source_ids:
+        return ""
+    links = " · ".join(
+        f'<a href="{html.escape(sources[s]["url"], quote=True)}" target="_blank">'
+        f'{html.escape(sources[s]["name"])}</a>'
+        for s in source_ids
+    )
+    checked = sorted({sources[s]["checked_on"] for s in source_ids if sources[s].get("checked_on")})
+    checked_html = (f' <span class="eh-checked">· page checked {html.escape(", ".join(checked))}</span>'
+                    if checked else "")
+    return f'<div class="eh-source">🔗 Official source: {links}{checked_html}</div>'
 
 
-def show_entry(entry, sources):
-    st.markdown(f"#### {entry['title']}")
-    st.write(entry["text"])
-    if entry.get("caution"):
-        st.warning(entry["caution"], icon="⚠️")
-    source_markdown(entry, sources)
+def show_entry(entry, sources, kind="ok"):
+    """Show one passage as a card. kind: ok (answer), warn (may not fit) or alt (other passage)."""
+    badge = {
+        "ok": '<span class="eh-badge eh-ok">✓ Answer from an official source</span>',
+        "warn": '<span class="eh-badge eh-maybe">Closest passage, may not fit</span>',
+        "alt": "",
+    }[kind]
+    topic = f'<span class="eh-badge eh-topic">{html.escape(entry.get("topic", ""))}</span>'
+    caution = (f'<div class="eh-caution">⚠️ {html.escape(entry["caution"])}</div>'
+               if entry.get("caution") else "")
+    css = {"ok": "eh-card", "warn": "eh-card warn", "alt": "eh-card alt"}[kind]
+    put_html(
+        f'<div class="{css}"><div class="eh-badges">{badge}{topic}</div>'
+        f'<h4>{html.escape(entry["title"])}</h4><p>{html.escape(entry["text"])}</p>'
+        f'{caution}{source_html(entry, sources)}</div>'
+    )
 
 
 LOG_PATH = os.path.join(HERE, "feedback_log.csv")
@@ -86,28 +145,32 @@ thresholds = get_thresholds()
 if "history" not in st.session_state:
     st.session_state.history = []
 
+put_html(STYLE)
+
 if "display_name" not in st.session_state:
-    st.caption("ERASMUS HELPER · RIJEKA")
-    with st.container(border=True):
-        st.markdown("##### YOUR UNIVERSITY OF RIJEKA GUIDE")
-        st.title("A little help settling in.")
-        st.write(
-            "Get clear, source-linked answers about your exchange, from finding a dorm "
-            "to registering your residence."
+    put_html(
+        '<div class="eh-hero"><div class="eh-kicker">University of Rijeka · Erasmus Helper</div>'
+        '<h1>A little help settling in.</h1>'
+        '<p>Clear, source-linked answers about your exchange, from finding a dorm '
+        'to registering your address.</p>'
+        '<div class="eh-chips"><span class="eh-chip">📚 75 passages from official sources</span>'
+        '<span class="eh-chip">🔗 Every answer shows its source</span>'
+        '<span class="eh-chip">🛡️ It says so when it is not sure</span></div></div>'
+    )
+    with st.form("welcome_form", border=True):
+        entered_name = st.text_input(
+            "What should I call you?",
+            placeholder="Your first name or nickname",
+            max_chars=40,
         )
-        with st.form("welcome_form"):
-            entered_name = st.text_input(
-                "What should I call you?",
-                placeholder="Your first name or nickname",
-                max_chars=40,
-            )
-            st.caption("Optional. Your name is used only to personalize this chat session.")
-            start_chat = st.form_submit_button(
-                "Start chatting",
-                type="primary",
-                use_container_width=True,
-            )
-    st.caption("Answers use university, student-centre, city and transport sources. No account or API key needed.")
+        st.caption("Optional. Your name is used only in this chat and is never saved.")
+        start_chat = st.form_submit_button(
+            "Start chatting",
+            type="primary",
+            use_container_width=True,
+        )
+    put_html('<div class="eh-footer">No account, no API key, no AI-generated text: '
+             'every answer is a passage from an official document.</div>')
     if start_chat:
         st.session_state.display_name = entered_name.strip() or "there"
         st.rerun()
@@ -127,7 +190,11 @@ with st.sidebar:
         )
         show_more = st.checkbox("Show other relevant passages", value=True)
     st.divider()
-    st.caption("Answers use official university, student-centre, city and transport sources. Check linked pages for current details.")
+    st.markdown("**How it works**")
+    st.caption("1. You ask a question in your own words.  \n"
+               "2. The chatbot finds the best matching passage from official documents.  \n"
+               "3. It shows the passage with its source, or says honestly that it is not sure.")
+    st.caption("Need a person? E-mail the International Mobility Office: international@uniri.hr")
     if st.session_state.history and st.button("Clear conversation", use_container_width=True):
         st.session_state.history = []
         st.rerun()
@@ -140,47 +207,45 @@ with st.sidebar:
         st.session_state.pop("display_name", None)
         st.rerun()
 
-st.caption("ERASMUS HELPER · RIJEKA")
-if st.session_state.history:
-    st.title("Your conversation")
-else:
-    st.title(f"Hi, {display_name}.")
-    st.write("What would you like to know about studying and living in Rijeka?")
+if not st.session_state.history:
+    put_html(
+        f'<div class="eh-hero"><div class="eh-kicker">Erasmus Helper · Rijeka</div>'
+        f'<h1>Hi, {html.escape(display_name)}! 👋</h1>'
+        f'<p>Ask me anything about studying and living in Rijeka, or start with a topic below.</p>'
+        f'<div class="eh-chips"><span class="eh-chip">🏛️ University</span>'
+        f'<span class="eh-chip">🏠 Housing</span><span class="eh-chip">🪪 Documents</span>'
+        f'<span class="eh-chip">🚌 Transport</span><span class="eh-chip">🍲 Food</span>'
+        f'<span class="eh-chip">🌊 Free time</span></div></div>'
+    )
 
-# The answers are shown here, above the sample questions, so that a student who
-# clicks a sample question sees the answer at once without scrolling down.
+# The answers are shown here, above the topics and sample questions, so that a student
+# who clicks a topic or a sample question sees the answer at once without scrolling.
 answer_area = st.container()
 
-quick_questions = [
-    (
-        "🍲 Affordable food",
-        "Student meals, canteens and local options.",
-        "Where can I find affordable meals in Rijeka?",
-        "Find affordable meals",
-    ),
-    (
-        "🌆 Explore the city",
-        "Places to visit, beaches and day trips.",
-        "What sights can I see in Rijeka city centre?",
-        "Explore Rijeka",
-    ),
-    (
-        "🎉 Student activities",
-        "Events, trips and ways to meet people.",
-        "How can I join student activities and meet people?",
-        "Find student activities",
-    ),
+topic_tiles = [
+    ("🏛️", "University", "Courses, calendar and the Learning Agreement.",
+     "How do I choose my courses?"),
+    ("🏠", "Housing", "Dorms, waiting lists and private rooms.",
+     "When can I apply for a student dormitory?"),
+    ("🪪", "Documents", "Residence permit, address registration, OIB.",
+     "What documents do I need for my residence permit?"),
+    ("🚌", "Getting around", "Bus passes, airport transfers and trains.",
+     "How do I get a student bus pass?"),
+    ("🍲", "Food", "Student canteens and affordable meals.",
+     "Where can I find affordable meals in Rijeka?"),
+    ("🌊", "Free time", "Sights, beaches, events and ESN trips.",
+     "Which beaches can I visit in Rijeka?"),
 ]
 
-if not st.session_state.history:
-    st.markdown("#### A few places to start")
-    cards = st.columns(3, border=True)
-    for index, (column, card) in enumerate(zip(cards, quick_questions)):
-        title, description, prompt, button_label = card
+put_html('<div class="eh-section">Popular topics</div>')
+for row in (topic_tiles[:3], topic_tiles[3:]):
+    columns = st.columns(3, border=True)
+    for column, (icon, title, description, prompt) in zip(columns, row):
         with column:
-            st.markdown(f"#### {title}")
-            st.caption(description)
-            if st.button(button_label, key=f"quick_question_{index}", use_container_width=True):
+            put_html(f'<div class="eh-tile">{icon}</div><div class="eh-tile-title">{title}</div>'
+                     f'<div class="eh-tile-text">{description}</div>')
+            if st.button(f"Ask about {title.lower()}", key=f"topic_{title}",
+                         use_container_width=True):
                 st.session_state["suggested_query"] = prompt
 
 question_groups = {
@@ -308,14 +373,15 @@ def render_message(index, message):
                     f"Here is the closest passage I found:",
                     icon="🤔",
                 )
-            show_entry(message["entry"], sources)
+            show_entry(message["entry"], sources, kind="warn" if message.get("unknown") else "ok")
             if show_more and message.get("alternatives"):
                 with st.expander("Explore other relevant passages"):
                     for alternative, _score in message["alternatives"]:
-                        with st.container(border=True):
-                            show_entry(alternative, sources)
+                        show_entry(alternative, sources, kind="alt")
         else:
-            st.info(message["content"], icon="🙁")
+            put_html('<div class="eh-notsure">🙁 <b>Sorry, I don\'t have a reliable answer to this '
+                     'question,</b> so I won\'t guess. My guide only covers studying and living '
+                     'in Rijeka.</div>')
         if message.get("suggestions"):
             st.markdown("**Did you mean one of these topics?**" if not message.get("entry")
                         else "**Other topics that might help:**")
@@ -373,3 +439,7 @@ if new_answer:
     else:
         import streamlit.components.v1 as components  # older Streamlit versions
         components.html(script, height=0)
+
+put_html('<div class="eh-footer">Erasmus Helper · a student project at FIDIT, University of Rijeka · '
+         'Answers are passages from official documents; always check the linked source for '
+         'deadlines and prices.</div>')

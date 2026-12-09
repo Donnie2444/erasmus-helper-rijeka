@@ -26,7 +26,7 @@ When I arrived in Rijeka as an Erasmus student, I had many small questions: Wher
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/figures/screen_home.png" alt="Start screen"><br><b>Start screen.</b> Quick-start cards and 33 sample questions.</td>
+    <td width="50%"><img src="docs/figures/screen_home.png" alt="Start screen"><br><b>Start screen.</b> Six topic cards, 33 sample questions and a short "how it works" guide.</td>
     <td width="50%"><img src="docs/figures/screen_answer_overview.png" alt="Answer about where Rijeka is"><br><b>A clear answer.</b> The newest answer is always at the top, with its source.</td>
   </tr>
   <tr>
