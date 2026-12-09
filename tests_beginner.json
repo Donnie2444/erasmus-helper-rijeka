@@ -1,0 +1,28 @@
+{
+  "note": "Beginner questions written on 8 Dec 2026 after a real user asked 'Where is Rijeka' and got a refusal. Written before kb75 was added. Not used to choose thresholds.",
+  "in_scope": [
+    {"q": "Where is Rijeka?", "gold": ["kb75"], "set": "beginner"},
+    {"q": "Where is Rijeka located in Croatia?", "gold": ["kb75"], "set": "beginner"},
+    {"q": "Which part of Croatia is Rijeka in?", "gold": ["kb75"], "set": "beginner"},
+    {"q": "Is Rijeka by the sea?", "gold": ["kb75"], "set": "beginner"},
+    {"q": "Tell me about Rijeka", "gold": ["kb75"], "set": "beginner"},
+    {"q": "How many people live in Rijeka?", "gold": ["kb75"], "set": "beginner"},
+    {"q": "How far is Rijeka from Zagreb?", "gold": ["kb28", "kb75"], "set": "beginner"},
+    {"q": "How do I get to Rijeka?", "gold": ["kb28"], "set": "beginner"},
+    {"q": "What is the weather like in Rijeka?", "gold": ["kb47"], "set": "beginner"},
+    {"q": "Is it cold in winter?", "gold": ["kb47"], "set": "beginner"},
+    {"q": "What language do people speak in Rijeka?", "gold": ["kb37"], "set": "beginner"},
+    {"q": "Do people speak English?", "gold": ["kb37"], "set": "beginner"},
+    {"q": "What currency do they use in Croatia?", "gold": ["kb34"], "set": "beginner"},
+    {"q": "Is Rijeka safe?", "gold": ["kb45"], "set": "beginner"},
+    {"q": "How expensive is it to live in Rijeka?", "gold": ["kb20"], "set": "beginner"}
+  ],
+  "out_of_scope": [
+    {"q": "Where is Split?", "set": "beginner"},
+    {"q": "What is the capital of Italy?", "set": "beginner"},
+    {"q": "What is the weather like in London?", "set": "beginner"},
+    {"q": "Who is the mayor of Rijeka?", "set": "beginner"},
+    {"q": "How do I get a visa for the USA?", "set": "beginner"},
+    {"q": "Is Zagreb safe at night?", "set": "beginner"}
+  ]
+}

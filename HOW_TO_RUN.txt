@@ -1,0 +1,20 @@
+ERASMUS HELPER - RIJEKA: HOW TO TEST IT (about 10 minutes)
+
+Thank you for helping me test my chatbot for my university project!
+
+1. Install Python (only if you don't have it): https://www.python.org/downloads/
+   During the installation, tick "Add python.exe to PATH".
+2. Unzip this folder.
+3. Double-click start_chatbot.bat. The first start takes a minute.
+   Your browser opens the chatbot. Keep the black window open.
+   (Mac or Linux: open a terminal in this folder and run
+    python3 -m pip install -r requirements.txt
+    python3 -m streamlit run app.py)
+4. Ask at least 5 questions in your own words, about things you really needed
+   or still need to know in Rijeka (housing, documents, buses, food, places...).
+5. After each answer, press thumbs up if it helped or thumbs down if it did not.
+6. Close the browser tab and the black window.
+7. Send me the file feedback_log.csv from this folder, and fill in the short form I sent you.
+
+The chatbot does not save your name. It only saves your questions,
+which answer it showed, and your thumbs up / thumbs down.

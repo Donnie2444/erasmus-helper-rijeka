@@ -1,0 +1,242 @@
+{
+  "tfidf": {
+    "n_in_scope": 44,
+    "n_out_of_scope": 8,
+    "top1": 0.8863636363636364,
+    "top3": 0.9545454545454546,
+    "mrr": 0.9173160173160173,
+    "threshold": 0.1608832668907315,
+    "test_half_in_scope_accepted": 0.7272727272727273,
+    "test_half_out_of_scope_rejected": 1.0,
+    "test_half_correct_answers": 0.6363636363636364,
+    "failures_top1": [
+      {
+        "q": "When does the winter semester start and end?",
+        "gold": [
+          "kb01"
+        ],
+        "top3": [
+          "kb07",
+          "kb05",
+          "kb01"
+        ],
+        "top1_score": 0.2411372785548187,
+        "rank": 3
+      },
+      {
+        "q": "Can I pick any course I like at the university?",
+        "gold": [
+          "kb02"
+        ],
+        "top3": [
+          "kb38",
+          "kb45",
+          "kb49"
+        ],
+        "top1_score": 0.06944280690820784,
+        "rank": 6
+      },
+      {
+        "q": "How do I apply for a room in a student dormitory?",
+        "gold": [
+          "kb16"
+        ],
+        "top3": [
+          "kb17",
+          "kb16",
+          "kb10"
+        ],
+        "top1_score": 0.31256716045472166,
+        "rank": 2
+      },
+      {
+        "q": "Can I pay by card or do I need cash?",
+        "gold": [
+          "kb34"
+        ],
+        "top3": [
+          "kb21",
+          "kb35",
+          "kb22"
+        ],
+        "top1_score": 0.25921364356641236,
+        "rank": 35
+      },
+      {
+        "q": "When is the Erasmus office open?",
+        "gold": [
+          "kb40"
+        ],
+        "top3": [
+          "kb32",
+          "kb33",
+          "kb40"
+        ],
+        "top1_score": 0.15982970892884074,
+        "rank": 3
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Who won the football World Cup in 2018?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      },
+      {
+        "q": "How do I cook sarma?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      },
+      {
+        "q": "Can you recommend a laptop for programming?",
+        "top1": "kb19",
+        "top1_score": 0.13192953085792158
+      },
+      {
+        "q": "What is the tuition fee for a master's degree in Zagreb?",
+        "top1": "kb28",
+        "top1_score": 0.13125109210263342
+      },
+      {
+        "q": "Which nightclub is best on Saturday night?",
+        "top1": "kb33",
+        "top1_score": 0.13691147447970436
+      },
+      {
+        "q": "How do I reset my Netflix password?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      },
+      {
+        "q": "What is the exam schedule for Database Systems at FIDIT?",
+        "top1": "kb43",
+        "top1_score": 0.13337249529723416
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      }
+    ]
+  },
+  "bm25": {
+    "n_in_scope": 44,
+    "n_out_of_scope": 8,
+    "top1": 0.8863636363636364,
+    "top3": 0.9318181818181818,
+    "mrr": 0.9186688311688311,
+    "threshold": 5.545913683932637,
+    "test_half_in_scope_accepted": 0.7727272727272727,
+    "test_half_out_of_scope_rejected": 1.0,
+    "test_half_correct_answers": 0.7272727272727273,
+    "failures_top1": [
+      {
+        "q": "When does the winter semester start and end?",
+        "gold": [
+          "kb01"
+        ],
+        "top3": [
+          "kb07",
+          "kb05",
+          "kb44"
+        ],
+        "top1_score": 9.834972938934014,
+        "rank": 4
+      },
+      {
+        "q": "Can I pick any course I like at the university?",
+        "gold": [
+          "kb02"
+        ],
+        "top3": [
+          "kb45",
+          "kb38",
+          "kb49"
+        ],
+        "top1_score": 3.216688339847566,
+        "rank": 7
+      },
+      {
+        "q": "How do I apply for a room in a student dormitory?",
+        "gold": [
+          "kb16"
+        ],
+        "top3": [
+          "kb17",
+          "kb16",
+          "kb09"
+        ],
+        "top1_score": 9.281949252291984,
+        "rank": 2
+      },
+      {
+        "q": "Can I pay by card or do I need cash?",
+        "gold": [
+          "kb34"
+        ],
+        "top3": [
+          "kb21",
+          "kb35",
+          "kb06"
+        ],
+        "top1_score": 3.887612199911014,
+        "rank": 35
+      },
+      {
+        "q": "When is the Erasmus office open?",
+        "gold": [
+          "kb40"
+        ],
+        "top3": [
+          "kb33",
+          "kb40",
+          "kb32"
+        ],
+        "top1_score": 5.007239854319835,
+        "rank": 2
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Who won the football World Cup in 2018?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      },
+      {
+        "q": "How do I cook sarma?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      },
+      {
+        "q": "Can you recommend a laptop for programming?",
+        "top1": "kb19",
+        "top1_score": 3.8623318775947477
+      },
+      {
+        "q": "What is the tuition fee for a master's degree in Zagreb?",
+        "top1": "kb28",
+        "top1_score": 4.457458506096937
+      },
+      {
+        "q": "Which nightclub is best on Saturday night?",
+        "top1": "kb33",
+        "top1_score": 5.172434850474885
+      },
+      {
+        "q": "How do I reset my Netflix password?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      },
+      {
+        "q": "What is the exam schedule for Database Systems at FIDIT?",
+        "top1": "kb43",
+        "top1_score": 5.23080850167104
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "top1": "kb01",
+        "top1_score": 0.0
+      }
+    ]
+  }
+}

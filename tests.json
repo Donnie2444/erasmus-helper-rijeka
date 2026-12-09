@@ -1,0 +1,628 @@
+{
+ "in_scope": [
+  {
+   "q": "When does the winter semester start and end?",
+   "gold": [
+    "kb01"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Can I pick any course I like at the university?",
+   "gold": [
+    "kb02"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Who is the Erasmus coordinator for informatics at FIDIT?",
+   "gold": [
+    "kb04"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What is the last day to apply for the summer semester?",
+   "gold": [
+    "kb05"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Which documents must I upload with my application?",
+   "gold": [
+    "kb06"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "When will my acceptance letter arrive for the autumn start?",
+   "gold": [
+    "kb07"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Do EU citizens need a visa to study in Croatia?",
+   "gold": [
+    "kb08"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "I am from an EU country. How soon must I request my residence permit?",
+   "gold": [
+    "kb09"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "I rent a flat and I come from outside the EU. How quickly must I register my address?",
+   "gold": [
+    "kb10",
+    "kb11"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What papers does the police require for my first temporary stay permit?",
+   "gold": [
+    "kb12"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "For how long is the permit valid and when should I extend it?",
+   "gold": [
+    "kb13"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Where is the police office for foreigners in Rijeka?",
+   "gold": [
+    "kb14"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Is the EHIC card enough as health insurance?",
+   "gold": [
+    "kb15"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "How do I apply for a room in a student dormitory?",
+   "gold": [
+    "kb16"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Does the dormitory have a gym and laundry?",
+   "gold": [
+    "kb17"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "How much is a room with a landlord per month?",
+   "gold": [
+    "kb18"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "When is the cheapest time to look for an apartment?",
+   "gold": [
+    "kb18"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Do Erasmus students get a discount at the hostel?",
+   "gold": [
+    "kb19"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What monthly budget should I plan for living in Rijeka?",
+   "gold": [
+    "kb20"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What is the X-card used for?",
+   "gold": [
+    "kb21"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Where do I go to get an OIB number?",
+   "gold": [
+    "kb22",
+    "kb23"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Where can I have meals with the student subsidy?",
+   "gold": [
+    "kb24",
+    "kb50"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "How much does a student monthly bus ticket cost?",
+   "gold": [
+    "kb25",
+    "kb67"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What do I need to bring to buy a student bus pass?",
+   "gold": [
+    "kb26"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Which bus goes from the city to Opatija?",
+   "gold": [
+    "kb27"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What is the best way to travel from Zagreb to Rijeka?",
+   "gold": [
+    "kb28"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Where can I find a taxi in the city?",
+   "gold": [
+    "kb29"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Which phone number do I call in an emergency?",
+   "gold": [
+    "kb30"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Where is the main hospital?",
+   "gold": [
+    "kb31"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Is there a pharmacy open at night?",
+   "gold": [
+    "kb32"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Are the shops open on Sundays?",
+   "gold": [
+    "kb33"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Can I pay by card or do I need cash?",
+   "gold": [
+    "kb34"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Which mobile operators exist here and can I buy a prepaid SIM?",
+   "gold": [
+    "kb35"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Do I need an adapter for my charger?",
+   "gold": [
+    "kb36"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Do people in Rijeka speak English?",
+   "gold": [
+    "kb37"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Is there a Croatian language class for exchange students?",
+   "gold": [
+    "kb38"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What does the buddy programme do?",
+   "gold": [
+    "kb39"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "When is the Erasmus office open?",
+   "gold": [
+    "kb40"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "What is presented at the Welcome Day?",
+   "gold": [
+    "kb41"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Where can I get psychological counselling?",
+   "gold": [
+    "kb42"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "How are exams graded in Croatia?",
+   "gold": [
+    "kb43"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Do people stand close to each other when they talk in Croatia?",
+   "gold": [
+    "kb45"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Which days are public holidays?",
+   "gold": [
+    "kb46"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "How cold does it get in winter?",
+   "gold": [
+    "kb47"
+   ],
+   "set": "v1"
+  },
+  {
+   "q": "Which nightclub is best on Saturday night?",
+   "gold": [
+    "kb73"
+   ],
+   "set": "v1-moved"
+  },
+  {
+   "q": "Which faculties are on the campus in Trsat?",
+   "gold": [
+    "kb48"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Where is the university library?",
+   "gold": [
+    "kb49"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "I'm on a tight budget, where can I eat lunch cheaply?",
+   "gold": [
+    "kb50",
+    "kb54"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "What is on the menu at the student restaurant today?",
+   "gold": [
+    "kb51"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Give me a list of the cafeterias run by the student centre.",
+   "gold": [
+    "kb52",
+    "kb50"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Can I order lunch in the morning and pick it up later?",
+   "gold": [
+    "kb53"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Where is the fish market?",
+   "gold": [
+    "kb54"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Are there vegetarian restaurants in Rijeka?",
+   "gold": [
+    "kb55"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "What should I see on my first day in the city centre?",
+   "gold": [
+    "kb56"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "How do I get up to Trsat Castle?",
+   "gold": [
+    "kb57",
+    "kb70"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Where can I swim in the sea?",
+   "gold": [
+    "kb58"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Is there a beach where I can take my dog?",
+   "gold": [
+    "kb59"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Which museums are worth visiting?",
+   "gold": [
+    "kb60"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Can I visit the tunnel from the Second World War?",
+   "gold": [
+    "kb61"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Are there good routes for cycling?",
+   "gold": [
+    "kb62",
+    "kb59"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Where is a nice walk along the harbour?",
+   "gold": [
+    "kb63"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Are there any concerts or festivals this weekend?",
+   "gold": [
+    "kb64"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "How can I meet other students and make friends?",
+   "gold": [
+    "kb65",
+    "kb39"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Is there a PlayStation or billiards in the dorm?",
+   "gold": [
+    "kb66"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "How much is the monthly bus ticket for zone 2?",
+   "gold": [
+    "kb67"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "What paperwork do I need for the discounted bus ticket?",
+   "gold": [
+    "kb68",
+    "kb26"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Is there a night bus in Rijeka?",
+   "gold": [
+    "kb69"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Which bus line goes to the university campus?",
+   "gold": [
+    "kb70"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Which small towns near Rijeka can I visit for a day?",
+   "gold": [
+    "kb71"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "How do I check the ferry times to the islands?",
+   "gold": [
+    "kb72"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Where can I go out for drinks in the evening?",
+   "gold": [
+    "kb73"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "I have a whole week free, what can I do in Rijeka?",
+   "gold": [
+    "kb74"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "What is the phone number of the counselling centre?",
+   "gold": [
+    "kb42",
+    "kb30"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "How much money do I need per month?",
+   "gold": [
+    "kb20"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Is it safe in Croatia?",
+   "gold": [
+    "kb45"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "What do I need to bring to get my OIB?",
+   "gold": [
+    "kb22",
+    "kb23"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Can I buy a SIM card when I arrive?",
+   "gold": [
+    "kb35"
+   ],
+   "set": "v2"
+  },
+  {
+   "q": "Is the water from the tap ok?",
+   "gold": [
+    "kb36"
+   ],
+   "set": "v2"
+  }
+ ],
+ "out_of_scope": [
+  {
+   "q": "Who won the football World Cup in 2018?",
+   "set": "v1"
+  },
+  {
+   "q": "How do I cook sarma?",
+   "set": "v1"
+  },
+  {
+   "q": "Can you recommend a laptop for programming?",
+   "set": "v1"
+  },
+  {
+   "q": "What is the tuition fee for a master's degree in Zagreb?",
+   "set": "v1"
+  },
+  {
+   "q": "How do I reset my Netflix password?",
+   "set": "v1"
+  },
+  {
+   "q": "What is the exam schedule for Database Systems at FIDIT?",
+   "set": "v1"
+  },
+  {
+   "q": "What is the capital of Australia?",
+   "set": "v1"
+  },
+  {
+   "q": "How do I open a Croatian bank account?",
+   "set": "v2"
+  },
+  {
+   "q": "Can I bring my cat to the dormitory?",
+   "set": "v2"
+  },
+  {
+   "q": "What is the Wi-Fi password in the library?",
+   "set": "v2"
+  },
+  {
+   "q": "How do I find a part-time job in Rijeka?",
+   "set": "v2"
+  },
+  {
+   "q": "Who is the rector of the University of Rijeka?",
+   "set": "v2"
+  },
+  {
+   "q": "How do I renew my Italian passport?",
+   "set": "v2"
+  },
+  {
+   "q": "What is the weather forecast for tomorrow?",
+   "set": "v2"
+  },
+  {
+   "q": "Can I get a driving licence in Croatia?",
+   "set": "v2"
+  },
+  {
+   "q": "Where can I buy a used bicycle?",
+   "set": "v2"
+  }
+ ]
+}

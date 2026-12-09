@@ -1,0 +1,112 @@
+# Erasmus Helper — Rijeka
+
+A small, source-grounded chatbot for incoming exchange students at the University of Rijeka. It retrieves short passages summarised from university, student-centre, city and transport sources and displays the source links with each answer. It does not generate answers with a language model.
+
+## Features
+
+- Works locally after installation; no API key or account is required.
+- Offers a Streamlit chat interface and a simple command-line interface.
+- Provides quick-start cards plus 29 clickable sample questions grouped by topic, conversation controls, and visible source-conflict notes in the web interface.
+- Opens with an optional name prompt; the name is used only to personalize the current chat session.
+- Includes three retrieval methods implemented in plain Python: BM25, TF-IDF on words, and TF-IDF on character n-grams (parts of words).
+- Shows a warning instead of a confident answer when the question contains words that never appear in the knowledge base.
+- Has 👍/👎 buttons and saves every question, answer decision and feedback to `feedback_log.csv` for user testing.
+- Refuses questions when the best match falls below the selected method's threshold, unless every topic word of a short question appears in the best passage.
+- Answers questions that only name the city ("Where is Rijeka?", "Tell me about Rijeka") with a short city overview.
+- Includes a reproducible evaluation set and script for comparing retrieval quality.
+
+## Run the web app
+
+1. Install Python 3.10 or newer.
+2. Install the web interface dependency:
+
+   ```bash
+   py -m pip install -r requirements.txt
+   ```
+
+   On macOS or Linux, use `python3 -m pip install -r requirements.txt`.
+
+3. Start the app from this folder:
+
+   ```bash
+   py -m streamlit run app.py
+   ```
+
+   On macOS or Linux, use `python3 -m streamlit run app.py`.
+
+To use the terminal interface instead, run `py chat.py` (or `python3 chat.py`). Type `quit` to exit.
+
+## Evaluate retrieval
+
+Run `py evaluate.py` (or `python3 evaluate.py`) to compare the three methods on the development questions in `tests.json`. The script reports Top-1, Top-3, MRR, answer decisions (answer, warning, refuse) and failure examples, chooses the refusal thresholds and writes `results.json`.
+
+Run `py evaluate.py tests_heldout.json` to test the frozen system on the 46 held-out questions. These questions were written before the last changes and never used for any choice. The result is written to `results-heldout.json`.
+
+Run `py evaluate.py tests_beginner.json` for the 21 beginner questions (15 answerable, 6 off-topic) written on 8 December 2026 after a tester asked "Where is Rijeka?" and got a refusal. They were written before the fix, but the fix was made with them in view, so they show the before/after change and are not an unbiased test. The result is written to `results-beginner.json`. The first held-out run, before this fix, is kept in `results-heldout-run1.json`.
+
+After the city overview passage (kb75) and the two new rules were added, the thresholds were not chosen again: `py evaluate.py --keep-thresholds` re-runs the development questions with the thresholds already in `results.json`.
+
+Running the evaluation without `--keep-thresholds` replaces the thresholds in `results.json`. The web app and the terminal app read their refusal thresholds from this file, so re-running the evaluation can change when the chatbot refuses.
+
+The saved `results.json` belongs to the final version (75 passages, 78 answerable and 16 out-of-scope questions). The results of the first version (49 passages, 44 + 8 questions) are kept in `results-paper-baseline.json` for comparison. Each test question has a `set` label (`v1`, `v1-moved` or `v2`), and the script also reports results per set.
+
+## Project files
+
+| File | Purpose |
+|---|---|
+| `app.py` | Streamlit chat interface |
+| `chat.py` | Terminal chat interface |
+| `retriever.py` | Plain-Python BM25 and TF-IDF retrieval |
+| `kb.json` | Knowledge base and official source links |
+| `tests.json` | Development set: 78 answerable and 16 out-of-scope questions |
+| `tests_heldout.json` | Held-out set: 30 answerable and 16 out-of-scope questions |
+| `results-heldout.json` | Results on the held-out set (second run, after kb75) |
+| `results-heldout-run1.json` | First held-out run (74 passages) |
+| `tests_beginner.json` | Beginner questions: 15 answerable and 6 out-of-scope |
+| `results-beginner.json` | Results on the beginner questions |
+| `feedback_log.csv` | Created when the web app is used; one line per question and per 👍/👎 |
+| `evaluate.py` | Retrieval and refusal evaluation |
+| `results.json` | Saved evaluation results and refusal thresholds |
+| `results-paper-baseline.json` | Results of the first version (49 passages) |
+| `requirements.txt` | Dependency for the web interface |
+
+## How answers are selected
+
+The retriever normalizes the question and knowledge-base passages (title, text and a short keyword list of synonyms for each passage), ranks passages with the selected method, and returns the highest-ranked match. A question that only names the city gets the overview passage. If the score is below the method's threshold and the question is short, the chatbot still answers when every topic word of the question is in the best passage and none of its words is unknown. Otherwise, if the score is below the threshold, the chatbot asks the student to contact the International Mobility Office. If the score is high enough but the question contains words that never appear in the knowledge base (for example "password"), it shows the closest passage with a warning. Otherwise, it shows the passage and its official source. Related passages can also be opened for comparison.
+
+The knowledge base contains 75 short summaries from University of Rijeka and Student Centre Rijeka resources, city and tourism pages, and transport providers. The summaries are not university-approved. Some official resources contain conflicting details, including address-registration deadlines, the OIB office address, and student bus prices and requirements; the chatbot flags those conflicts and directs students to confirm current requirements with the relevant office. Newly added source links display when the page was checked.
+
+## Sources by topic
+
+- **University and student services:** [University of Rijeka](https://uniri.hr/) and [Student Centre Rijeka](https://scri.uniri.hr/)
+- **Student meals and activities:** [SCRI dining](https://scri.uniri.hr/prehrana/), [daily menus](https://app.scri.hr/marende?page=1), and [student activities](https://scri.uniri.hr/slobodno-vrijeme/aktivnosti-za-sve/)
+- **Places, food, beaches and culture:** [Visit Rijeka](https://visitrijeka.hr/en/) and the [City of Rijeka](https://www.rijeka.hr/en/)
+- **Local transport:** [Autotrolej](https://www.autotrolej.hr/en/routes/) and University of Rijeka student guidance
+- **Regional trips:** [HŽ Passenger Transport](https://hzpp.hr/en/timetable), [Arriva Croatia](https://www.arriva.com.hr/en-us/routes), and [Jadrolinija](https://www.jadrolinija.hr/en/homepage)
+
+Menus, events, prices, opening hours and transport schedules can change. The chatbot links to the provider's current page for those details. ESN Rijeka's events page was unavailable when checked, so new event answers use current SCRI and Visit Rijeka sources instead.
+
+## User test
+
+1. Start the app with `py -m streamlit run app.py`. Streamlit prints a Local URL and a Network URL.
+2. Testers on the same Wi-Fi can open the Network URL on their phone or laptop. (If the university Wi-Fi blocks this, let them use your laptop.)
+3. Each tester asks at least five questions in their own words and presses 👍 or 👎 after each answer.
+4. All questions and feedback are saved in `feedback_log.csv` in this folder. Delete the file before the test so it only contains the test.
+
+For testers in other places, the app can be put online for free with Streamlit Community Cloud (it needs a GitHub account and this folder in a GitHub repository). Open the app address with `?admin=1` at the end to see a "Download test log" button in the sidebar. Files on the cloud server can be lost when the app restarts or sleeps, so download the log right after the test.
+
+## Limitations
+
+- BM25 and TF-IDF match words rather than meaning, so unfamiliar wording can lead to a weak result.
+- The evaluation questions were written by the project author and are a small sample; results may not reflect how other students phrase questions.
+- The keyword lists for the first 49 passages were added after the first evaluation, partly to fix its failures, so the results on those 44 questions are optimistic. The 33 newer questions are a fairer measure.
+- The summaries and source documents can become outdated. Check the linked official source for current rules, prices, and deadlines.
+- The chatbot is currently English-only and does not cover every faculty-specific question.
+
+## Quick start on Windows
+
+Double-click `start_chatbot.bat`. It installs Streamlit (first time only) and opens the chatbot in the browser. Testers find simple instructions in `HOW_TO_RUN.txt`.
+
+## Documents
+
+The seminar paper and the figures are in the `docs` folder.
