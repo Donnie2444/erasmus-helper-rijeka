@@ -6,6 +6,7 @@ import json
 import os
 
 from retriever import HERE, Retriever, load_kb
+from smalltalk import small_talk_reply, strip_greeting
 
 METHOD = "bm25"
 
@@ -30,7 +31,11 @@ def main():
             break
         if query.lower() in {"quit", "exit", ""}:
             break
-        decision, results, unknown = retriever.decide(query, METHOD, threshold, k=3)
+        reply = small_talk_reply(query)
+        if reply:
+            print(f"Bot: {reply}\n")
+            continue
+        decision, results, unknown = retriever.decide(strip_greeting(query), METHOD, threshold, k=3)
         entry = results[0][0]
         if decision == "refuse":
             print("Bot: Sorry, I don't have a reliable answer to this question, so I won't guess.")

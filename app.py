@@ -9,6 +9,7 @@ from datetime import datetime
 import streamlit as st
 
 from retriever import HERE, Retriever, load_kb
+from smalltalk import small_talk_reply, strip_greeting
 
 st.set_page_config(
     page_title="Erasmus Helper | Rijeka",
@@ -70,6 +71,8 @@ STYLE = """
 .eh-checked {color: #868E96; font-size: .8rem;}
 .eh-notsure {border: 1px solid #D0EBFF; background: #F3F9FF; border-radius: 12px; padding: .85rem 1.1rem;
   color: #1C3D5A; margin-bottom: .5rem;}
+.eh-hello {border: 1px solid #F3D9C6; background: #FFF8F2; border-radius: 12px; padding: .85rem 1.1rem;
+  color: #3A3F47; margin-bottom: .3rem;}
 .eh-footer {color: #868E96; font-size: .8rem; text-align: center; margin-top: 2rem;}
 @media (max-width: 640px) {
   .block-container {padding-top: 1rem;}
@@ -153,7 +156,7 @@ if "display_name" not in st.session_state:
         '<h1>A little help settling in.</h1>'
         '<p>Clear, source-linked answers about your exchange, from finding a dorm '
         'to registering your address.</p>'
-        '<div class="eh-chips"><span class="eh-chip">📚 75 passages from official sources</span>'
+        '<div class="eh-chips"><span class="eh-chip">📚 108 passages from official sources</span>'
         '<span class="eh-chip">🔗 Every answer shows its source</span>'
         '<span class="eh-chip">🛡️ It says so when it is not sure</span></div></div>'
     )
@@ -233,7 +236,7 @@ topic_tiles = [
      "How do I get a student bus pass?"),
     ("🍲", "Food", "Student canteens and affordable meals.",
      "Where can I find affordable meals in Rijeka?"),
-    ("🌊", "Free time", "Sights, beaches, events and ESN trips.",
+    ("🌊", "Free time", "Sights, beaches, sport, culture and events.",
      "Which beaches can I visit in Rijeka?"),
 ]
 
@@ -292,6 +295,20 @@ question_groups = {
         "Which student restaurants and canteens are there?",
         "Where can I find local or vegan food?",
     ],
+    "Culture, sport and events": [
+        "When is the Rijeka Carnival?",
+        "What is the HNK Rijeka stadium called?",
+        "How long is the hike to Vojak on Učka?",
+        "Where can I see an opera in Rijeka?",
+        "Where can I watch independent films?",
+        "Who invented the torpedo?",
+    ],
+    "Markets, shopping and practical life": [
+        "When is the City Market open?",
+        "How can I get a student job through the Student Service?",
+        "How do I get to the island of Cres by catamaran?",
+        "When is the Advent market on Korzo open?",
+    ],
     "Places to visit and day trips": [
         "Which museums and sights can I visit in Rijeka?",
         "Which beaches can I visit in Rijeka?",
@@ -300,7 +317,7 @@ question_groups = {
     ],
 }
 
-with st.expander("Browse all 33 sample questions"):
+with st.expander(f"Browse all {sum(len(q) for q in question_groups.values())} sample questions"):
     for group_index, (group_name, questions) in enumerate(question_groups.items()):
         st.markdown(f"**{group_name}**")
         left, right = st.columns(2)
@@ -328,9 +345,19 @@ if picked_id in entries_by_id and not (query and query.strip()):
               decision="suggestion", passage_id=picked["id"], passage_title=picked["title"])
 
 new_answer = bool(query and query.strip()) or picked_id in entries_by_id
-if query and query.strip():
+chat_reply = small_talk_reply(query.strip(), display_name) if query and query.strip() else None
+if chat_reply:
+    # Greetings, thanks and "what can you do?" get a short friendly reply without a search.
+    turn = len(st.session_state.history) // 2 + 1
+    st.session_state.history.append({"role": "user", "content": query.strip()})
+    st.session_state.history.append({"role": "assistant", "turn": turn, "smalltalk": chat_reply})
+    log_event(turn=turn, event="question", method=method, question=query.strip(),
+              decision="small talk")
+elif query and query.strip():
     query = query.strip()
-    decision, results, unknown = retriever.decide(query, method, thresholds[method], k=3)
+    # "Hi, where is ...?": the greeting is removed before the search.
+    decision, results, unknown = retriever.decide(strip_greeting(query), method,
+                                                  thresholds[method], k=3)
     best, score = results[0]
     turn = len(st.session_state.history) // 2 + 1
     st.session_state.history.append({"role": "user", "content": query})
@@ -364,6 +391,9 @@ def render_message(index, message):
     with st.chat_message(message["role"], avatar="🎓" if message["role"] == "assistant" else None):
         if message["role"] == "user":
             st.write(message["content"])
+            return
+        if message.get("smalltalk"):
+            put_html(f'<div class="eh-hello">{html.escape(message["smalltalk"])}</div>')
             return
         if message.get("entry"):
             if message.get("unknown"):

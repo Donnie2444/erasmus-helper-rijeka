@@ -8,7 +8,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-web%20app-FF4B4B?logo=streamlit&logoColor=white)
 ![No LLM](https://img.shields.io/badge/answers-retrieval%20only%2C%20no%20LLM-2E7D32)
 ![No API key](https://img.shields.io/badge/API%20key-not%20needed-555555)
-![Knowledge base](https://img.shields.io/badge/knowledge%20base-75%20passages%20%C2%B7%2025%20sources-F08A24)
+![Knowledge base](https://img.shields.io/badge/knowledge%20base-108%20passages%20%C2%B7%2065%20sources-F08A24)
 
 <img src="docs/figures/demo.gif" alt="Clicking a sample question and getting the answer at the top of the page" width="820">
 
@@ -26,7 +26,7 @@ When I arrived in Rijeka as an Erasmus student, I had many small questions: Wher
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/figures/screen_home.png" alt="Start screen"><br><b>Start screen.</b> Six topic cards, 33 sample questions and a short "how it works" guide.</td>
+    <td width="50%"><img src="docs/figures/screen_home.png" alt="Start screen"><br><b>Start screen.</b> Six topic cards, 43 sample questions and a short "how it works" guide.</td>
     <td width="50%"><img src="docs/figures/screen_answer_overview.png" alt="Answer about where Rijeka is"><br><b>A clear answer.</b> The newest answer is always at the top, with its source.</td>
   </tr>
   <tr>
@@ -79,6 +79,18 @@ All six fully trusted the answers because they show the official source. The "no
 
 After the pilot I made the "not sure" message clearer, added clickable topic suggestions, and made short questions such as "How do I get to Rijeka?" and "Is Rijeka expensive?" find the right passage. The held-out results did not change.
 
+### A bigger knowledge base (108 passages)
+
+In a last step I extended the guide from 75 to 108 passages (culture, sport, food, events, markets, student jobs and daily life; 41 more official or reputable sources, each with the date I checked it). Before the research I wrote and froze 40 new questions and 12 new off-topic questions (`tests_expansion.json`). Thresholds and methods were not changed.
+
+| Method | New questions: Top-1 | New: correct shown / off-topic answered | Held-out Top-1 (before → after) | Held-out off-topic answered (before → after) |
+|---|---|---|---|---|
+| TF-IDF | 37/40 | 36 / 1 of 12 | 28 → 26 | 0 → 0 |
+| BM25 | 37/40 | 37 / 3 of 12 | 29 → 27 | 0 → 1 |
+| Character n-grams | 37/40 | 36 / 0 of 12 | 28 → 27 | 0 → 1 |
+
+The bigger guide answers far more student questions, but it is less strict: each method lost one or two held-out questions, and a few off-topic questions (for example "Who won the football World Cup in 2018?") now get a confident answer. I kept the bigger guide and report the drop instead of tuning on the test questions. The results of the 75-passage version are kept in `results_before_expansion/`.
+
 **Tried the chatbot? Please leave feedback:** [anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdgFRZOhyJs2mDYsgUMjmmrLOcQr1sx7Xehui9F8FJEHXHVWg/viewform)
 
 The full evaluation, including what still fails, is in the seminar paper in [`docs/`](docs/) and in the sections below.
@@ -89,7 +101,7 @@ The full evaluation, including what still fails, is in the seminar paper in [`do
 
 - Works locally after installation; no API key or account is required.
 - Offers a Streamlit chat interface and a simple command-line interface.
-- Provides quick-start cards plus 33 clickable sample questions grouped by topic, conversation controls, and visible source-conflict notes in the web interface.
+- Provides quick-start cards plus 43 clickable sample questions grouped by topic, conversation controls, and visible source-conflict notes in the web interface.
 - Opens with an optional name prompt; the name is used only to personalize the current chat session.
 - Includes three retrieval methods implemented in plain Python: BM25, TF-IDF on words, and TF-IDF on character n-grams (parts of words).
 - Shows a warning instead of a confident answer when the question contains words that never appear in the knowledge base.
@@ -126,13 +138,15 @@ Run `py evaluate.py` (or `python3 evaluate.py`) to compare the three methods on 
 
 Run `py evaluate.py tests_heldout.json` to test the frozen system on the 46 held-out questions. These questions were written before the last changes and never used for any choice. The result is written to `results-heldout.json`.
 
+Run `py evaluate.py tests_expansion.json` for the 40 + 12 questions written before the knowledge base was extended to 108 passages; the result is written to `results-expansion.json`.
+
 Run `py evaluate.py tests_beginner.json` for the 21 beginner questions (15 answerable, 6 off-topic) written on 8 December 2026 after a tester asked "Where is Rijeka?" and got a refusal. They were written before the fix, but the fix was made with them in view, so they show the before/after change and are not an unbiased test. The result is written to `results-beginner.json`. The first held-out run, before this fix, is kept in `results-heldout-run1.json`.
 
 After the city overview passage (kb75) and the two new rules were added, the thresholds were not chosen again: `py evaluate.py --keep-thresholds` re-runs the development questions with the thresholds already in `results.json`.
 
 Running the evaluation without `--keep-thresholds` replaces the thresholds in `results.json`. The web app and the terminal app read their refusal thresholds from this file, so re-running the evaluation can change when the chatbot refuses.
 
-The saved `results.json` belongs to the final version (75 passages, 78 answerable and 16 out-of-scope questions). The results of the first version (49 passages, 44 + 8 questions) are kept in `results-paper-baseline.json` for comparison. Each test question has a `set` label (`v1`, `v1-moved` or `v2`), and the script also reports results per set.
+The saved `results.json` belongs to the final version (108 passages; 78 answerable and 16 out-of-scope development questions). The same files for the 75-passage version are in `results_before_expansion/`. The results of the first version (49 passages, 44 + 8 questions) are kept in `results-paper-baseline.json` for comparison. Each test question has a `set` label (`v1`, `v1-moved` or `v2`), and the script also reports results per set.
 
 ## Project files
 
@@ -148,6 +162,10 @@ The saved `results.json` belongs to the final version (75 passages, 78 answerabl
 | `results-heldout-run1.json` | First held-out run (74 passages) |
 | `tests_beginner.json` | Beginner questions: 15 answerable and 6 out-of-scope |
 | `results-beginner.json` | Results on the beginner questions |
+| `tests_expansion.json` | Questions for the bigger knowledge base: 40 answerable and 12 out-of-scope, written before the new passages |
+| `results-expansion.json` | Results on those questions |
+| `results_before_expansion/` | Development, held-out and beginner results of the 75-passage version |
+| `smalltalk.py` / `test_smalltalk.py` | Greetings and small talk, and their check |
 | `feedback_log.csv` | Created when the web app is used; one line per question and per 👍/👎 |
 | `evaluate.py` | Retrieval and refusal evaluation |
 | `results.json` | Saved evaluation results and refusal thresholds |
@@ -156,9 +174,11 @@ The saved `results.json` belongs to the final version (75 passages, 78 answerabl
 
 ## How answers are selected
 
+Greetings, thanks, goodbyes and questions such as "What can you do?" get a short friendly reply from `smalltalk.py` without a search, and a greeting at the start of a real question ("Hi, where is the dormitory?") is removed before the search. Run `py test_smalltalk.py` to check that none of the 217 test questions is caught by these rules.
+
 The retriever normalizes the question and knowledge-base passages (title, text and a short keyword list of synonyms for each passage), ranks passages with the selected method, and returns the highest-ranked match. A question that only names the city gets the overview passage. A short city question about travel or cost ("How do I get to Rijeka?", "Is Rijeka expensive?") gets the passage marked with that `intent` in `kb.json` (added after the pilot test). If the score is below the method's threshold and the question is short, the chatbot still answers when every topic word of the question is in the best passage and none of its words is unknown. Otherwise, if the score is below the threshold, the chatbot says it has no reliable answer, offers the three closest topics as buttons, and gives the International Mobility Office e-mail. If the score is high enough but the question contains words that never appear in the knowledge base (for example "password"), it shows the closest passage with a warning and two other topics as buttons. Otherwise, it shows the passage and its official source. Related passages can also be opened for comparison.
 
-The knowledge base contains 75 short summaries from University of Rijeka and Student Centre Rijeka resources, city and tourism pages, and transport providers. The summaries are not university-approved. Some official resources contain conflicting details, including address-registration deadlines, the OIB office address, and student bus prices and requirements; the chatbot flags those conflicts and directs students to confirm current requirements with the relevant office. Newly added source links display when the page was checked.
+The knowledge base contains 108 short summaries from University of Rijeka and Student Centre Rijeka resources, city and tourism pages, nature parks, sports and culture institutions, and transport providers (65 sources). The summaries are not university-approved. Some official resources contain conflicting details, including address-registration deadlines, the OIB office address, and student bus prices and requirements; the chatbot flags those conflicts and directs students to confirm current requirements with the relevant office. Newly added source links display when the page was checked.
 
 ## Sources by topic
 
@@ -182,6 +202,7 @@ For testers in other places, the app can be put online for free with Streamlit C
 ## Limitations
 
 - BM25 and TF-IDF match words rather than meaning, so unfamiliar wording can lead to a weak result.
+- The bigger knowledge base (108 passages) is less strict: a few off-topic questions with words from the new topics now get a confident answer, and each method lost one or two held-out questions.
 - The evaluation questions were written by the project author and are a small sample; results may not reflect how other students phrase questions.
 - The keyword lists for the first 49 passages were added after the first evaluation, partly to fix its failures, so the results on those 44 questions are optimistic. The 33 newer questions are a fairer measure.
 - The summaries and source documents can become outdated. Check the linked official source for current rules, prices, and deadlines.

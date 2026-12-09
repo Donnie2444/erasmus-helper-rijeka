@@ -1,9 +1,9 @@
 {
   "tfidf": {
     "n": 78,
-    "top1": 0.9230769230769231,
+    "top1": 0.9102564102564102,
     "top3": 0.9743589743589743,
-    "mrr": 0.9478251961128674,
+    "mrr": 0.9414102564102566,
     "threshold": 0.19166891835262034,
     "decisions_test_half": {
       "n_valid": 39,
@@ -17,64 +17,51 @@
       "off_topic_answered": 0,
       "off_topic_not_refused": [
         "What is the exam schedule for Database Systems at FIDIT?",
-        "How do I open a Croatian bank account?",
         "What is the Wi-Fi password in the library?",
+        "Who is the rector of the University of Rijeka?",
         "What is the weather forecast for tomorrow?"
       ]
     },
     "decisions_all": {
       "n_valid": 78,
       "n_off_topic": 16,
-      "valid_answered": 64,
+      "valid_answered": 63,
       "valid_warning": 6,
-      "valid_refused": 8,
-      "valid_correct_shown": 68,
-      "off_topic_refused": 12,
-      "off_topic_warning": 4,
-      "off_topic_answered": 0,
+      "valid_refused": 9,
+      "valid_correct_shown": 67,
+      "off_topic_refused": 10,
+      "off_topic_warning": 5,
+      "off_topic_answered": 1,
       "off_topic_not_refused": [
         "What is the exam schedule for Database Systems at FIDIT?",
-        "How do I open a Croatian bank account?",
+        "What is the capital of Australia?",
         "What is the Wi-Fi password in the library?",
+        "How do I find a part-time job in Rijeka?",
+        "Who is the rector of the University of Rijeka?",
         "What is the weather forecast for tomorrow?"
       ]
     },
     "by_set": {
       "v1": {
         "n": 44,
-        "top1": 0.9772727272727273,
+        "top1": 1.0,
         "top3": 1.0,
-        "mrr": 0.9886363636363636
+        "mrr": 1.0
       },
       "v1-moved": {
         "n": 1,
         "top1": 0.0,
         "top3": 0.0,
-        "mrr": 0.0136986301369863
+        "mrr": 0.013333333333333334
       },
       "v2": {
         "n": 33,
-        "top1": 0.8787878787878788,
+        "top1": 0.8181818181818182,
         "top3": 0.9696969696969697,
-        "mrr": 0.9217171717171717
+        "mrr": 0.8914141414141414
       }
     },
     "failures_top1": [
-      {
-        "q": "How do I apply for a room in a student dormitory?",
-        "gold": [
-          "kb16"
-        ],
-        "set": "v1",
-        "top3": [
-          "kb17",
-          "kb16",
-          "kb68"
-        ],
-        "top1_score": 0.2772645723870271,
-        "rank": 2,
-        "unknown": []
-      },
       {
         "q": "Which nightclub is best on Saturday night?",
         "gold": [
@@ -86,11 +73,41 @@
           "kb69",
           "kb32"
         ],
-        "top1_score": 0.11252366937834467,
-        "rank": 73,
+        "top1_score": 0.10192136862945783,
+        "rank": 75,
         "unknown": [
           "nightclub"
         ]
+      },
+      {
+        "q": "Where is the fish market?",
+        "gold": [
+          "kb54"
+        ],
+        "set": "v2",
+        "top3": [
+          "kb102",
+          "kb54",
+          "kb80"
+        ],
+        "top1_score": 0.3674651468298354,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Are there vegetarian restaurants in Rijeka?",
+        "gold": [
+          "kb55"
+        ],
+        "set": "v2",
+        "top3": [
+          "kb81",
+          "kb55",
+          "kb24"
+        ],
+        "top1_score": 0.17434503030236073,
+        "rank": 2,
+        "unknown": []
       },
       {
         "q": "What paperwork do I need for the discounted bus ticket?",
@@ -104,7 +121,7 @@
           "kb67",
           "kb68"
         ],
-        "top1_score": 0.2659386073088153,
+        "top1_score": 0.25480905015835265,
         "rank": 3,
         "unknown": [
           "paperwork"
@@ -121,7 +138,7 @@
           "kb71",
           "kb56"
         ],
-        "top1_score": 0.1613060074296221,
+        "top1_score": 0.1464449703786691,
         "rank": 2,
         "unknown": []
       },
@@ -133,10 +150,10 @@
         "set": "v2",
         "top3": [
           "kb15",
-          "kb17",
-          "kb07"
+          "kb07",
+          "kb17"
         ],
-        "top1_score": 0.09487574914323221,
+        "top1_score": 0.09693226687699191,
         "rank": 4,
         "unknown": []
       },
@@ -151,7 +168,7 @@
           "kb34",
           "kb20"
         ],
-        "top1_score": 0.0849143134673957,
+        "top1_score": 0.09055307824546528,
         "rank": 3,
         "unknown": []
       }
@@ -159,12 +176,9 @@
     "out_of_scope_rows": [
       {
         "q": "Who won the football World Cup in 2018?",
-        "top1": "kb61",
-        "top1_score": 0.1807045278439206,
-        "unknown": [
-          "football",
-          "cup"
-        ]
+        "top1": "kb76",
+        "top1_score": 0.17610861300659858,
+        "unknown": []
       },
       {
         "q": "How do I cook sarma?",
@@ -177,8 +191,8 @@
       },
       {
         "q": "Can you recommend a laptop for programming?",
-        "top1": "kb73",
-        "top1_score": 0.07106487050183834,
+        "top1": "kb87",
+        "top1_score": 0.09250798464022161,
         "unknown": [
           "laptop"
         ]
@@ -186,11 +200,10 @@
       {
         "q": "What is the tuition fee for a master's degree in Zagreb?",
         "top1": "kb28",
-        "top1_score": 0.17087079496923266,
+        "top1_score": 0.11618100140335089,
         "unknown": [
           "tuition",
           "fee",
-          "master",
           "degree"
         ]
       },
@@ -207,77 +220,73 @@
       {
         "q": "What is the exam schedule for Database Systems at FIDIT?",
         "top1": "kb44",
-        "top1_score": 0.2000436996893976,
+        "top1_score": 0.21223413036637295,
         "unknown": [
           "database"
         ]
       },
       {
         "q": "What is the capital of Australia?",
-        "top1": "kb75",
-        "top1_score": 0.07970597045829728,
+        "top1": "kb91",
+        "top1_score": 0.20337723296713617,
         "unknown": [
           "australia"
         ]
       },
       {
         "q": "How do I open a Croatian bank account?",
-        "top1": "kb33",
-        "top1_score": 0.20157663190532968,
-        "unknown": [
-          "account"
-        ]
+        "top1": "kb103",
+        "top1_score": 0.1612191892479855,
+        "unknown": []
       },
       {
         "q": "Can I bring my cat to the dormitory?",
         "top1": "kb16",
-        "top1_score": 0.1393532968329258,
+        "top1_score": 0.14442636013213106,
         "unknown": [
           "cat"
         ]
       },
       {
         "q": "What is the Wi-Fi password in the library?",
-        "top1": "kb35",
-        "top1_score": 0.2756514448223895,
+        "top1": "kb104",
+        "top1_score": 0.31589834996066707,
         "unknown": [
           "password"
         ]
       },
       {
         "q": "How do I find a part-time job in Rijeka?",
-        "top1": "kb75",
-        "top1_score": 0.09407700991665878,
-        "unknown": [
-          "job"
-        ]
+        "top1": "kb103",
+        "top1_score": 0.25705168812871376,
+        "unknown": []
       },
       {
         "q": "Who is the rector of the University of Rijeka?",
-        "top1": "kb65",
-        "top1_score": 0.17245743053842857,
+        "top1": "kb105",
+        "top1_score": 0.2602098047403617,
         "unknown": [
           "rector"
         ]
       },
       {
         "q": "How do I renew my Italian passport?",
-        "top1": "kb37",
-        "top1_score": 0.11531616442213571,
+        "top1": "kb06",
+        "top1_score": 0.09813731265917039,
         "unknown": []
       },
       {
         "q": "What is the weather forecast for tomorrow?",
         "top1": "kb47",
-        "top1_score": 0.21193267625852258,
+        "top1_score": 0.21378039392352582,
         "unknown": [
           "forecast"
         ]
       },
       {
         "q": "Can I get a driving licence in Croatia?",
-        "top1": "kb75",
-        "top1_score": 0.10922151771015261,
+        "top1": "kb95",
+        "top1_score": 0.10500084836858234,
         "unknown": [
           "driving",
           "licence"
@@ -286,7 +295,7 @@
       {
         "q": "Where can I buy a used bicycle?",
         "top1": "kb43",
-        "top1_score": 0.09070422765403753,
+        "top1_score": 0.08579477074105972,
         "unknown": [
           "bicycle"
         ]
@@ -295,40 +304,44 @@
   },
   "bm25": {
     "n": 78,
-    "top1": 0.9487179487179487,
+    "top1": 0.9358974358974359,
     "top3": 0.9743589743589743,
-    "mrr": 0.9617140850017563,
+    "mrr": 0.9563675213675213,
     "threshold": 7.049709390508623,
     "decisions_test_half": {
       "n_valid": 39,
       "n_off_topic": 8,
-      "valid_answered": 31,
+      "valid_answered": 32,
       "valid_warning": 5,
-      "valid_refused": 3,
+      "valid_refused": 2,
       "valid_correct_shown": 35,
-      "off_topic_refused": 5,
+      "off_topic_refused": 4,
       "off_topic_warning": 3,
-      "off_topic_answered": 0,
+      "off_topic_answered": 1,
       "off_topic_not_refused": [
         "What is the exam schedule for Database Systems at FIDIT?",
         "How do I open a Croatian bank account?",
-        "What is the Wi-Fi password in the library?"
+        "What is the Wi-Fi password in the library?",
+        "What is the weather forecast for tomorrow?"
       ]
     },
     "decisions_all": {
       "n_valid": 78,
       "n_off_topic": 16,
-      "valid_answered": 68,
+      "valid_answered": 69,
       "valid_warning": 6,
-      "valid_refused": 4,
+      "valid_refused": 3,
       "valid_correct_shown": 72,
-      "off_topic_refused": 13,
+      "off_topic_refused": 10,
       "off_topic_warning": 3,
-      "off_topic_answered": 0,
+      "off_topic_answered": 3,
       "off_topic_not_refused": [
+        "Who won the football World Cup in 2018?",
         "What is the exam schedule for Database Systems at FIDIT?",
         "How do I open a Croatian bank account?",
-        "What is the Wi-Fi password in the library?"
+        "What is the Wi-Fi password in the library?",
+        "How do I find a part-time job in Rijeka?",
+        "What is the weather forecast for tomorrow?"
       ]
     },
     "by_set": {
@@ -342,13 +355,13 @@
         "n": 1,
         "top1": 0.0,
         "top3": 0.0,
-        "mrr": 0.0136986301369863
+        "mrr": 0.013333333333333334
       },
       "v2": {
         "n": 33,
-        "top1": 0.9393939393939394,
+        "top1": 0.9090909090909091,
         "top3": 0.9696969696969697,
-        "mrr": 0.9545454545454546
+        "mrr": 0.9419191919191919
       }
     },
     "failures_top1": [
@@ -363,7 +376,7 @@
           "kb01",
           "kb05"
         ],
-        "top1_score": 11.721185675165703,
+        "top1_score": 12.367150474027358,
         "rank": 2,
         "unknown": []
       },
@@ -378,11 +391,26 @@
           "kb69",
           "kb32"
         ],
-        "top1_score": 5.99996447098852,
-        "rank": 73,
+        "top1_score": 5.930320137726798,
+        "rank": 75,
         "unknown": [
           "nightclub"
         ]
+      },
+      {
+        "q": "Where is the fish market?",
+        "gold": [
+          "kb54"
+        ],
+        "set": "v2",
+        "top3": [
+          "kb102",
+          "kb54",
+          "kb80"
+        ],
+        "top1_score": 13.15161845293637,
+        "rank": 2,
+        "unknown": []
       },
       {
         "q": "I have a whole week free, what can I do in Rijeka?",
@@ -393,10 +421,10 @@
         "top3": [
           "kb15",
           "kb17",
-          "kb07"
+          "kb39"
         ],
-        "top1_score": 6.332984350458668,
-        "rank": 6,
+        "top1_score": 7.2748194981209195,
+        "rank": 4,
         "unknown": []
       },
       {
@@ -406,11 +434,11 @@
         ],
         "set": "v2",
         "top3": [
-          "kb34",
           "kb18",
+          "kb34",
           "kb20"
         ],
-        "top1_score": 3.851106806426386,
+        "top1_score": 4.463279416843054,
         "rank": 3,
         "unknown": []
       }
@@ -418,12 +446,9 @@
     "out_of_scope_rows": [
       {
         "q": "Who won the football World Cup in 2018?",
-        "top1": "kb61",
-        "top1_score": 5.642392152974909,
-        "unknown": [
-          "football",
-          "cup"
-        ]
+        "top1": "kb76",
+        "top1_score": 13.475190534176617,
+        "unknown": []
       },
       {
         "q": "How do I cook sarma?",
@@ -436,8 +461,8 @@
       },
       {
         "q": "Can you recommend a laptop for programming?",
-        "top1": "kb73",
-        "top1_score": 3.344632337482302,
+        "top1": "kb87",
+        "top1_score": 4.343805301413943,
         "unknown": [
           "laptop"
         ]
@@ -445,11 +470,10 @@
       {
         "q": "What is the tuition fee for a master's degree in Zagreb?",
         "top1": "kb28",
-        "top1_score": 5.791971082451497,
+        "top1_score": 5.970497365991218,
         "unknown": [
           "tuition",
           "fee",
-          "master",
           "degree"
         ]
       },
@@ -466,15 +490,15 @@
       {
         "q": "What is the exam schedule for Database Systems at FIDIT?",
         "top1": "kb44",
-        "top1_score": 11.054103684519063,
+        "top1_score": 12.567623547821302,
         "unknown": [
           "database"
         ]
       },
       {
         "q": "What is the capital of Australia?",
-        "top1": "kb75",
-        "top1_score": 3.0801677532371916,
+        "top1": "kb91",
+        "top1_score": 6.407753804654088,
         "unknown": [
           "australia"
         ]
@@ -482,53 +506,49 @@
       {
         "q": "How do I open a Croatian bank account?",
         "top1": "kb33",
-        "top1_score": 9.037871445072877,
-        "unknown": [
-          "account"
-        ]
+        "top1_score": 8.692378988537216,
+        "unknown": []
       },
       {
         "q": "Can I bring my cat to the dormitory?",
         "top1": "kb16",
-        "top1_score": 5.3838830444396875,
+        "top1_score": 6.18279108157274,
         "unknown": [
           "cat"
         ]
       },
       {
         "q": "What is the Wi-Fi password in the library?",
-        "top1": "kb35",
-        "top1_score": 11.89399817072762,
+        "top1": "kb104",
+        "top1_score": 16.40366630912291,
         "unknown": [
           "password"
         ]
       },
       {
         "q": "How do I find a part-time job in Rijeka?",
-        "top1": "kb18",
-        "top1_score": 5.618166274103165,
-        "unknown": [
-          "job"
-        ]
+        "top1": "kb103",
+        "top1_score": 14.756574207518298,
+        "unknown": []
       },
       {
         "q": "Who is the rector of the University of Rijeka?",
-        "top1": "kb70",
-        "top1_score": 2.746354847415782,
+        "top1": "kb105",
+        "top1_score": 5.12991231614251,
         "unknown": [
           "rector"
         ]
       },
       {
         "q": "How do I renew my Italian passport?",
-        "top1": "kb37",
-        "top1_score": 5.52111569621852,
+        "top1": "kb06",
+        "top1_score": 5.4579125692908725,
         "unknown": []
       },
       {
         "q": "What is the weather forecast for tomorrow?",
         "top1": "kb47",
-        "top1_score": 6.599002457309259,
+        "top1_score": 7.379125956861726,
         "unknown": [
           "forecast"
         ]
@@ -536,7 +556,7 @@
       {
         "q": "Can I get a driving licence in Croatia?",
         "top1": "kb75",
-        "top1_score": 2.823028305466077,
+        "top1_score": 2.807847471449469,
         "unknown": [
           "driving",
           "licence"
@@ -545,7 +565,7 @@
       {
         "q": "Where can I buy a used bicycle?",
         "top1": "kb43",
-        "top1_score": 4.493718480024218,
+        "top1_score": 4.465955414623762,
         "unknown": [
           "bicycle"
         ]
@@ -554,37 +574,41 @@
   },
   "chars": {
     "n": 78,
-    "top1": 0.9487179487179487,
+    "top1": 0.9230769230769231,
     "top3": 1.0,
-    "mrr": 0.9722222222222222,
+    "mrr": 0.9594017094017093,
     "threshold": 0.2379377534941601,
     "decisions_test_half": {
       "n_valid": 39,
       "n_off_topic": 8,
       "valid_answered": 31,
-      "valid_warning": 4,
-      "valid_refused": 4,
-      "valid_correct_shown": 33,
-      "off_topic_refused": 7,
-      "off_topic_warning": 1,
+      "valid_warning": 5,
+      "valid_refused": 3,
+      "valid_correct_shown": 31,
+      "off_topic_refused": 6,
+      "off_topic_warning": 2,
       "off_topic_answered": 0,
       "off_topic_not_refused": [
-        "What is the Wi-Fi password in the library?"
+        "What is the Wi-Fi password in the library?",
+        "Who is the rector of the University of Rijeka?"
       ]
     },
     "decisions_all": {
       "n_valid": 78,
       "n_off_topic": 16,
-      "valid_answered": 67,
-      "valid_warning": 4,
+      "valid_answered": 66,
+      "valid_warning": 5,
       "valid_refused": 7,
-      "valid_correct_shown": 68,
-      "off_topic_refused": 14,
-      "off_topic_warning": 2,
-      "off_topic_answered": 0,
+      "valid_correct_shown": 65,
+      "off_topic_refused": 11,
+      "off_topic_warning": 3,
+      "off_topic_answered": 2,
       "off_topic_not_refused": [
+        "Who won the football World Cup in 2018?",
         "Can I bring my cat to the dormitory?",
-        "What is the Wi-Fi password in the library?"
+        "What is the Wi-Fi password in the library?",
+        "How do I find a part-time job in Rijeka?",
+        "Who is the rector of the University of Rijeka?"
       ]
     },
     "by_set": {
@@ -596,35 +620,18 @@
       },
       "v1-moved": {
         "n": 1,
-        "top1": 0.0,
+        "top1": 1.0,
         "top3": 1.0,
-        "mrr": 0.5
+        "mrr": 1.0
       },
       "v2": {
         "n": 33,
-        "top1": 0.9090909090909091,
+        "top1": 0.8181818181818182,
         "top3": 1.0,
-        "mrr": 0.9494949494949495
+        "mrr": 0.904040404040404
       }
     },
     "failures_top1": [
-      {
-        "q": "Which nightclub is best on Saturday night?",
-        "gold": [
-          "kb73"
-        ],
-        "set": "v1-moved",
-        "top3": [
-          "kb33",
-          "kb73",
-          "kb69"
-        ],
-        "top1_score": 0.20007436513397805,
-        "rank": 2,
-        "unknown": [
-          "nightclub"
-        ]
-      },
       {
         "q": "Give me a list of the cafeterias run by the student centre.",
         "gold": [
@@ -637,7 +644,37 @@
           "kb50",
           "kb52"
         ],
-        "top1_score": 0.312389346157796,
+        "top1_score": 0.32563933407060847,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Where is the fish market?",
+        "gold": [
+          "kb54"
+        ],
+        "set": "v2",
+        "top3": [
+          "kb102",
+          "kb54",
+          "kb99"
+        ],
+        "top1_score": 0.4327846605949289,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Where can I swim in the sea?",
+        "gold": [
+          "kb58"
+        ],
+        "set": "v2",
+        "top3": [
+          "kb77",
+          "kb58",
+          "kb78"
+        ],
+        "top1_score": 0.20869259098108037,
         "rank": 2,
         "unknown": []
       },
@@ -653,7 +690,7 @@
           "kb21",
           "kb68"
         ],
-        "top1_score": 0.3196411312614291,
+        "top1_score": 0.28625602259148347,
         "rank": 3,
         "unknown": [
           "paperwork"
@@ -670,7 +707,22 @@
           "kb71",
           "kb56"
         ],
-        "top1_score": 0.22473250827965624,
+        "top1_score": 0.2060098264022716,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "How do I check the ferry times to the islands?",
+        "gold": [
+          "kb72"
+        ],
+        "set": "v2",
+        "top3": [
+          "kb100",
+          "kb72",
+          "kb71"
+        ],
+        "top1_score": 0.2968522446811948,
         "rank": 2,
         "unknown": []
       }
@@ -678,17 +730,14 @@
     "out_of_scope_rows": [
       {
         "q": "Who won the football World Cup in 2018?",
-        "top1": "kb61",
-        "top1_score": 0.1794023183472402,
-        "unknown": [
-          "football",
-          "cup"
-        ]
+        "top1": "kb76",
+        "top1_score": 0.3073511336808633,
+        "unknown": []
       },
       {
         "q": "How do I cook sarma?",
         "top1": "kb32",
-        "top1_score": 0.1352585552519503,
+        "top1_score": 0.1402766099675511,
         "unknown": [
           "cook",
           "sarma"
@@ -697,7 +746,7 @@
       {
         "q": "Can you recommend a laptop for programming?",
         "top1": "kb39",
-        "top1_score": 0.17496747252453823,
+        "top1_score": 0.150281130840723,
         "unknown": [
           "laptop"
         ]
@@ -705,18 +754,17 @@
       {
         "q": "What is the tuition fee for a master's degree in Zagreb?",
         "top1": "kb28",
-        "top1_score": 0.18890414136309858,
+        "top1_score": 0.18430490491110427,
         "unknown": [
           "tuition",
           "fee",
-          "master",
           "degree"
         ]
       },
       {
         "q": "How do I reset my Netflix password?",
         "top1": "kb26",
-        "top1_score": 0.09950358876458316,
+        "top1_score": 0.09772390740803966,
         "unknown": [
           "reset",
           "netflix",
@@ -726,31 +774,29 @@
       {
         "q": "What is the exam schedule for Database Systems at FIDIT?",
         "top1": "kb44",
-        "top1_score": 0.22313042574051833,
+        "top1_score": 0.21205576891866812,
         "unknown": [
           "database"
         ]
       },
       {
         "q": "What is the capital of Australia?",
-        "top1": "kb31",
-        "top1_score": 0.15574276969675785,
+        "top1": "kb91",
+        "top1_score": 0.23541706015871053,
         "unknown": [
           "australia"
         ]
       },
       {
         "q": "How do I open a Croatian bank account?",
-        "top1": "kb33",
-        "top1_score": 0.22694633971652545,
-        "unknown": [
-          "account"
-        ]
+        "top1": "kb103",
+        "top1_score": 0.22245839938029546,
+        "unknown": []
       },
       {
         "q": "Can I bring my cat to the dormitory?",
         "top1": "kb16",
-        "top1_score": 0.32030828555895924,
+        "top1_score": 0.3279292515907289,
         "unknown": [
           "cat"
         ]
@@ -758,23 +804,21 @@
       {
         "q": "What is the Wi-Fi password in the library?",
         "top1": "kb49",
-        "top1_score": 0.5020944370759338,
+        "top1_score": 0.46484073014412564,
         "unknown": [
           "password"
         ]
       },
       {
         "q": "How do I find a part-time job in Rijeka?",
-        "top1": "kb18",
-        "top1_score": 0.1377996070561067,
-        "unknown": [
-          "job"
-        ]
+        "top1": "kb103",
+        "top1_score": 0.23217190317959868,
+        "unknown": []
       },
       {
         "q": "Who is the rector of the University of Rijeka?",
-        "top1": "kb70",
-        "top1_score": 0.2241344297611489,
+        "top1": "kb105",
+        "top1_score": 0.26514590209436617,
         "unknown": [
           "rector"
         ]
@@ -782,13 +826,13 @@
       {
         "q": "How do I renew my Italian passport?",
         "top1": "kb37",
-        "top1_score": 0.206999667866457,
+        "top1_score": 0.17525868253648844,
         "unknown": []
       },
       {
         "q": "What is the weather forecast for tomorrow?",
         "top1": "kb47",
-        "top1_score": 0.20711240434774372,
+        "top1_score": 0.20894148509226826,
         "unknown": [
           "forecast"
         ]
@@ -796,7 +840,7 @@
       {
         "q": "Can I get a driving licence in Croatia?",
         "top1": "kb41",
-        "top1_score": 0.20678887092945464,
+        "top1_score": 0.19471989819319216,
         "unknown": [
           "driving",
           "licence"
@@ -805,7 +849,7 @@
       {
         "q": "Where can I buy a used bicycle?",
         "top1": "kb62",
-        "top1_score": 0.09657040336449416,
+        "top1_score": 0.1088058728802756,
         "unknown": [
           "bicycle"
         ]

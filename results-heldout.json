@@ -1,24 +1,24 @@
 {
   "tfidf": {
     "n": 30,
-    "top1": 0.9333333333333333,
+    "top1": 0.8666666666666667,
     "top3": 1.0,
-    "mrr": 0.9555555555555556,
+    "mrr": 0.9222222222222223,
     "threshold": 0.19166891835262034,
     "decisions": {
       "n_valid": 30,
       "n_off_topic": 16,
-      "valid_answered": 22,
+      "valid_answered": 23,
       "valid_warning": 5,
-      "valid_refused": 3,
-      "valid_correct_shown": 26,
+      "valid_refused": 2,
+      "valid_correct_shown": 24,
       "off_topic_refused": 13,
       "off_topic_warning": 3,
       "off_topic_answered": 0,
       "off_topic_not_refused": [
         "How do I apply for a scholarship from my home country?",
-        "Who is the dean of the Faculty of Economics?",
-        "Can you translate this sentence into Croatian?"
+        "Which laptop shop in Rijeka is cheapest?",
+        "Who is the dean of the Faculty of Economics?"
       ]
     },
     "failures_top1": [
@@ -35,7 +35,7 @@
           "kb70",
           "kb17"
         ],
-        "top1_score": 0.23572008399103883,
+        "top1_score": 0.22763915902148715,
         "rank": 3,
         "unknown": []
       },
@@ -50,8 +50,39 @@
           "kb50",
           "kb51"
         ],
-        "top1_score": 0.18664025669504264,
+        "top1_score": 0.19861892236577144,
         "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "Is there an art museum in Rijeka?",
+        "gold": [
+          "kb60"
+        ],
+        "set": "",
+        "top3": [
+          "kb97",
+          "kb60",
+          "kb95"
+        ],
+        "top1_score": 0.24726709995509064,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Can I take a ferry to an island from Rijeka?",
+        "gold": [
+          "kb72",
+          "kb71"
+        ],
+        "set": "",
+        "top3": [
+          "kb100",
+          "kb72",
+          "kb71"
+        ],
+        "top1_score": 0.21597021018599954,
+        "rank": 2,
         "unknown": []
       }
     ],
@@ -59,7 +90,7 @@
       {
         "q": "How do I apply for a scholarship from my home country?",
         "top1": "kb15",
-        "top1_score": 0.21285504958942542,
+        "top1_score": 0.21573547931573112,
         "unknown": [
           "scholarship"
         ]
@@ -67,7 +98,7 @@
       {
         "q": "What is the password for the student portal?",
         "top1": "kb21",
-        "top1_score": 0.1547554859393848,
+        "top1_score": 0.1633720745760233,
         "unknown": [
           "password",
           "portal"
@@ -76,15 +107,15 @@
       {
         "q": "Can my parents visit me in the dormitory for a week?",
         "top1": "kb16",
-        "top1_score": 0.1190578743297359,
+        "top1_score": 0.1251807241290453,
         "unknown": [
           "parents"
         ]
       },
       {
         "q": "Which laptop shop in Rijeka is cheapest?",
-        "top1": "kb33",
-        "top1_score": 0.18460838019623138,
+        "top1": "kb98",
+        "top1_score": 0.22165607026041634,
         "unknown": [
           "laptop",
           "cheapest"
@@ -93,7 +124,7 @@
       {
         "q": "How do I pay my phone bill online?",
         "top1": "kb03",
-        "top1_score": 0.10285245724324234,
+        "top1_score": 0.08264731304675937,
         "unknown": [
           "bill"
         ]
@@ -101,51 +132,45 @@
       {
         "q": "When is the exam for Business Communication?",
         "top1": "kb44",
-        "top1_score": 0.15993415027427887,
+        "top1_score": 0.16288355007585473,
         "unknown": [
           "business"
         ]
       },
       {
         "q": "Is there a Champions League match on TV tonight?",
-        "top1": "kb73",
-        "top1_score": 0.16022277341550548,
+        "top1": "kb76",
+        "top1_score": 0.15943546700612787,
         "unknown": [
-          "champions",
-          "league",
-          "match",
           "tv"
         ]
       },
       {
         "q": "How do I transfer money from an Italian bank?",
         "top1": "kb34",
-        "top1_score": 0.12021941563668985,
+        "top1_score": 0.11818266428956323,
         "unknown": [
           "transfer"
         ]
       },
       {
         "q": "What is the best gym membership in Rijeka?",
-        "top1": "kb17",
-        "top1_score": 0.10107029464356478,
-        "unknown": [
-          "membership"
-        ]
+        "top1": "kb87",
+        "top1_score": 0.08896694524462108,
+        "unknown": []
       },
       {
         "q": "Can I bring my car from Italy?",
-        "top1": "kb22",
-        "top1_score": 0.08880097579911948,
+        "top1": "kb88",
+        "top1_score": 0.12227006363998401,
         "unknown": [
-          "car",
-          "italy"
+          "car"
         ]
       },
       {
         "q": "How do I write a CV in Croatian?",
-        "top1": "kb38",
-        "top1_score": 0.11066072017810331,
+        "top1": "kb03",
+        "top1_score": 0.09743943200599445,
         "unknown": [
           "cv"
         ]
@@ -153,13 +178,13 @@
       {
         "q": "What is the weather in Zagreb today?",
         "top1": "kb47",
-        "top1_score": 0.13255641990622968,
+        "top1_score": 0.13943766055297008,
         "unknown": []
       },
       {
         "q": "Who is the dean of the Faculty of Economics?",
         "top1": "kb48",
-        "top1_score": 0.23475726250562912,
+        "top1_score": 0.2427415608477683,
         "unknown": [
           "dean",
           "economics"
@@ -167,8 +192,8 @@
       },
       {
         "q": "How long does it take to fly to New York?",
-        "top1": "kb31",
-        "top1_score": 0.0954362997143839,
+        "top1": "kb87",
+        "top1_score": 0.12862546841083025,
         "unknown": [
           "fly",
           "york"
@@ -177,7 +202,7 @@
       {
         "q": "Can you translate this sentence into Croatian?",
         "top1": "kb38",
-        "top1_score": 0.19765855804273194,
+        "top1_score": 0.16987099684967602,
         "unknown": [
           "translate",
           "sentence"
@@ -186,36 +211,53 @@
       {
         "q": "Where can I buy concert tickets for Ultra Europe?",
         "top1": "kb67",
-        "top1_score": 0.12046338677430934,
+        "top1_score": 0.0839444941477874,
         "unknown": [
-          "ultra",
-          "europe"
+          "ultra"
         ]
       }
     ]
   },
   "bm25": {
     "n": 30,
-    "top1": 0.9666666666666667,
+    "top1": 0.9,
     "top3": 1.0,
-    "mrr": 0.9777777777777777,
+    "mrr": 0.9388888888888889,
     "threshold": 7.049709390508623,
     "decisions": {
       "n_valid": 30,
       "n_off_topic": 16,
-      "valid_answered": 23,
-      "valid_warning": 4,
+      "valid_answered": 22,
+      "valid_warning": 5,
       "valid_refused": 3,
-      "valid_correct_shown": 26,
-      "off_topic_refused": 14,
-      "off_topic_warning": 2,
-      "off_topic_answered": 0,
+      "valid_correct_shown": 25,
+      "off_topic_refused": 11,
+      "off_topic_warning": 4,
+      "off_topic_answered": 1,
       "off_topic_not_refused": [
         "How do I apply for a scholarship from my home country?",
-        "How do I transfer money from an Italian bank?"
+        "Which laptop shop in Rijeka is cheapest?",
+        "Is there a Champions League match on TV tonight?",
+        "How do I transfer money from an Italian bank?",
+        "What is the weather in Zagreb today?"
       ]
     },
     "failures_top1": [
+      {
+        "q": "Will Italian help me in Rijeka?",
+        "gold": [
+          "kb37"
+        ],
+        "set": "",
+        "top3": [
+          "kb39",
+          "kb86",
+          "kb37"
+        ],
+        "top1_score": 6.093480981046079,
+        "rank": 3,
+        "unknown": []
+      },
       {
         "q": "Where can I eat pizza or coffee near the Trsat campus?",
         "gold": [
@@ -229,8 +271,24 @@
           "kb70",
           "kb17"
         ],
-        "top1_score": 9.812955224475951,
+        "top1_score": 9.474689344336998,
         "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "Can I take a ferry to an island from Rijeka?",
+        "gold": [
+          "kb72",
+          "kb71"
+        ],
+        "set": "",
+        "top3": [
+          "kb100",
+          "kb72",
+          "kb71"
+        ],
+        "top1_score": 10.532683256123997,
+        "rank": 2,
         "unknown": []
       }
     ],
@@ -238,15 +296,15 @@
       {
         "q": "How do I apply for a scholarship from my home country?",
         "top1": "kb08",
-        "top1_score": 7.4354635872154535,
+        "top1_score": 8.570168920924246,
         "unknown": [
           "scholarship"
         ]
       },
       {
         "q": "What is the password for the student portal?",
-        "top1": "kb21",
-        "top1_score": 0.861717727270408,
+        "top1": "kb103",
+        "top1_score": 1.71605319232517,
         "unknown": [
           "password",
           "portal"
@@ -254,16 +312,16 @@
       },
       {
         "q": "Can my parents visit me in the dormitory for a week?",
-        "top1": "kb74",
-        "top1_score": 5.670782951405032,
+        "top1": "kb16",
+        "top1_score": 6.18279108157274,
         "unknown": [
           "parents"
         ]
       },
       {
         "q": "Which laptop shop in Rijeka is cheapest?",
-        "top1": "kb33",
-        "top1_score": 6.141281276785585,
+        "top1": "kb98",
+        "top1_score": 8.137739369061672,
         "unknown": [
           "laptop",
           "cheapest"
@@ -271,8 +329,8 @@
       },
       {
         "q": "How do I pay my phone bill online?",
-        "top1": "kb03",
-        "top1_score": 5.252406873522613,
+        "top1": "kb34",
+        "top1_score": 5.03681877419101,
         "unknown": [
           "bill"
         ]
@@ -280,51 +338,45 @@
       {
         "q": "When is the exam for Business Communication?",
         "top1": "kb44",
-        "top1_score": 6.175421598630295,
+        "top1_score": 6.965394715027776,
         "unknown": [
           "business"
         ]
       },
       {
         "q": "Is there a Champions League match on TV tonight?",
-        "top1": "kb73",
-        "top1_score": 4.792773599339006,
+        "top1": "kb76",
+        "top1_score": 12.744349831524488,
         "unknown": [
-          "champions",
-          "league",
-          "match",
           "tv"
         ]
       },
       {
         "q": "How do I transfer money from an Italian bank?",
         "top1": "kb34",
-        "top1_score": 7.702213612852772,
+        "top1_score": 8.031385482250746,
         "unknown": [
           "transfer"
         ]
       },
       {
         "q": "What is the best gym membership in Rijeka?",
-        "top1": "kb17",
-        "top1_score": 4.5634380320789605,
-        "unknown": [
-          "membership"
-        ]
+        "top1": "kb87",
+        "top1_score": 6.313760675975999,
+        "unknown": []
       },
       {
         "q": "Can I bring my car from Italy?",
-        "top1": "kb22",
-        "top1_score": 2.8613101385715574,
+        "top1": "kb88",
+        "top1_score": 6.012248062510778,
         "unknown": [
-          "car",
-          "italy"
+          "car"
         ]
       },
       {
         "q": "How do I write a CV in Croatian?",
         "top1": "kb03",
-        "top1_score": 4.194297783986617,
+        "top1_score": 4.765175145358307,
         "unknown": [
           "cv"
         ]
@@ -332,13 +384,13 @@
       {
         "q": "What is the weather in Zagreb today?",
         "top1": "kb47",
-        "top1_score": 6.599002457309259,
+        "top1_score": 7.379125956861726,
         "unknown": []
       },
       {
         "q": "Who is the dean of the Faculty of Economics?",
         "top1": "kb48",
-        "top1_score": 3.988296522850551,
+        "top1_score": 4.696082639388462,
         "unknown": [
           "dean",
           "economics"
@@ -346,8 +398,8 @@
       },
       {
         "q": "How long does it take to fly to New York?",
-        "top1": "kb31",
-        "top1_score": 3.4043279092266774,
+        "top1": "kb87",
+        "top1_score": 4.0821801605824195,
         "unknown": [
           "fly",
           "york"
@@ -356,7 +408,7 @@
       {
         "q": "Can you translate this sentence into Croatian?",
         "top1": "kb38",
-        "top1_score": 4.1871314442989815,
+        "top1_score": 3.531044123428938,
         "unknown": [
           "translate",
           "sentence"
@@ -365,19 +417,18 @@
       {
         "q": "Where can I buy concert tickets for Ultra Europe?",
         "top1": "kb67",
-        "top1_score": 6.588067732009675,
+        "top1_score": 6.1704005294991155,
         "unknown": [
-          "ultra",
-          "europe"
+          "ultra"
         ]
       }
     ]
   },
   "chars": {
     "n": 30,
-    "top1": 0.9333333333333333,
+    "top1": 0.9,
     "top3": 1.0,
-    "mrr": 0.9555555555555556,
+    "mrr": 0.9388888888888889,
     "threshold": 0.2379377534941601,
     "decisions": {
       "n_valid": 30,
@@ -385,13 +436,13 @@
       "valid_answered": 23,
       "valid_warning": 5,
       "valid_refused": 2,
-      "valid_correct_shown": 27,
+      "valid_correct_shown": 26,
       "off_topic_refused": 13,
-      "off_topic_warning": 3,
-      "off_topic_answered": 0,
+      "off_topic_warning": 2,
+      "off_topic_answered": 1,
       "off_topic_not_refused": [
         "Can my parents visit me in the dormitory for a week?",
-        "Is there a Champions League match on TV tonight?",
+        "What is the best gym membership in Rijeka?",
         "Who is the dean of the Faculty of Economics?"
       ]
     },
@@ -407,7 +458,7 @@
           "kb26",
           "kb18"
         ],
-        "top1_score": 0.18483600312409343,
+        "top1_score": 0.19035196030860377,
         "rank": 3,
         "unknown": []
       },
@@ -424,8 +475,24 @@
           "kb48",
           "kb17"
         ],
-        "top1_score": 0.27617913072460365,
+        "top1_score": 0.2567678823135911,
         "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "Can I take a ferry to an island from Rijeka?",
+        "gold": [
+          "kb72",
+          "kb71"
+        ],
+        "set": "",
+        "top3": [
+          "kb100",
+          "kb71",
+          "kb72"
+        ],
+        "top1_score": 0.24954359822507485,
+        "rank": 2,
         "unknown": []
       }
     ],
@@ -433,7 +500,7 @@
       {
         "q": "How do I apply for a scholarship from my home country?",
         "top1": "kb08",
-        "top1_score": 0.21390242559482137,
+        "top1_score": 0.20370111192206114,
         "unknown": [
           "scholarship"
         ]
@@ -441,7 +508,7 @@
       {
         "q": "What is the password for the student portal?",
         "top1": "kb26",
-        "top1_score": 0.18854490800383944,
+        "top1_score": 0.2021119294868666,
         "unknown": [
           "password",
           "portal"
@@ -450,15 +517,15 @@
       {
         "q": "Can my parents visit me in the dormitory for a week?",
         "top1": "kb16",
-        "top1_score": 0.28096271244363746,
+        "top1_score": 0.2900133824659582,
         "unknown": [
           "parents"
         ]
       },
       {
         "q": "Which laptop shop in Rijeka is cheapest?",
-        "top1": "kb33",
-        "top1_score": 0.12920664624711434,
+        "top1": "kb98",
+        "top1_score": 0.15584940254915997,
         "unknown": [
           "laptop",
           "cheapest"
@@ -466,8 +533,8 @@
       },
       {
         "q": "How do I pay my phone bill online?",
-        "top1": "kb03",
-        "top1_score": 0.16420397206867,
+        "top1": "kb35",
+        "top1_score": 0.15020463523449348,
         "unknown": [
           "bill"
         ]
@@ -475,51 +542,45 @@
       {
         "q": "When is the exam for Business Communication?",
         "top1": "kb45",
-        "top1_score": 0.14132958678482335,
+        "top1_score": 0.14204360317548273,
         "unknown": [
           "business"
         ]
       },
       {
         "q": "Is there a Champions League match on TV tonight?",
-        "top1": "kb73",
-        "top1_score": 0.24540420472309024,
+        "top1": "kb76",
+        "top1_score": 0.22496912571363353,
         "unknown": [
-          "champions",
-          "league",
-          "match",
           "tv"
         ]
       },
       {
         "q": "How do I transfer money from an Italian bank?",
         "top1": "kb37",
-        "top1_score": 0.19609602484825578,
+        "top1_score": 0.16793296953571654,
         "unknown": [
           "transfer"
         ]
       },
       {
         "q": "What is the best gym membership in Rijeka?",
-        "top1": "kb18",
-        "top1_score": 0.11160666491813002,
-        "unknown": [
-          "membership"
-        ]
+        "top1": "kb87",
+        "top1_score": 0.23910825572585057,
+        "unknown": []
       },
       {
         "q": "Can I bring my car from Italy?",
-        "top1": "kb37",
-        "top1_score": 0.11252708741225889,
+        "top1": "kb88",
+        "top1_score": 0.15800356645150088,
         "unknown": [
-          "car",
-          "italy"
+          "car"
         ]
       },
       {
         "q": "How do I write a CV in Croatian?",
         "top1": "kb38",
-        "top1_score": 0.23760932201507726,
+        "top1_score": 0.20269880598769585,
         "unknown": [
           "cv"
         ]
@@ -527,13 +588,13 @@
       {
         "q": "What is the weather in Zagreb today?",
         "top1": "kb47",
-        "top1_score": 0.2095702425009775,
+        "top1_score": 0.2149644028567664,
         "unknown": []
       },
       {
         "q": "Who is the dean of the Faculty of Economics?",
         "top1": "kb48",
-        "top1_score": 0.24903547922435504,
+        "top1_score": 0.24075871593136544,
         "unknown": [
           "dean",
           "economics"
@@ -542,7 +603,7 @@
       {
         "q": "How long does it take to fly to New York?",
         "top1": "kb28",
-        "top1_score": 0.09725567576510218,
+        "top1_score": 0.10542914775421687,
         "unknown": [
           "fly",
           "york"
@@ -551,7 +612,7 @@
       {
         "q": "Can you translate this sentence into Croatian?",
         "top1": "kb38",
-        "top1_score": 0.21075974744991835,
+        "top1_score": 0.17853739781927777,
         "unknown": [
           "translate",
           "sentence"
@@ -560,10 +621,9 @@
       {
         "q": "Where can I buy concert tickets for Ultra Europe?",
         "top1": "kb25",
-        "top1_score": 0.23536948413912911,
+        "top1_score": 0.2097380625770847,
         "unknown": [
-          "ultra",
-          "europe"
+          "ultra"
         ]
       }
     ]

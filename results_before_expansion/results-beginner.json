@@ -1,0 +1,381 @@
+{
+  "tfidf": {
+    "n": 15,
+    "top1": 0.7333333333333333,
+    "top3": 0.8,
+    "mrr": 0.7678787878787878,
+    "threshold": 0.19166891835262034,
+    "decisions": {
+      "n_valid": 15,
+      "n_off_topic": 6,
+      "valid_answered": 14,
+      "valid_warning": 0,
+      "valid_refused": 1,
+      "valid_correct_shown": 14,
+      "off_topic_refused": 5,
+      "off_topic_warning": 1,
+      "off_topic_answered": 0,
+      "off_topic_not_refused": [
+        "How do I get a visa for the USA?"
+      ]
+    },
+    "failures_top1": [
+      {
+        "q": "Where is Rijeka?",
+        "gold": [
+          "kb75"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb49",
+          "kb14",
+          "kb28"
+        ],
+        "top1_score": 0.10910913473821907,
+        "rank": 12,
+        "unknown": []
+      },
+      {
+        "q": "Tell me about Rijeka",
+        "gold": [
+          "kb75"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb49",
+          "kb14",
+          "kb28"
+        ],
+        "top1_score": 0.10910913473821907,
+        "rank": 12,
+        "unknown": []
+      },
+      {
+        "q": "How do I get to Rijeka?",
+        "gold": [
+          "kb28"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb49",
+          "kb14",
+          "kb28"
+        ],
+        "top1_score": 0.10910913473821907,
+        "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "How expensive is it to live in Rijeka?",
+        "gold": [
+          "kb20"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb75",
+          "kb19",
+          "kb69"
+        ],
+        "top1_score": 0.11088813511545206,
+        "rank": 55,
+        "unknown": []
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Where is Split?",
+        "top1": "kb01",
+        "top1_score": 0.0,
+        "unknown": [
+          "split"
+        ]
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "top1": "kb75",
+        "top1_score": 0.07970597045829728,
+        "unknown": [
+          "italy"
+        ]
+      },
+      {
+        "q": "What is the weather like in London?",
+        "top1": "kb47",
+        "top1_score": 0.14985903253741453,
+        "unknown": [
+          "london"
+        ]
+      },
+      {
+        "q": "Who is the mayor of Rijeka?",
+        "top1": "kb49",
+        "top1_score": 0.10910913473821907,
+        "unknown": [
+          "mayor"
+        ]
+      },
+      {
+        "q": "How do I get a visa for the USA?",
+        "top1": "kb08",
+        "top1_score": 0.3085176229433569,
+        "unknown": [
+          "usa"
+        ]
+      },
+      {
+        "q": "Is Zagreb safe at night?",
+        "top1": "kb28",
+        "top1_score": 0.11085056989834817,
+        "unknown": []
+      }
+    ]
+  },
+  "bm25": {
+    "n": 15,
+    "top1": 0.8,
+    "top3": 0.9333333333333333,
+    "mrr": 0.8456565656565657,
+    "threshold": 7.049709390508623,
+    "decisions": {
+      "n_valid": 15,
+      "n_off_topic": 6,
+      "valid_answered": 15,
+      "valid_warning": 0,
+      "valid_refused": 0,
+      "valid_correct_shown": 15,
+      "off_topic_refused": 5,
+      "off_topic_warning": 1,
+      "off_topic_answered": 0,
+      "off_topic_not_refused": [
+        "How do I get a visa for the USA?"
+      ]
+    },
+    "failures_top1": [
+      {
+        "q": "Where is Rijeka?",
+        "gold": [
+          "kb75"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb28",
+          "kb14",
+          "kb75"
+        ],
+        "top1_score": 0.2609327517465304,
+        "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "Tell me about Rijeka",
+        "gold": [
+          "kb75"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb28",
+          "kb14",
+          "kb75"
+        ],
+        "top1_score": 0.2609327517465304,
+        "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "How expensive is it to live in Rijeka?",
+        "gold": [
+          "kb20"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb19",
+          "kb69",
+          "kb26"
+        ],
+        "top1_score": 3.922010505071963,
+        "rank": 55,
+        "unknown": []
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Where is Split?",
+        "top1": "kb01",
+        "top1_score": 0.0,
+        "unknown": [
+          "split"
+        ]
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "top1": "kb75",
+        "top1_score": 3.0801677532371916,
+        "unknown": [
+          "italy"
+        ]
+      },
+      {
+        "q": "What is the weather like in London?",
+        "top1": "kb47",
+        "top1_score": 6.599002457309259,
+        "unknown": [
+          "london"
+        ]
+      },
+      {
+        "q": "Who is the mayor of Rijeka?",
+        "top1": "kb28",
+        "top1_score": 0.2609327517465304,
+        "unknown": [
+          "mayor"
+        ]
+      },
+      {
+        "q": "How do I get a visa for the USA?",
+        "top1": "kb08",
+        "top1_score": 7.181082249537927,
+        "unknown": [
+          "usa"
+        ]
+      },
+      {
+        "q": "Is Zagreb safe at night?",
+        "top1": "kb28",
+        "top1_score": 5.791971082451497,
+        "unknown": []
+      }
+    ]
+  },
+  "chars": {
+    "n": 15,
+    "top1": 0.7333333333333333,
+    "top3": 0.8,
+    "mrr": 0.7822222222222222,
+    "threshold": 0.2379377534941601,
+    "decisions": {
+      "n_valid": 15,
+      "n_off_topic": 6,
+      "valid_answered": 15,
+      "valid_warning": 0,
+      "valid_refused": 0,
+      "valid_correct_shown": 15,
+      "off_topic_refused": 4,
+      "off_topic_warning": 2,
+      "off_topic_answered": 0,
+      "off_topic_not_refused": [
+        "What is the weather like in London?",
+        "How do I get a visa for the USA?"
+      ]
+    },
+    "failures_top1": [
+      {
+        "q": "Where is Rijeka?",
+        "gold": [
+          "kb75"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb14",
+          "kb49",
+          "kb74"
+        ],
+        "top1_score": 0.17299877639942787,
+        "rank": 10,
+        "unknown": []
+      },
+      {
+        "q": "Tell me about Rijeka",
+        "gold": [
+          "kb75"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb14",
+          "kb49",
+          "kb74"
+        ],
+        "top1_score": 0.17299877639942787,
+        "rank": 10,
+        "unknown": []
+      },
+      {
+        "q": "How do I get to Rijeka?",
+        "gold": [
+          "kb28"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb14",
+          "kb49",
+          "kb74"
+        ],
+        "top1_score": 0.17299877639942787,
+        "rank": 5,
+        "unknown": []
+      },
+      {
+        "q": "How expensive is it to live in Rijeka?",
+        "gold": [
+          "kb20"
+        ],
+        "set": "beginner",
+        "top3": [
+          "kb19",
+          "kb26",
+          "kb20"
+        ],
+        "top1_score": 0.20566666314467388,
+        "rank": 3,
+        "unknown": []
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Where is Split?",
+        "top1": "kb66",
+        "top1_score": 0.05690250972848,
+        "unknown": [
+          "split"
+        ]
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "top1": "kb31",
+        "top1_score": 0.19065005425395554,
+        "unknown": [
+          "italy"
+        ]
+      },
+      {
+        "q": "What is the weather like in London?",
+        "top1": "kb47",
+        "top1_score": 0.2395208836982178,
+        "unknown": [
+          "london"
+        ]
+      },
+      {
+        "q": "Who is the mayor of Rijeka?",
+        "top1": "kb61",
+        "top1_score": 0.1485688513436048,
+        "unknown": [
+          "mayor"
+        ]
+      },
+      {
+        "q": "How do I get a visa for the USA?",
+        "top1": "kb08",
+        "top1_score": 0.30913369157015724,
+        "unknown": [
+          "usa"
+        ]
+      },
+      {
+        "q": "Is Zagreb safe at night?",
+        "top1": "kb28",
+        "top1_score": 0.21237453513655,
+        "unknown": []
+      }
+    ]
+  }
+}

@@ -1,1448 +1,2386 @@
 {
-  "sources": {
-    "welcome": {
-      "name": "UNIRI Welcome Letter 2026/2027",
-      "url": "https://uniri.hr/wp-content/uploads/2026/05/UNIRI-Welcome-letter-2026-2027.pdf"
-    },
-    "guide": {
-      "name": "UNIRI International Student Guide (info pack 2026)",
-      "url": "https://uniri.hr/wp-content/uploads/2026/01/UNIRI_info-pack-2026.pdf"
-    },
-    "keydata": {
-      "name": "UNIRI Erasmus Key Data 2026/2027",
-      "url": "https://uniri.hr/wp-content/uploads/2026/03/Erasmus-Key-Data-2026-27.pdf"
-    },
-    "incoming": {
-      "name": "UNIRI page: Incoming Erasmus Students",
-      "url": "https://uniri.hr/en/about-university/international-relations-and-erasmus/incoming-erasmus-students"
-    },
-    "scri_food": {
-      "name": "Student Centre Rijeka: Student meals",
-      "url": "https://scri.uniri.hr/prehrana/",
-      "checked_on": "7 Dec 2026"
-    },
-    "scri_menus": {
-      "name": "SCRI daily menus and meal ordering",
-      "url": "https://app.scri.hr/marende?page=1",
-      "checked_on": "7 Dec 2026"
-    },
-    "scri_activities": {
-      "name": "SCRI activities for students",
-      "url": "https://scri.uniri.hr/slobodno-vrijeme/aktivnosti-za-sve/",
-      "checked_on": "7 Dec 2026"
-    },
-    "scri_trsat": {
-      "name": "SCRI Trsat student residence activities",
-      "url": "https://scri.uniri.hr/slobodno-vrijeme/slobodno-vrijeme-studenata-u-sn-trsat/",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_day": {
-      "name": "Visit Rijeka: A day in our city",
-      "url": "https://visitrijeka.hr/en/a-day-in-our-city/",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_home": {
-      "name": "Visit Rijeka: Official city visitor information",
-      "url": "https://visitrijeka.hr/en/",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_food": {
-      "name": "Visit Rijeka: Gastronomy",
-      "url": "https://visitrijeka.hr/en/gastronomy",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_beaches": {
-      "name": "Visit Rijeka: Beaches",
-      "url": "https://visitrijeka.hr/en/beaches/",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_culture": {
-      "name": "Visit Rijeka: Cultural and historical walks",
-      "url": "https://visitrijeka.hr/en/cultural-and-historical-walks",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_trsat": {
-      "name": "Visit Rijeka: Trsat",
-      "url": "https://visitrijeka.hr/en/trsat/",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_tunnel": {
-      "name": "Visit Rijeka: Rijeka Tunnel",
-      "url": "https://visitrijeka.hr/en/rijecki-tunel/",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_week": {
-      "name": "Visit Rijeka: Rijeka in a week",
-      "url": "https://visitrijeka.hr/en/rijeka-in-a-week",
-      "checked_on": "7 Dec 2026"
-    },
-    "visitrijeka_entertainment": {
-      "name": "Visit Rijeka: Entertainment and nightlife",
-      "url": "https://visitrijeka.hr/en/entertainment",
-      "checked_on": "7 Dec 2026"
-    },
-    "city_recreation": {
-      "name": "City of Rijeka: Recreation in nature",
-      "url": "https://www.rijeka.hr/en/themes-for-citizens/sport-and-recreation/recreation-in-rijeka/recreation-in-nature/",
-      "checked_on": "7 Dec 2026"
-    },
-    "autotrolej_tickets": {
-      "name": "Autotrolej: Monthly tickets",
-      "url": "https://www.autotrolej.hr/en/tickets/monthly-tickets/",
-      "checked_on": "7 Dec 2026"
-    },
-    "autotrolej_routes": {
-      "name": "Autotrolej: Routes and timetables",
-      "url": "https://www.autotrolej.hr/en/routes/",
-      "checked_on": "7 Dec 2026"
-    },
-    "uniri_transport": {
-      "name": "University of Rijeka: Student transport information",
-      "url": "https://uniri.hr/en/studies/general-information-for-the-students/",
-      "checked_on": "7 Dec 2026"
-    },
-    "hzpp_timetable": {
-      "name": "HŽ Passenger Transport: Timetable",
-      "url": "https://hzpp.hr/en/timetable",
-      "checked_on": "7 Dec 2026"
-    },
-    "arriva_routes": {
-      "name": "Arriva Croatia: Routes",
-      "url": "https://www.arriva.com.hr/en-us/routes",
-      "checked_on": "7 Dec 2026"
-    },
-    "jadrolinija": {
-      "name": "Jadrolinija: Sailing schedules",
-      "url": "https://www.jadrolinija.hr/en/homepage",
-      "checked_on": "7 Dec 2026"
-    }
+ "sources": {
+  "welcome": {
+   "name": "UNIRI Welcome Letter 2026/2027",
+   "url": "https://uniri.hr/wp-content/uploads/2026/05/UNIRI-Welcome-letter-2026-2027.pdf"
   },
-  "entries": [
-    {
-      "id": "kb01",
-      "topic": "academics",
-      "title": "Academic calendar",
-      "text": "The winter semester runs from early October to late January. The summer semester runs from early March to late June. Examination periods are in February, late June and early July. The International Student Guide also lists mid-June to mid-July for the summer exam period and September for the autumn exam period.",
-      "sources": [
-        "welcome",
-        "guide"
-      ],
-      "keywords": [
-        "semester dates",
-        "semester start",
-        "when classes start",
-        "academic calendar",
-        "exam period",
-        "term dates"
-      ]
-    },
-    {
-      "id": "kb02",
-      "topic": "academics",
-      "title": "Choosing courses",
-      "text": "Erasmus students can only choose courses from the faculty, academy or department that has an Erasmus bilateral agreement with their home university. Some faculties teach courses in English, while others offer tutorials or other arrangements, so check the faculty website or ask the faculty Erasmus coordinator.",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "course selection",
-        "choose courses",
-        "pick courses",
-        "courses in English",
-        "study programme"
-      ]
-    },
-    {
-      "id": "kb03",
-      "topic": "academics",
-      "title": "Online Learning Agreement signature",
-      "text": "If your home university uses the Online Learning Agreement (OLA), the person responsible at the host institution is the faculty Erasmus coordinator. Write the faculty coordinator's name and e-mail, not the contact of the International Mobility Office.",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "sign learning agreement",
-        "OLA",
-        "signature",
-        "host coordinator",
-        "Learning Agreement signature"
-      ]
-    },
-    {
-      "id": "kb04",
-      "topic": "academics",
-      "title": "Erasmus coordinator at the Faculty of Informatics and Digital Technologies (FIDIT)",
-      "text": "The Erasmus coordinator of the Faculty of Informatics and Digital Technologies is Assoc. Prof. Marija Brkić Bakarić, PhD (mbrkic@inf.uniri.hr, telephone +385 51 584 705, website www.inf.uniri.hr).",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "FIDIT coordinator",
-        "informatics",
-        "computer science faculty",
-        "faculty contact"
-      ]
-    },
-    {
-      "id": "kb05",
-      "topic": "application",
-      "title": "Nomination and application deadlines",
-      "text": "Your home university must nominate you first. Nomination deadlines are 1 June for the winter semester and full academic year, and 1 November for the summer semester. Application deadlines are 10 June for the winter semester and full year, and 10 November for the summer semester.",
-      "sources": [
-        "welcome",
-        "keydata"
-      ],
-      "keywords": [
-        "deadline",
-        "apply by",
-        "nomination",
-        "application deadline",
-        "last day to apply"
-      ]
-    },
-    {
-      "id": "kb06",
-      "topic": "application",
-      "title": "Application documents",
-      "text": "Apply with the Online Erasmus Application Form and upload these documents: the Erasmus Application Form signed by the student and the sending institution coordinators, a Learning Agreement proposal signed by the student and the sending institution coordinators, a Transcript of Records in English, a copy of the passport or ID card, and one passport-size photo.",
-      "sources": [
-        "welcome",
-        "keydata"
-      ],
-      "keywords": [
-        "application form",
-        "documents to upload",
-        "transcript",
-        "passport copy",
-        "how to apply for Erasmus"
-      ]
-    },
-    {
-      "id": "kb07",
-      "topic": "application",
-      "title": "Acceptance letter",
-      "text": "Students with complete applications who are accepted by the faculty receive an Acceptance letter by the end of July for the winter semester or whole academic year, and by the end of December for the summer semester. The faculties decide whether the proposed study programme is feasible and whether the student is accepted.",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "acceptance letter",
-        "admission result",
-        "when will I know",
-        "confirmation letter"
-      ]
-    },
-    {
-      "id": "kb08",
-      "topic": "visa",
-      "title": "Visa",
-      "text": "Citizens of EU countries, Iceland, Liechtenstein, Norway and Switzerland do not need a visa to travel within the EU. Nationals of countries with a visa requirement must get an entry visa for Croatia from a Croatian diplomatic mission or consulate in their home country well before arrival. A visa application can be submitted no sooner than three months before the intended trip.",
-      "sources": [
-        "welcome",
-        "guide"
-      ],
-      "keywords": [
-        "visa",
-        "entry visa",
-        "non-EU",
-        "EU citizens",
-        "travel documents"
-      ]
-    },
-    {
-      "id": "kb09",
-      "topic": "residence",
-      "title": "Residence permit for EU, Iceland, Liechtenstein, Norway and Switzerland citizens",
-      "text": "EU citizens and citizens of Iceland, Liechtenstein, Norway and Switzerland must apply in person for a residence permit at the Primorsko-Goranska County Police Administration within 3 months of arriving in Croatia. Erasmus+ students apply for the first temporary stay permit in person at a local police administration or police station.",
-      "sources": [
-        "welcome",
-        "guide"
-      ],
-      "keywords": [
-        "residence permit EU",
-        "registration EU citizens",
-        "temporary stay",
-        "police registration"
-      ]
-    },
-    {
-      "id": "kb10",
-      "topic": "residence",
-      "title": "Address registration for non-EU citizens (Welcome Letter)",
-      "text": "Hotels and student dormitories register their foreign guests with the Primorsko-Goranska County Police Administration. Foreign citizens from outside the EU, Iceland, Liechtenstein, Norway and Switzerland who stay in an apartment must register their address, or a change of address, in person at the police administration within forty-eight hours of arrival, not counting weekends.",
-      "caution": "The International Student Guide gives a different deadline of 24 hours. Confirm the current requirement with the police before relying on either deadline.",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "register address",
-        "address registration",
-        "apartment registration",
-        "48 hours",
-        "change of address"
-      ]
-    },
-    {
-      "id": "kb11",
-      "topic": "residence",
-      "title": "Address registration documents (Student Guide)",
-      "text": "The International Student Guide says non-EU nationals staying in a flat register their address at the nearest police station within twenty-four hours of arrival, excluding weekends. The documents are the passport (original and copy), the form from the police administration, the landlord's valid Croatian ID, and four copies of the tenancy contract and the owner's certificate, notarized. Note that this differs from the 48 hours in the Welcome Letter, so check with the police.",
-      "caution": "This differs from the Welcome Letter's 48-hour deadline. Confirm the current requirement with the police before relying on either deadline.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "register address",
-        "address registration",
-        "documents for registration",
-        "24 hours",
-        "flat"
-      ]
-    },
-    {
-      "id": "kb12",
-      "topic": "residence",
-      "title": "Documents for the residence permit (first temporary stay permit)",
-      "text": "For the first temporary stay permit you need: Form 1a, two colour photographs (35 x 45 mm), a valid travel document (original and copy), an official confirmation of residence such as a notarized lease or owner's statement, a copy of the health insurance policy, proof of subsistence means of about 300 EUR not older than 6 months, the Acceptance letter from the University of Rijeka as proof of Erasmus status, and a copy of the OIB personal identification number.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "residence permit documents",
-        "what to bring to the police",
-        "temporary stay permit",
-        "Form 1a",
-        "proof of funds"
-      ]
-    },
-    {
-      "id": "kb13",
-      "topic": "residence",
-      "title": "Validity and renewal of the permit",
-      "text": "A temporary stay permit is valid for up to 1 year. An application to extend it must be submitted to a police administration or police station no later than 30 days before the existing permit expires. If you do not apply for the extension you will be fined.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "extend permit",
-        "renew permit",
-        "permit expiry",
-        "fine",
-        "permit validity"
-      ]
-    },
-    {
-      "id": "kb14",
-      "topic": "residence",
-      "title": "Police office for foreigners in Rijeka",
-      "text": "The Department for Foreigners of the Primorsko-Goranska County Police Administration is at Rijeka Police Station, Trg žrtava fašizma 3, 51000 Rijeka, telephone +385 51 430 333. There is also an office at Opatija Police Station, Maršala Tita 151.",
-      "sources": [
-        "welcome",
-        "guide"
-      ],
-      "keywords": [
-        "police station",
-        "foreigners office",
-        "police address",
-        "immigration office"
-      ]
-    },
-    {
-      "id": "kb15",
-      "topic": "health",
-      "title": "Health insurance",
-      "text": "All foreign students must have health insurance during their stay in Croatia. The best option is a plan from the home country that covers Croatia. EU citizens and citizens of Iceland, Liechtenstein, Norway and Switzerland can get the European Health Insurance Card (EHIC) free of charge from their home country before departure. The EHIC does not cover private medical care and is not a substitute for travel insurance, so it is advisable to have both.",
-      "sources": [
-        "welcome",
-        "guide"
-      ],
-      "keywords": [
-        "EHIC",
-        "health insurance card",
-        "insurance",
-        "doctor costs",
-        "travel insurance"
-      ]
-    },
-    {
-      "id": "kb16",
-      "topic": "accommodation",
-      "title": "Applying for a student dormitory",
-      "text": "The application period for the student dormitories is 15 May to 31 May for the upcoming academic year, and earlier applications are not considered. Send an email to dom@scri.hr with a Learning Agreement signed at least by the sending institution, the exact dates of your stay, the preferred dormitory (Trsat and/or Ivan Goran Kovačić) and the preferred room type (single or double). Results are sent by 20 June. Late applicants and applicants without a place go on a waiting list. The number of beds for Erasmus students is limited.",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "dorm",
-        "dorm application",
-        "dormitory application",
-        "student housing",
-        "waiting list",
-        "dorm results",
-        "no dorm place"
-      ]
-    },
-    {
-      "id": "kb17",
-      "topic": "accommodation",
-      "title": "Dormitory facilities",
-      "text": "Student dormitory Trsat on the Campus has 36 beds for Erasmus students, a laundry room, a classroom, a computer room, a fitness room, a restaurant, a pizzeria and a coffee bar. Student dormitory Ivan Goran Kovačić is at Franje Čandeka 4 and has a laundry room, a computer room, restaurant Mini, a small gym and sports fields. All rooms have free internet access.",
-      "sources": [
-        "guide",
-        "welcome"
-      ],
-      "keywords": [
-        "dorm",
-        "dorm facilities",
-        "gym",
-        "laundry",
-        "internet",
-        "Trsat dorm",
-        "Ivan Goran Kovacic"
-      ]
-    },
-    {
-      "id": "kb18",
-      "topic": "accommodation",
-      "title": "Private housing and rent prices",
-      "text": "ESN Rijeka and your Erasmus buddy can help you find private accommodation. Estimated prices are 250 to 350 EUR per month for a room with a landlord and 400 to 600 EUR per month for a flat. The best time to look for an apartment is August and early September, and in February between semesters. The worst period is late September and October, when many students search and prices are higher.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "private accommodation",
-        "rent",
-        "apartment",
-        "flat",
-        "room price",
-        "housing search"
-      ]
-    },
-    {
-      "id": "kb19",
-      "topic": "accommodation",
-      "title": "Hostels and hotels",
-      "text": "Hotels in the region are expensive, about 100 EUR per day and more. HI Hostel Rijeka is a 19th century villa in the Pećine neighbourhood with 61 beds, and Erasmus students receive a 20 percent discount on its rates. Booking in advance is strongly recommended.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "hostel",
-        "hotel",
-        "short stay",
-        "temporary accommodation",
-        "first nights"
-      ]
-    },
-    {
-      "id": "kb20",
-      "topic": "money",
-      "title": "Living costs",
-      "text": "The guide estimates the monthly cost of living at around 830 EUR: about 500 EUR for accommodation and utilities, 300 EUR for food and 30 EUR for public transport. Much depends on your lifestyle and housing. Example prices are bread 1.5 EUR, coffee 2 EUR, beer 3 EUR, hamburger 7 EUR and pizza 12 EUR.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "budget",
-        "cost of living",
-        "monthly expenses",
-        "how much money",
-        "prices"
-      ],
-      "intent": "cost"
-    },
-    {
-      "id": "kb21",
-      "topic": "student life",
-      "title": "Student card (X-card)",
-      "text": "Erasmus students are entitled to a student identity card (X-card) during their stay. The faculty provides it. It proves student status, lets you eat in student cafeterias and restaurants at a reduced price, and gives discounts on some tickets and services.",
-      "sources": [
-        "welcome",
-        "guide"
-      ],
-      "keywords": [
-        "X-card",
-        "student card",
-        "student ID",
-        "discounts"
-      ]
-    },
-    {
-      "id": "kb22",
-      "topic": "student life",
-      "title": "OIB personal identification number (Welcome Letter)",
-      "text": "To obtain the X-card you must first apply for the personal identification number (OIB in Croatian) at the Tax Department at Riva 10, Rijeka. Fill in the form you receive there and bring the original passport and a copy. You receive the OIB number the same day.",
-      "caution": "The International Student Guide lists a different Tax Department address (Riva 2). Confirm the current address before travelling.",
-      "sources": [
-        "welcome"
-      ],
-      "keywords": [
-        "OIB",
-        "tax number",
-        "personal identification number",
-        "tax office"
-      ]
-    },
-    {
-      "id": "kb23",
-      "topic": "student life",
-      "title": "OIB personal identification number (Student Guide)",
-      "text": "The International Student Guide also explains that students apply for the OIB at the Tax Department (the guide gives the address as Riva 2, Rijeka), with the original passport and a copy, and the number is issued on the same day. The Welcome Letter gives Riva 10, so confirm the address before going.",
-      "caution": "This differs from the Welcome Letter's Riva 10 address. Confirm the current address before travelling.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "OIB",
-        "tax number",
-        "personal identification number",
-        "tax office"
-      ]
-    },
-    {
-      "id": "kb24",
-      "topic": "student life",
-      "title": "Subsidized student restaurants",
-      "text": "You can use the X-card for subsidized meals at restaurant Kampus (Radmile Matejčić 5), restaurant Indeks, also written Index (Krešimirova 18), restaurant Mini (Čandekova 4) and Slano i slatko (Trg 128. brigade Republike Hrvatske). A full list of student restaurants and coffee shops is on the Student Centre website.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "student restaurant",
-        "subsidized meals",
-        "X-card meals",
-        "canteen",
-        "Indeks",
-        "Index"
-      ]
-    },
-    {
-      "id": "kb25",
-      "topic": "transport",
-      "title": "Bus tickets and prices",
-      "text": "Local buses are run by Autotrolej. Prices listed in the guide for city lines are a monthly pass of 21.37 EUR for students and 44.06 EUR for non-students, a one-way ticket of 2.00 EUR (only on the bus), a round-trip ticket of 2.80 EUR from newsstands, a day ticket of 3.19 EUR and a weekly ticket of 12.74 EUR. The guide was printed some time ago, so check current prices.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "bus ticket price",
-        "fare",
-        "monthly pass",
-        "single ticket",
-        "day ticket"
-      ],
-      "caution": "These prices come from the International Student Guide (copyright 2024). Autotrolej's own price page lists a student monthly ticket at €22 for zone 1 (see the student monthly ticket passage). Confirm the current fare with Autotrolej before buying."
-    },
-    {
-      "id": "kb26",
-      "topic": "transport",
-      "title": "Getting a student bus pass",
-      "text": "For a monthly student bus pass, bring a photo (3 x 3.5 cm), a certificate of attendance from your faculty's administrative office and a completed, verified application for a bus pass, which you can get at the Autotrolej office on Jelačić Square. Visitors who are not students can also buy a slightly more expensive pass with an easier procedure.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "bus pass",
-        "student bus pass",
-        "how to get bus pass",
-        "Autotrolej office"
-      ],
-      "caution": "The University of Rijeka and Autotrolej pages describe the requirements differently (see the student bus pass application passage). Confirm the current documents with Autotrolej before you go."
-    },
-    {
-      "id": "kb27",
-      "topic": "transport",
-      "title": "Getting to Opatija",
-      "text": "A local bus, line 32, runs from Jelačić Square in Rijeka to Opatija approximately every 20 minutes.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "Opatija",
-        "bus to Opatija",
-        "line 32"
-      ]
-    },
-    {
-      "id": "kb28",
-      "topic": "transport",
-      "title": "Travelling to Rijeka",
-      "text": "From Zagreb the Inter-City train takes less than 3 hours and runs twice a day, and there are direct trains from Ljubljana, Budapest, Munich and Vienna. Rijeka Airport is on the island of Krk, about 27 km from the centre, and a bus takes about 45 minutes. Zagreb Airport is 175 km away with a direct bus to Rijeka taking about 2 hours. Trieste, Pula and Ljubljana airports are also relatively close. Arriva runs international coach connections.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "train",
-        "airport",
-        "travel to Rijeka",
-        "Zagreb airport",
-        "arrival",
-        "coach",
-        "how to get to Rijeka",
-        "get to Rijeka",
-        "how far from Zagreb"
-      ],
-      "intent": "travel"
-    },
-    {
-      "id": "kb29",
-      "topic": "transport",
-      "title": "Taxi stands",
-      "text": "There are taxi stands at the bus station (Trg Žabica 1), in the city centre at Jelačić Square and at the railway station (Krešimirova 5). A full list of taxi providers is on the visitRijeka website.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "taxi",
-        "cab",
-        "taxi stand"
-      ]
-    },
-    {
-      "id": "kb30",
-      "topic": "emergency",
-      "title": "Emergency numbers",
-      "text": "The unique emergency number is 112. Police 192, fire brigade 193, ambulance (Emergency Medical Service) 194, sea rescue 195. The University of Rijeka switchboard is +385 51 406 500 and the Student Counselling Centre is +385 51 265 841.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "emergency",
-        "112",
-        "police number",
-        "ambulance",
-        "help"
-      ]
-    },
-    {
-      "id": "kb31",
-      "topic": "health",
-      "title": "Hospitals in Rijeka",
-      "text": "Rijeka has three hospital locations. The main hospital is at Krešimirova 42 (telephone +385 51 658 111). Hospital Sušak is at Tome Strižića 3 (telephone +385 51 407 111), and the new Sušak hospital complex for women's and children's healthcare is at Vjekoslava Dukića 7. Opatija has a health-care centre.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "hospital",
-        "doctor",
-        "emergency room",
-        "KBC"
-      ]
-    },
-    {
-      "id": "kb32",
-      "topic": "health",
-      "title": "Pharmacies",
-      "text": "Pharmacies are normally open from 8 to 20 h. The pharmacy Centar at Riva 18, near the beginning of Korzo, is open 24 hours a day.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "pharmacy",
-        "medicine",
-        "night pharmacy",
-        "24 hours"
-      ]
-    },
-    {
-      "id": "kb33",
-      "topic": "daily life",
-      "title": "Shop and bank opening hours",
-      "text": "Shops are usually open on weekdays from 8 to 20 h and on Saturdays until noon. Sunday work is generally prohibited, but shops may open up to 16 Sundays a year. Supermarkets are usually open from 7 h until 21 or 22 h. Banks are open on weekdays from 8 to 19 h and on Saturdays until 12 h. Post offices are usually open from 7 to 20 h and on Saturdays until 13 h.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "opening hours",
-        "shops",
-        "supermarket",
-        "Sunday",
-        "bank hours",
-        "post office"
-      ]
-    },
-    {
-      "id": "kb34",
-      "topic": "daily life",
-      "title": "Currency and payments",
-      "text": "The currency is the euro. Visa, Diners Club and Mastercard are accepted almost everywhere, and ATMs are easy to find. Foreign currency can be exchanged at banks, exchange offices and post offices.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "card payment",
-        "pay by card",
-        "credit card",
-        "debit card",
-        "cash",
-        "ATM",
-        "money exchange",
-        "euro"
-      ]
-    },
-    {
-      "id": "kb35",
-      "topic": "daily life",
-      "title": "Mobile phones and SIM cards",
-      "text": "Arrange roaming with your home provider before departure if you need it. In Croatia the three networks are A1, T-Mobile and Telemach, and you can buy a prepaid start package. Free Wi-Fi is available in most hotels, restaurants, bars and public places.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "SIM card",
-        "phone",
-        "mobile",
-        "internet",
-        "Wi-Fi",
-        "roaming"
-      ]
-    },
-    {
-      "id": "kb36",
-      "topic": "daily life",
-      "title": "Electricity and tap water",
-      "text": "Croatia uses 220 to 230 V at 50 Hz and type F (Schuko) sockets, so you may need a plug adapter. Tap water is drinkable. No vaccination is required.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "plug",
-        "adapter",
-        "socket",
-        "tap water",
-        "drinking water",
-        "vaccination"
-      ]
-    },
-    {
-      "id": "kb37",
-      "topic": "language",
-      "title": "Languages spoken",
-      "text": "The official language is Croatian. In the coastal region Italian can be useful because the local population speaks a related dialect. Most younger people and officials speak English, so you should have no trouble getting around if you know English.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "language",
-        "English",
-        "Italian",
-        "Croatian"
-      ]
-    },
-    {
-      "id": "kb38",
-      "topic": "language",
-      "title": "Croatian language courses",
-      "text": "The Rijeka School of Croatian Studies (Faculty of Humanities and Social Sciences) offers Croatian as a Foreign Language 1 (beginner), 2 (intermediate) and 3 (advanced). Each course has 60 lessons, two hours twice a week, and is worth 4 ECTS credits. The courses are part of the Learning Agreement, so tell your host Erasmus coordinator. The Welcome Day also gives information on Croatian language courses.",
-      "sources": [
-        "guide",
-        "incoming"
-      ],
-      "keywords": [
-        "Croatian course",
-        "language course",
-        "learn Croatian",
-        "ECTS"
-      ]
-    },
-    {
-      "id": "kb39",
-      "topic": "student life",
-      "title": "ESN Rijeka and the buddy programme",
-      "text": "ESN Rijeka is a voluntary student organisation, \"Students helping students\". It runs a buddy programme that pairs you with a local student who helps with information, accommodation and administration, a welcome week each semester, excursions and events, and sells the ESNcard for discounts. Contact: esn.rijeka@gmail.com or the Facebook page ErasmusRijeka.",
-      "sources": [
-        "guide",
-        "keydata"
-      ],
-      "caution": "ESN Rijeka's events page was unavailable when checked on 7 Dec 2026. Verify current events and contact details before relying on information in this university guide.",
-      "keywords": [
-        "ESN",
-        "buddy",
-        "Erasmus Student Network",
-        "ESNcard",
-        "meet people"
-      ]
-    },
-    {
-      "id": "kb40",
-      "topic": "contacts",
-      "title": "International Mobility Office contact and hours",
-      "text": "The International Mobility Centre is at Radmile Matejčić 3, in the Faculty of Civil Engineering building, room G-033. Telephone +385 51 584 840 to 584 844, e-mail international@uniri.hr. Opening hours for international students are Monday to Friday, 8.00 to 10.30 and 13.00 to 14.30.",
-      "sources": [
-        "welcome",
-        "keydata",
-        "incoming"
-      ],
-      "keywords": [
-        "Erasmus office",
-        "international office",
-        "office hours",
-        "contact",
-        "email"
-      ]
-    },
-    {
-      "id": "kb41",
-      "topic": "student life",
-      "title": "Welcome Day",
-      "text": "The International Mobility Office and the faculties organise Welcome Days. You are informed of the dates and programme by e-mail after registration. At the Welcome Day you meet the staff and get information about the University, living and studying in Croatia, health insurance, residence regulations and Croatian language courses.",
-      "sources": [
-        "welcome",
-        "incoming"
-      ],
-      "keywords": [
-        "Welcome Day",
-        "orientation",
-        "introduction day"
-      ]
-    },
-    {
-      "id": "kb42",
-      "topic": "support",
-      "title": "Student support services",
-      "text": "The University Counselling Centre (Radmile Matejčić 3) offers free services: psychological counselling (ssc@ssc.uniri.hr, +385 51 265 841), the Office for Students with Disabilities (uredssi@uniri.hr, +385 51 265 844) and the Career Office (karijere@uniri.hr, +385 51 584 757). The university also has a diversity and inclusion contact at diversity@uniri.hr.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "counselling",
-        "mental health",
-        "psychologist",
-        "disability",
-        "career office"
-      ]
-    },
-    {
-      "id": "kb43",
-      "topic": "academics",
-      "title": "Grading system",
-      "text": "Croatian grades range from 1 to 5, where 1 is the lowest and 5 is the highest. Grade 5 is excellent, 4 very good, 3 good, 2 satisfactory and 1 unsatisfactory. An ECTS-compatible grading system from A to F is also used.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "grades",
-        "grading scale",
-        "ECTS grades",
-        "marks"
-      ]
-    },
-    {
-      "id": "kb44",
-      "topic": "academics",
-      "title": "Teaching system",
-      "text": "Most studies combine theoretical lectures with practical work, often in seminars for a limited number of students. Final assessment is usually at the end of the semester or year with written and oral examinations, often based on performance during the semester.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "exams",
-        "lectures",
-        "seminars",
-        "oral exam",
-        "written exam"
-      ]
-    },
-    {
-      "id": "kb45",
-      "topic": "culture",
-      "title": "Customs and personal space",
-      "text": "Croatia, like many Mediterranean countries, has a smaller interpersonal distance, so it is common for people to stand close when talking, waiting in line or in crowded places. Warm relationships and friendly communication styles, even with strangers, are typical. Food and drinks play an important role in the culture. Croatia is generally safe, and the main risk is pickpocketing in crowded tourist areas in summer.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "culture",
-        "personal space",
-        "safety",
-        "safe",
-        "customs",
-        "pickpocket"
-      ]
-    },
-    {
-      "id": "kb46",
-      "topic": "daily life",
-      "title": "National holidays",
-      "text": "National holidays are 1 January, 6 January (Epiphany), Easter and Easter Monday, 1 May, 30 May (Statehood Day), Corpus Christi, 22 June (Anti-Fascism Day), 5 August (Victory and Homeland Gratitude Day), 15 August (Assumption), 1 November (All Saints' Day), 18 November (Remembrance Day) and 25 and 26 December.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "public holidays",
-        "national holidays",
-        "days off"
-      ]
-    },
-    {
-      "id": "kb47",
-      "topic": "daily life",
-      "title": "Climate and weather",
-      "text": "Rijeka has a Mediterranean climate with warm summers and relatively mild winters. January averages about 5.2 degrees Celsius and July about 23 degrees, and rain is not unusual. The cold bora wind can blow down the mountains and cause a sudden drop in temperature, the sirocco brings cloud and rain, and the mistral cools hot summer days.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "weather",
-        "climate",
-        "temperature",
-        "bora",
-        "winter",
-        "rain"
-      ]
-    },
-    {
-      "id": "kb48",
-      "topic": "campus",
-      "title": "Trsat campus",
-      "text": "The University Campus in Trsat is home to the Academy of Applied Arts, the Faculty of Humanities and Social Sciences, the Faculty of Teacher Education, the Faculty of Civil Engineering, the Faculty of Mathematics, the Faculty of Informatics and Digital Technologies, the Faculty of Physics, the Faculty of Biotechnology and Drug Research and the Faculty of Speech and Language Pathology.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "campus",
-        "faculties",
-        "university campus",
-        "Trsat campus"
-      ]
-    },
-    {
-      "id": "kb49",
-      "topic": "student life",
-      "title": "Libraries",
-      "text": "The University Library Rijeka is at Dolac 1 (posudba@svkri.hr) and the City Library Rijeka is at Krešimirova 26.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "library",
-        "study place",
-        "books"
-      ]
-    },
-    {
-      "id": "kb50",
-      "topic": "food",
-      "title": "Affordable student meals in Rijeka",
-      "text": "For affordable meals, students can start with the Student Centre Rijeka (SCRI) dining service. SCRI operates student restaurants including Index, Kampus, Mini and Slano & Slatko, as well as several bistros and cafeterias. Eligible students can use subsidized student meals; check current eligibility, subsidy and prices with SCRI. Today's menus are published online.",
-      "keywords": [
-        "cheap food",
-        "low cost lunch",
-        "student canteen",
-        "student cafeteria",
-        "student restaurant",
-        "subsidized meals",
-        "subsidised meals",
-        "affordable meals"
-      ],
-      "sources": [
-        "scri_food",
-        "scri_menus",
-        "guide"
-      ]
-    },
-    {
-      "id": "kb51",
-      "topic": "food",
-      "title": "Today's student meal menus and prices",
-      "text": "SCRI publishes daily menus for its food venues and a current price list. Menus and prices can change, so open the live SCRI menu and price pages before choosing where to eat. SCRI's dining venues include restaurants, bistros, a buffet, cafes and a canteen.",
-      "keywords": [
-        "today menu",
-        "daily menu",
-        "what to eat",
-        "meal prices",
-        "canteen menu",
-        "student food",
-        "lunch today"
-      ],
-      "sources": [
-        "scri_food",
-        "scri_menus"
-      ]
-    },
-    {
-      "id": "kb52",
-      "topic": "food",
-      "title": "Where students can eat at SCRI",
-      "text": "SCRI's student dining network includes the restaurants Index, Kampus, Mini and Slano & Slatko; bistros Mul, Pomorac, Pravri, Riteh and EFRI; the Medicinar buffet; and Dentina canteen. Check the SCRI page for current locations, opening notices, menus and prices.",
-      "keywords": [
-        "where to eat",
-        "cheap restaurants",
-        "cafeteria locations",
-        "student food places",
-        "student canteens",
-        "food on campus"
-      ],
-      "sources": [
-        "scri_food"
-      ]
-    },
-    {
-      "id": "kb53",
-      "topic": "food",
-      "title": "Ordering a weekday meal from SCRI",
-      "text": "SCRI's marenda service offers weekday meal orders for pickup at listed locations. The page says orders are accepted by 9:00 on weekdays and are not accepted on weekends or public holidays. Pickup locations and the current offer can change, so check the live ordering page before going.",
-      "keywords": [
-        "marenda",
-        "order lunch",
-        "meal takeaway",
-        "weekday meal",
-        "food pickup",
-        "lunch order"
-      ],
-      "sources": [
-        "scri_menus"
-      ]
-    },
-    {
-      "id": "kb54",
-      "topic": "food",
-      "title": "Affordable local food near Rijeka City Market",
-      "text": "Visit Rijeka's city guide recommends the City Market, also called Placa, for fresh food and nearby taverns where visitors can eat at a good price. It is a useful place to explore local produce and fish-market food. Restaurant menus and prices vary, so check the venue directly.",
-      "keywords": [
-        "cheap lunch",
-        "affordable food",
-        "local market",
-        "Placa",
-        "fish market",
-        "budget meals",
-        "Rijeka market"
-      ],
-      "sources": [
-        "visitrijeka_day"
-      ]
-    },
-    {
-      "id": "kb55",
-      "topic": "food",
-      "title": "Rijeka food and dietary options",
-      "text": "The Rijeka Tourist Board's gastronomy guide lists restaurants and food experiences across categories such as local produce, seafood, vegan dishes and international flavours. Use its current directory to find places that fit your preferences, then check each restaurant's menu, opening hours and prices directly.",
-      "keywords": [
-        "vegan",
-        "vegetarian",
-        "seafood",
-        "restaurants",
-        "food recommendations",
-        "local cuisine",
-        "where to eat",
-        "dietary"
-      ],
-      "sources": [
-        "visitrijeka_food"
-      ]
-    },
-    {
-      "id": "kb56",
-      "topic": "places",
-      "title": "A first walk through Rijeka city centre",
-      "text": "For a first walk, Visit Rijeka suggests starting on Korzo, the main city promenade, then exploring the City Tower, the old town, the Roman Gate, St Vitus Cathedral and nearby museums. The City Market and waterfront are also close to the centre. Many central sights can be visited on foot.",
-      "keywords": [
-        "things to do",
-        "sightseeing",
-        "city center",
-        "city centre",
-        "old town",
-        "walking tour",
-        "tourist attractions",
-        "first visit"
-      ],
-      "sources": [
-        "visitrijeka_day"
-      ]
-    },
-    {
-      "id": "kb57",
-      "topic": "places",
-      "title": "Trsat Castle, shrine and steps",
-      "text": "Trsat is a hilltop area with views over Rijeka and Kvarner. Visitors can explore Trsat Castle, the Shrine of Our Lady of Trsat and nearby parks. The Petar Kružić Steps connect the city centre to Trsat; the walk climbs many steps. Autotrolej route 2 also serves Trsat. Check official pages for current opening hours, admission and bus times.",
-      "keywords": [
-        "castle",
-        "Trsat",
-        "viewpoint",
-        "church",
-        "shrine",
-        "steps",
-        "walk",
-        "tourist places"
-      ],
-      "sources": [
-        "visitrijeka_trsat",
-        "visitrijeka_day",
-        "autotrolej_routes"
-      ]
-    },
-    {
-      "id": "kb58",
-      "topic": "places",
-      "title": "Choosing a beach in Rijeka",
-      "text": "Rijeka has beaches on both sides of the city. West-side options include Preluk, Bivio and Kantrida beaches; east-side options near Pećine include Brajdica, Križić, Sablićevo, Glavanovo and Grčevo. The Visit Rijeka beach guide has a map and filters for beach type and facilities. Check local conditions before swimming.",
-      "keywords": [
-        "swimming",
-        "sea",
-        "beach",
-        "beaches",
-        "summer",
-        "where to swim",
-        "Kantrida",
-        "Pecine",
-        "Pećine"
-      ],
-      "sources": [
-        "visitrijeka_beaches"
-      ]
-    },
-    {
-      "id": "kb59",
-      "topic": "places",
-      "title": "Accessible beaches, parks and outdoor activities",
-      "text": "The City of Rijeka lists recreation options including beaches adapted for people with disabilities, dog beaches, parks, walking paths, cycling trails and outdoor sports locations. Use the city's recreation page for links to current maps and facility details.",
-      "keywords": [
-        "accessible",
-        "wheelchair",
-        "dog beach",
-        "park",
-        "cycling",
-        "bike",
-        "hiking",
-        "walking path",
-        "outdoors",
-        "nature"
-      ],
-      "sources": [
-        "city_recreation"
-      ]
-    },
-    {
-      "id": "kb60",
-      "topic": "culture",
-      "title": "Museums, galleries and theatres in Rijeka",
-      "text": "Rijeka's central cultural options include the City Museum, Maritime and History Museum, Natural History Museum, Museum of Modern and Contemporary Art, Peek & Poke museums, galleries and theatres. Visit Rijeka's cultural guide describes the main sights; check individual venues for current exhibitions, opening hours and tickets.",
-      "keywords": [
-        "museum",
-        "gallery",
-        "theatre",
-        "theater",
-        "culture",
-        "exhibition",
-        "history",
-        "what to visit"
-      ],
-      "sources": [
-        "visitrijeka_culture"
-      ]
-    },
-    {
-      "id": "kb61",
-      "topic": "culture",
-      "title": "Rijeka Tunnel visit",
-      "text": "The Rijeka Tunnel is a historic underground passage in the city centre, built as an air-raid shelter during the Second World War and now open to visitors. Visit Rijeka lists current opening hours and admission information; check its page before you go because seasonal times and prices may change.",
-      "keywords": [
-        "WWII",
-        "world war",
-        "history",
-        "underground",
-        "tunnel",
-        "sightseeing",
-        "historic site"
-      ],
-      "sources": [
-        "visitrijeka_tunnel"
-      ]
-    },
-    {
-      "id": "kb62",
-      "topic": "places",
-      "title": "Walking and cycling around Rijeka",
-      "text": "The City of Rijeka points visitors to local walking paths, parks, cycling routes and outdoor recreation locations. Visit Rijeka also recommends walking the central waterfront and exploring the city on foot. Use the linked maps for route details and check terrain and access before setting out.",
-      "keywords": [
-        "walk",
-        "hike",
-        "walking",
-        "cycling",
-        "biking",
-        "bike route",
-        "parks",
-        "nature",
-        "recreation"
-      ],
-      "sources": [
-        "city_recreation",
-        "visitrijeka_day"
-      ]
-    },
-    {
-      "id": "kb63",
-      "topic": "places",
-      "title": "Molo Longo waterfront promenade",
-      "text": "Molo Longo is Rijeka's long waterfront breakwater promenade, with views of the city, harbour and bay. It is a simple central option for a walk and can be combined with Korzo, the old town and the City Market. Check local access notices if conditions are poor.",
-      "keywords": [
-        "waterfront",
-        "harbour",
-        "port",
-        "promenade",
-        "sea walk",
-        "Molo Longo",
-        "things to do"
-      ],
-      "sources": [
-        "visitrijeka_day"
-      ]
-    },
-    {
-      "id": "kb64",
-      "topic": "events",
-      "title": "Finding current events and activities in Rijeka",
-      "text": "Event programmes change through the year. Visit Rijeka publishes city news and cultural, entertainment and seasonal event information; SCRI posts student outings, workshops, lectures and quizzes. Check these live pages or their linked channels for dates, registration and availability rather than relying on an old event listing.",
-      "keywords": [
-        "what is happening",
-        "events today",
-        "concert",
-        "festival",
-        "student events",
-        "activities",
-        "workshop",
-        "quiz",
-        "things to do tonight"
-      ],
-      "sources": [
-        "visitrijeka_home",
-        "scri_activities"
-      ]
-    },
-    {
-      "id": "kb65",
-      "topic": "student life",
-      "title": "Student activities open to all University of Rijeka students",
-      "text": "SCRI organizes activities such as trips, workshops, talks and quizzes. Its activities page says these are open to students whether or not they live in a student residence. SCRI also links students with local associations, cultural institutions and student organizations. Check SCRI's latest notices and social channels for upcoming dates.",
-      "keywords": [
-        "student life",
-        "meet people",
-        "join activities",
-        "excursions",
-        "trips",
-        "workshops",
-        "lectures",
-        "quizzes",
-        "social events",
-        "make friends"
-      ],
-      "sources": [
-        "scri_activities"
-      ]
-    },
-    {
-      "id": "kb66",
-      "topic": "student life",
-      "title": "Sports and games at the Trsat student residence",
-      "text": "SCRI lists leisure facilities at the Trsat student residence, including sports equipment, table tennis, volleyball, billiards, board games and a PlayStation room. Some equipment is borrowed at reception with a residence card, and availability or access rules can change. Ask the residence reception for current details.",
-      "keywords": [
-        "gym",
-        "sports",
-        "games",
-        "PlayStation",
-        "pool",
-        "billiards",
-        "volleyball",
-        "residence activities",
-        "dorm activities"
-      ],
-      "sources": [
-        "scri_trsat"
-      ]
-    },
-    {
-      "id": "kb67",
-      "topic": "transport",
-      "title": "Student monthly bus ticket prices in Rijeka",
-      "text": "Autotrolej's checked price page lists student monthly tickets at €22 for zone 1, €31 for zone 2, €39.50 for zone 3 and €47.50 for zone 4. The page describes eligibility for students who are not employed and have registered permanent or temporary residence in the service area. Prices and eligibility can change; confirm the current fare with Autotrolej before buying.",
-      "keywords": [
-        "bus pass cost",
-        "student bus price",
-        "monthly ticket",
-        "fare",
-        "public transport",
-        "bus card",
-        "cost",
-        "price"
-      ],
-      "sources": [
-        "autotrolej_tickets"
-      ],
-      "caution": "The International Student Guide lists an older student monthly price of €21.37. Autotrolej's page is the more recent source; confirm before buying."
-    },
-    {
-      "id": "kb68",
-      "topic": "transport",
-      "title": "How to apply for a student bus pass",
-      "text": "Autotrolej and the University of Rijeka publish student ticket requirements. The University page lists a student-status certificate, a recent photograph and an enrolled semester in the student record book; Autotrolej describes residence and employment eligibility. Requirements may vary by ticket and current rules, so check both official pages or contact Autotrolej before applying.",
-      "keywords": [
-        "apply",
-        "bus pass",
-        "student card",
-        "ticket",
-        "documents",
-        "certificate",
-        "transport discount",
-        "student eligibility"
-      ],
-      "sources": [
-        "uniri_transport",
-        "autotrolej_tickets"
-      ],
-      "caution": "The International Student Guide describes a different procedure (photo, certificate of attendance and an application form from the Autotrolej office on Jelačić Square). Confirm the current documents with Autotrolej."
-    },
-    {
-      "id": "kb69",
-      "topic": "transport",
-      "title": "Local bus routes and live timetables",
-      "text": "Autotrolej operates local, night and suburban routes around Rijeka and nearby towns. Its routes page includes a route map, line lists and timetable links; the passenger information system provides live planning information. Bus times and routes change, so check the current operator page for the day you travel.",
-      "keywords": [
-        "bus schedule",
-        "bus timetable",
-        "bus line",
-        "which bus",
-        "night bus",
-        "suburban",
-        "route planner",
-        "public transport"
-      ],
-      "sources": [
-        "autotrolej_routes"
-      ]
-    },
-    {
-      "id": "kb70",
-      "topic": "transport",
-      "title": "Getting to Trsat and the University Campus by bus",
-      "text": "Autotrolej lists line 2 between Trsat and Srdoči, and line 8 between Trsat, the Campus and Torpedo. Check the operator's live timetable and route map before travelling, since routes and times may change.",
-      "keywords": [
-        "campus",
-        "Trsat",
-        "bus to university",
-        "bus route",
-        "line 2",
-        "line 8",
-        "getting around"
-      ],
-      "sources": [
-        "autotrolej_routes",
-        "visitrijeka_trsat"
-      ]
-    },
-    {
-      "id": "kb71",
-      "topic": "travel",
-      "title": "Day trips from Rijeka",
-      "text": "Visit Rijeka suggests nearby destinations such as Opatija, Volosko, Kastav, Grobnik, Učka, Crikvenica, Novi Vinodolski and the island of Krk. The best option depends on the season and transport available. Check official bus, rail or ferry schedules before planning the trip.",
-      "keywords": [
-        "excursion",
-        "weekend trip",
-        "nearby towns",
-        "day out",
-        "island",
-        "Opatija",
-        "Kastav",
-        "Krk",
-        "Ucka",
-        "Učka",
-        "Crikvenica"
-      ],
-      "sources": [
-        "visitrijeka_week",
-        "arriva_routes",
-        "hzpp_timetable",
-        "jadrolinija"
-      ]
-    },
-    {
-      "id": "kb72",
-      "topic": "travel",
-      "title": "Checking train, intercity bus and ferry schedules",
-      "text": "For trips from Rijeka, use the transport operator's current search page: HŽ Passenger Transport for trains, Arriva Croatia for its intercity buses, and Jadrolinija for ferries. Timetables, fares and seasonal services change; search by route and travel date on the operator's official page before leaving.",
-      "keywords": [
-        "train timetable",
-        "bus timetable",
-        "ferry schedule",
-        "travel tickets",
-        "transport to islands",
-        "trip planner",
-        "how to travel"
-      ],
-      "sources": [
-        "hzpp_timetable",
-        "arriva_routes",
-        "jadrolinija"
-      ]
-    },
-    {
-      "id": "kb73",
-      "topic": "places",
-      "title": "Rijeka nightlife and evening ideas",
-      "text": "Rijeka has bars, cafes, clubs, restaurants and cultural venues, including options in the city centre. The Tourist Board's entertainment page is a starting point, but venue listings and programmes can become outdated. Check the venue or current city event listings for tonight's opening hours and events.",
-      "keywords": [
-        "nightlife",
-        "bars",
-        "clubs",
-        "going out",
-        "evening",
-        "where to go tonight",
-        "entertainment"
-      ],
-      "sources": [
-        "visitrijeka_entertainment"
-      ]
-    },
-    {
-      "id": "kb74",
-      "topic": "places",
-      "title": "Plan a longer stay in Rijeka",
-      "text": "For a longer stay, combine city walks and museums with time at the beaches, Trsat, the waterfront and nearby towns. Visit Rijeka's weekly guide offers itinerary ideas, while its live pages provide current destination and visitor information. Check transport links and opening hours before each outing.",
-      "keywords": [
-        "weekend in Rijeka",
-        "itinerary",
-        "one week",
-        "places to visit",
-        "what to do",
-        "tourist guide",
-        "visitor guide"
-      ],
-      "sources": [
-        "visitrijeka_week",
-        "visitrijeka_day",
-        "visitrijeka_beaches"
-      ]
-    },
-    {
-      "id": "kb75",
-      "topic": "about Rijeka",
-      "title": "Where is Rijeka? The city at a glance",
-      "text": "Rijeka is a port city in Croatia. It lies on the Kvarner Bay, in the northernmost part of the Adriatic Sea, not far from the Italian and Slovenian borders. With about 130,000 inhabitants it is the third largest city in Croatia and the largest Croatian port. The city is in Primorje-Gorski Kotar County (Primorsko-goranska) and is surrounded by mountains, from Učka over Gorski kotar to Velebit, and by many small coastal towns. Zagreb, the capital, is less than 3 hours away by train.",
-      "sources": [
-        "guide"
-      ],
-      "keywords": [
-        "where is Rijeka",
-        "location",
-        "located",
-        "map",
-        "Kvarner",
-        "Adriatic",
-        "sea",
-        "coast",
-        "region",
-        "county",
-        "part of Croatia",
-        "population",
-        "inhabitants",
-        "how big",
-        "about Rijeka",
-        "city overview",
-        "third largest city",
-        "port",
-        "how many people live",
-        "people live in Rijeka"
-      ],
-      "overview": true
-    }
-  ]
+  "guide": {
+   "name": "UNIRI International Student Guide (info pack 2026)",
+   "url": "https://uniri.hr/wp-content/uploads/2026/01/UNIRI_info-pack-2026.pdf"
+  },
+  "keydata": {
+   "name": "UNIRI Erasmus Key Data 2026/2027",
+   "url": "https://uniri.hr/wp-content/uploads/2026/03/Erasmus-Key-Data-2026-27.pdf"
+  },
+  "incoming": {
+   "name": "UNIRI page: Incoming Erasmus Students",
+   "url": "https://uniri.hr/en/about-university/international-relations-and-erasmus/incoming-erasmus-students"
+  },
+  "scri_food": {
+   "name": "Student Centre Rijeka: Student meals",
+   "url": "https://scri.uniri.hr/prehrana/",
+   "checked_on": "7 Dec 2026"
+  },
+  "scri_menus": {
+   "name": "SCRI daily menus and meal ordering",
+   "url": "https://app.scri.hr/marende?page=1",
+   "checked_on": "7 Dec 2026"
+  },
+  "scri_activities": {
+   "name": "SCRI activities for students",
+   "url": "https://scri.uniri.hr/slobodno-vrijeme/aktivnosti-za-sve/",
+   "checked_on": "7 Dec 2026"
+  },
+  "scri_trsat": {
+   "name": "SCRI Trsat student residence activities",
+   "url": "https://scri.uniri.hr/slobodno-vrijeme/slobodno-vrijeme-studenata-u-sn-trsat/",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_day": {
+   "name": "Visit Rijeka: A day in our city",
+   "url": "https://visitrijeka.hr/en/a-day-in-our-city/",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_home": {
+   "name": "Visit Rijeka: Official city visitor information",
+   "url": "https://visitrijeka.hr/en/",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_food": {
+   "name": "Visit Rijeka: Gastronomy",
+   "url": "https://visitrijeka.hr/en/gastronomy",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_beaches": {
+   "name": "Visit Rijeka: Beaches",
+   "url": "https://visitrijeka.hr/en/beaches/",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_culture": {
+   "name": "Visit Rijeka: Cultural and historical walks",
+   "url": "https://visitrijeka.hr/en/cultural-and-historical-walks",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_trsat": {
+   "name": "Visit Rijeka: Trsat",
+   "url": "https://visitrijeka.hr/en/trsat/",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_tunnel": {
+   "name": "Visit Rijeka: Rijeka Tunnel",
+   "url": "https://visitrijeka.hr/en/rijecki-tunel/",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_week": {
+   "name": "Visit Rijeka: Rijeka in a week",
+   "url": "https://visitrijeka.hr/en/rijeka-in-a-week",
+   "checked_on": "7 Dec 2026"
+  },
+  "visitrijeka_entertainment": {
+   "name": "Visit Rijeka: Entertainment and nightlife",
+   "url": "https://visitrijeka.hr/en/entertainment",
+   "checked_on": "7 Dec 2026"
+  },
+  "city_recreation": {
+   "name": "City of Rijeka: Recreation in nature",
+   "url": "https://www.rijeka.hr/en/themes-for-citizens/sport-and-recreation/recreation-in-rijeka/recreation-in-nature/",
+   "checked_on": "7 Dec 2026"
+  },
+  "autotrolej_tickets": {
+   "name": "Autotrolej: Monthly tickets",
+   "url": "https://www.autotrolej.hr/en/tickets/monthly-tickets/",
+   "checked_on": "7 Dec 2026"
+  },
+  "autotrolej_routes": {
+   "name": "Autotrolej: Routes and timetables",
+   "url": "https://www.autotrolej.hr/en/routes/",
+   "checked_on": "7 Dec 2026"
+  },
+  "uniri_transport": {
+   "name": "University of Rijeka: Student transport information",
+   "url": "https://uniri.hr/en/studies/general-information-for-the-students/",
+   "checked_on": "7 Dec 2026"
+  },
+  "hzpp_timetable": {
+   "name": "HŽ Passenger Transport: Timetable",
+   "url": "https://hzpp.hr/en/timetable",
+   "checked_on": "7 Dec 2026"
+  },
+  "arriva_routes": {
+   "name": "Arriva Croatia: Routes",
+   "url": "https://www.arriva.com.hr/en-us/routes",
+   "checked_on": "7 Dec 2026"
+  },
+  "jadrolinija": {
+   "name": "Jadrolinija: Sailing schedules",
+   "url": "https://www.jadrolinija.hr/en/homepage",
+   "checked_on": "7 Dec 2026"
+  },
+  "hnk_wiki": {
+   "name": "Wikipedia: HNK Rijeka",
+   "url": "https://en.wikipedia.org/wiki/NK_Rijeka",
+   "checked_on": "9 Dec 2026"
+  },
+  "rujevica_wiki": {
+   "name": "Wikipedia: Stadion Rujevica",
+   "url": "https://en.wikipedia.org/wiki/Stadion_Rujevica",
+   "checked_on": "9 Dec 2026"
+  },
+  "hnk_tickets": {
+   "name": "HNK Rijeka: match ticket information",
+   "url": "https://nk-rijeka.hr/?p=190656",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijekasport_kantrida": {
+   "name": "Rijeka Sport: Swimming Pools Kantrida",
+   "url": "https://www.rijekasport.hr/en/venues/swimming-pools-kantrida/about-venue/",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijekasport_recreation": {
+   "name": "Rijeka Sport: Sports recreation for citizens",
+   "url": "https://www.rijekasport.hr/en/services/sports-recreation-citizens/",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijekasport_astro": {
+   "name": "Rijeka Sport: Astronomical Centre Rijeka",
+   "url": "https://www.rijekasport.hr/en/venues/astronomical-centre-rijeka/planetarium/",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_carnival": {
+   "name": "Visit Rijeka: International Carnival Parade",
+   "url": "https://visitrijeka.hr/en/international-carnival-parade",
+   "checked_on": "9 Dec 2026"
+  },
+  "timeout_carnival": {
+   "name": "Time Out Croatia: Rijeka Carnival guide",
+   "url": "https://timeout.com/croatia/things-to-do/rijeka-carnival-the-essential-guide",
+   "checked_on": "9 Dec 2026"
+  },
+  "michelin_scampi": {
+   "name": "MICHELIN Guide: Kvarner scampi",
+   "url": "https://guide.michelin.com/en/article/features/kvarner-scampi-are-the-best-in-the-world",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_gastro": {
+   "name": "Visit Rijeka: Gastronomy (Rijeka Gastronomic Ports)",
+   "url": "https://visitrijeka.hr/en/gastronomy",
+   "checked_on": "9 Dec 2026"
+  },
+  "ucka_hiking": {
+   "name": "Učka Nature Park: Hiking",
+   "url": "https://www.pp-ucka.hr/en/ucka-outdoor-2/hiking",
+   "checked_on": "9 Dec 2026"
+  },
+  "risnjak": {
+   "name": "Risnjak National Park",
+   "url": "https://www.np-risnjak.hr/?p=8620",
+   "checked_on": "9 Dec 2026"
+  },
+  "platak_wiki": {
+   "name": "Wikipedia: Platak",
+   "url": "https://en.wikipedia.org/wiki/Platak",
+   "checked_on": "9 Dec 2026"
+  },
+  "platak_skiresort": {
+   "name": "skiresort.info: Platak",
+   "url": "https://www.skiresort.com/en/ski-resort/platak/",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijeka_stvitus": {
+   "name": "City of Rijeka: St. Vitus Days",
+   "url": "https://www.rijeka.hr/en/themes-for-citizens/culture/manifestations/st-vitus-days",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijeka_volunteering": {
+   "name": "City of Rijeka: Promotion of volunteering",
+   "url": "https://www.rijeka.hr/en/themes-for-citizens/active-citizenship/civil-society-and-voluntary-work/promotion-of-volunteering",
+   "checked_on": "9 Dec 2026"
+  },
+  "gkr_newcitizens": {
+   "name": "Rijeka City Library: programme for new citizens",
+   "url": "https://gkr.hr/info-gkr/magazin/najave/its-so-easy..-basics-of-croatian-language-and-getting-to-know-rijekas-culture-in-english--a-5995",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijeka_history": {
+   "name": "City of Rijeka: A brief history of Rijeka",
+   "url": "https://www.rijeka.hr/en/?p=225",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_torpedo": {
+   "name": "Visit Rijeka: Torpedo launch station",
+   "url": "https://visitrijeka.hr/en/torpedo-launch-station",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_kamov": {
+   "name": "Visit Rijeka: Janko Polić Kamov",
+   "url": "https://visitrijeka.hr/en/janko-polic-kamov",
+   "checked_on": "9 Dec 2026"
+  },
+  "rijeka_ecoc": {
+   "name": "City of Rijeka: European Capital of Culture 2020",
+   "url": "https://www.rijeka.hr/en/european-capital-of-culture-2020",
+   "checked_on": "9 Dec 2026"
+  },
+  "ec_ecoc": {
+   "name": "European Commission: Galway and Rijeka",
+   "url": "https://culture.ec.europa.eu/bg/galway-and-rijeka",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_morcic": {
+   "name": "Visit Rijeka: Morčić, Rijeka's good luck charm",
+   "url": "https://visitrijeka.hr/en/morcic-rijekas-good-luck-charm",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_tower": {
+   "name": "Visit Rijeka: City Tower",
+   "url": "https://visitrijeka.hr/en/city-tower/",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_artkino": {
+   "name": "Visit Rijeka: Art-kino Croatia",
+   "url": "https://visitrijeka.hr/en/art-kino-croatia",
+   "checked_on": "9 Dec 2026"
+  },
+  "arrival_tower": {
+   "name": "Arrival Guides: Tower Center Rijeka",
+   "url": "https://www.arrivalguides.com/en/Travelguide/Rijeka/shopping/tower-center-rijeka-86110",
+   "checked_on": "9 Dec 2026"
+  },
+  "arrival_ztc": {
+   "name": "Arrival Guides: ZTC Rijeka",
+   "url": "https://www.arrivalguides.com/en/Travelguide/RIJEKA/shopping/ztc-86111",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_peekpoke": {
+   "name": "Visit Rijeka: Peek&Poke Computer Museum",
+   "url": "https://visitrijeka.hr/en/peekpoke-computer-museum",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_sugar": {
+   "name": "Visit Rijeka: City Museum of Rijeka, the Sugar Palace",
+   "url": "https://visitrijeka.hr/en/city-museum-of-rijeka-the-sugar-palace",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_advent": {
+   "name": "Visit Rijeka: Advent in Rijeka",
+   "url": "https://visitrijeka.hr/en/advent-in-rijeka",
+   "checked_on": "9 Dec 2026"
+  },
+  "jadrolinija_9308": {
+   "name": "Jadrolinija: catamaran Rijeka - Cres - Mali Lošinj",
+   "url": "https://www.jadrolinija.hr/en/travel/mali_losinj_-_ilovik_-_susak_-_unije_-_martinscica_-_cres_-_rijeka",
+   "checked_on": "9 Dec 2026"
+  },
+  "jadrolinija_9309": {
+   "name": "Jadrolinija: catamaran Rijeka - Rab - Novalja",
+   "url": "https://www.jadrolinija.hr/en/travel/rijeka_-_rab_-_novalja_pag",
+   "checked_on": "9 Dec 2026"
+  },
+  "heritage_post": {
+   "name": "Rijeka Heritage: Main Post Office Palace",
+   "url": "https://rijekaheritage.org/en/kj/glavnaposta",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_market": {
+   "name": "Visit Rijeka: City Market",
+   "url": "https://visitrijeka.hr/en/city-market",
+   "checked_on": "9 Dec 2026"
+  },
+  "scri_service": {
+   "name": "Student Centre Rijeka: Student Service for foreign students",
+   "url": "https://scri.uniri.hr/?p=11427",
+   "checked_on": "9 Dec 2026"
+  },
+  "svkri_campus": {
+   "name": "University Library Rijeka: Campus reading room",
+   "url": "https://kampus.svkri.uniri.hr/?p=4383",
+   "checked_on": "9 Dec 2026"
+  },
+  "uniri_about": {
+   "name": "University of Rijeka: About the university",
+   "url": "https://uniri.hr/en/about-university/unirithe-university-of-rijeka/",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_theatre": {
+   "name": "Visit Rijeka: Croatian National Theatre Ivan pl. Zajc",
+   "url": "https://visitrijeka.hr/en/croatian-national-theatre-ivan-pl-zajc-rijeka",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_cathedral": {
+   "name": "Visit Rijeka: St. Vitus' Cathedral",
+   "url": "https://visitrijeka.hr/en/st-vitus-cathedral",
+   "checked_on": "9 Dec 2026"
+  },
+  "visitrijeka_korzo": {
+   "name": "Visit Rijeka: Korzo",
+   "url": "https://visitrijeka.hr/en/korzo",
+   "checked_on": "9 Dec 2026"
+  },
+  "timeout_filodrammatica": {
+   "name": "Time Out Croatia: Filodrammatica Bookshop Café",
+   "url": "https://www.timeout.com/croatia/bars-and-pubs/filodrammatica-bookshop-cafe",
+   "checked_on": "9 Dec 2026"
+  }
+ },
+ "entries": [
+  {
+   "id": "kb01",
+   "topic": "academics",
+   "title": "Academic calendar",
+   "text": "The winter semester runs from early October to late January. The summer semester runs from early March to late June. Examination periods are in February, late June and early July. The International Student Guide also lists mid-June to mid-July for the summer exam period and September for the autumn exam period.",
+   "sources": [
+    "welcome",
+    "guide"
+   ],
+   "keywords": [
+    "semester dates",
+    "semester start",
+    "when classes start",
+    "academic calendar",
+    "exam period",
+    "term dates"
+   ]
+  },
+  {
+   "id": "kb02",
+   "topic": "academics",
+   "title": "Choosing courses",
+   "text": "Erasmus students can only choose courses from the faculty, academy or department that has an Erasmus bilateral agreement with their home university. Some faculties teach courses in English, while others offer tutorials or other arrangements, so check the faculty website or ask the faculty Erasmus coordinator.",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "course selection",
+    "choose courses",
+    "pick courses",
+    "courses in English",
+    "study programme"
+   ]
+  },
+  {
+   "id": "kb03",
+   "topic": "academics",
+   "title": "Online Learning Agreement signature",
+   "text": "If your home university uses the Online Learning Agreement (OLA), the person responsible at the host institution is the faculty Erasmus coordinator. Write the faculty coordinator's name and e-mail, not the contact of the International Mobility Office.",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "sign learning agreement",
+    "OLA",
+    "signature",
+    "host coordinator",
+    "Learning Agreement signature"
+   ]
+  },
+  {
+   "id": "kb04",
+   "topic": "academics",
+   "title": "Erasmus coordinator at the Faculty of Informatics and Digital Technologies (FIDIT)",
+   "text": "The Erasmus coordinator of the Faculty of Informatics and Digital Technologies is Assoc. Prof. Marija Brkić Bakarić, PhD (mbrkic@inf.uniri.hr, telephone +385 51 584 705, website www.inf.uniri.hr).",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "FIDIT coordinator",
+    "informatics",
+    "computer science faculty",
+    "faculty contact"
+   ]
+  },
+  {
+   "id": "kb05",
+   "topic": "application",
+   "title": "Nomination and application deadlines",
+   "text": "Your home university must nominate you first. Nomination deadlines are 1 June for the winter semester and full academic year, and 1 November for the summer semester. Application deadlines are 10 June for the winter semester and full year, and 10 November for the summer semester.",
+   "sources": [
+    "welcome",
+    "keydata"
+   ],
+   "keywords": [
+    "deadline",
+    "apply by",
+    "nomination",
+    "application deadline",
+    "last day to apply"
+   ]
+  },
+  {
+   "id": "kb06",
+   "topic": "application",
+   "title": "Application documents",
+   "text": "Apply with the Online Erasmus Application Form and upload these documents: the Erasmus Application Form signed by the student and the sending institution coordinators, a Learning Agreement proposal signed by the student and the sending institution coordinators, a Transcript of Records in English, a copy of the passport or ID card, and one passport-size photo.",
+   "sources": [
+    "welcome",
+    "keydata"
+   ],
+   "keywords": [
+    "application form",
+    "documents to upload",
+    "transcript",
+    "passport copy",
+    "how to apply for Erasmus"
+   ]
+  },
+  {
+   "id": "kb07",
+   "topic": "application",
+   "title": "Acceptance letter",
+   "text": "Students with complete applications who are accepted by the faculty receive an Acceptance letter by the end of July for the winter semester or whole academic year, and by the end of December for the summer semester. The faculties decide whether the proposed study programme is feasible and whether the student is accepted.",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "acceptance letter",
+    "admission result",
+    "when will I know",
+    "confirmation letter"
+   ]
+  },
+  {
+   "id": "kb08",
+   "topic": "visa",
+   "title": "Visa",
+   "text": "Citizens of EU countries, Iceland, Liechtenstein, Norway and Switzerland do not need a visa to travel within the EU. Nationals of countries with a visa requirement must get an entry visa for Croatia from a Croatian diplomatic mission or consulate in their home country well before arrival. A visa application can be submitted no sooner than three months before the intended trip.",
+   "sources": [
+    "welcome",
+    "guide"
+   ],
+   "keywords": [
+    "visa",
+    "entry visa",
+    "non-EU",
+    "EU citizens",
+    "travel documents"
+   ]
+  },
+  {
+   "id": "kb09",
+   "topic": "residence",
+   "title": "Residence permit for EU, Iceland, Liechtenstein, Norway and Switzerland citizens",
+   "text": "EU citizens and citizens of Iceland, Liechtenstein, Norway and Switzerland must apply in person for a residence permit at the Primorsko-Goranska County Police Administration within 3 months of arriving in Croatia. Erasmus+ students apply for the first temporary stay permit in person at a local police administration or police station.",
+   "sources": [
+    "welcome",
+    "guide"
+   ],
+   "keywords": [
+    "residence permit EU",
+    "registration EU citizens",
+    "temporary stay",
+    "police registration"
+   ]
+  },
+  {
+   "id": "kb10",
+   "topic": "residence",
+   "title": "Address registration for non-EU citizens (Welcome Letter)",
+   "text": "Hotels and student dormitories register their foreign guests with the Primorsko-Goranska County Police Administration. Foreign citizens from outside the EU, Iceland, Liechtenstein, Norway and Switzerland who stay in an apartment must register their address, or a change of address, in person at the police administration within forty-eight hours of arrival, not counting weekends.",
+   "caution": "The International Student Guide gives a different deadline of 24 hours. Confirm the current requirement with the police before relying on either deadline.",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "register address",
+    "address registration",
+    "apartment registration",
+    "48 hours",
+    "change of address"
+   ]
+  },
+  {
+   "id": "kb11",
+   "topic": "residence",
+   "title": "Address registration documents (Student Guide)",
+   "text": "The International Student Guide says non-EU nationals staying in a flat register their address at the nearest police station within twenty-four hours of arrival, excluding weekends. The documents are the passport (original and copy), the form from the police administration, the landlord's valid Croatian ID, and four copies of the tenancy contract and the owner's certificate, notarized. Note that this differs from the 48 hours in the Welcome Letter, so check with the police.",
+   "caution": "This differs from the Welcome Letter's 48-hour deadline. Confirm the current requirement with the police before relying on either deadline.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "register address",
+    "address registration",
+    "documents for registration",
+    "24 hours",
+    "flat"
+   ]
+  },
+  {
+   "id": "kb12",
+   "topic": "residence",
+   "title": "Documents for the residence permit (first temporary stay permit)",
+   "text": "For the first temporary stay permit you need: Form 1a, two colour photographs (35 x 45 mm), a valid travel document (original and copy), an official confirmation of residence such as a notarized lease or owner's statement, a copy of the health insurance policy, proof of subsistence means of about 300 EUR not older than 6 months, the Acceptance letter from the University of Rijeka as proof of Erasmus status, and a copy of the OIB personal identification number.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "residence permit documents",
+    "what to bring to the police",
+    "temporary stay permit",
+    "Form 1a",
+    "proof of funds"
+   ]
+  },
+  {
+   "id": "kb13",
+   "topic": "residence",
+   "title": "Validity and renewal of the permit",
+   "text": "A temporary stay permit is valid for up to 1 year. An application to extend it must be submitted to a police administration or police station no later than 30 days before the existing permit expires. If you do not apply for the extension you will be fined.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "extend permit",
+    "renew permit",
+    "permit expiry",
+    "fine",
+    "permit validity"
+   ]
+  },
+  {
+   "id": "kb14",
+   "topic": "residence",
+   "title": "Police office for foreigners in Rijeka",
+   "text": "The Department for Foreigners of the Primorsko-Goranska County Police Administration is at Rijeka Police Station, Trg žrtava fašizma 3, 51000 Rijeka, telephone +385 51 430 333. There is also an office at Opatija Police Station, Maršala Tita 151.",
+   "sources": [
+    "welcome",
+    "guide"
+   ],
+   "keywords": [
+    "police station",
+    "foreigners office",
+    "police address",
+    "immigration office"
+   ]
+  },
+  {
+   "id": "kb15",
+   "topic": "health",
+   "title": "Health insurance",
+   "text": "All foreign students must have health insurance during their stay in Croatia. The best option is a plan from the home country that covers Croatia. EU citizens and citizens of Iceland, Liechtenstein, Norway and Switzerland can get the European Health Insurance Card (EHIC) free of charge from their home country before departure. The EHIC does not cover private medical care and is not a substitute for travel insurance, so it is advisable to have both.",
+   "sources": [
+    "welcome",
+    "guide"
+   ],
+   "keywords": [
+    "EHIC",
+    "health insurance card",
+    "insurance",
+    "doctor costs",
+    "travel insurance"
+   ]
+  },
+  {
+   "id": "kb16",
+   "topic": "accommodation",
+   "title": "Applying for a student dormitory",
+   "text": "The application period for the student dormitories is 15 May to 31 May for the upcoming academic year, and earlier applications are not considered. Send an email to dom@scri.hr with a Learning Agreement signed at least by the sending institution, the exact dates of your stay, the preferred dormitory (Trsat and/or Ivan Goran Kovačić) and the preferred room type (single or double). Results are sent by 20 June. Late applicants and applicants without a place go on a waiting list. The number of beds for Erasmus students is limited.",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "dorm",
+    "dorm application",
+    "dormitory application",
+    "student housing",
+    "waiting list",
+    "dorm results",
+    "no dorm place"
+   ]
+  },
+  {
+   "id": "kb17",
+   "topic": "accommodation",
+   "title": "Dormitory facilities",
+   "text": "Student dormitory Trsat on the Campus has 36 beds for Erasmus students, a laundry room, a classroom, a computer room, a fitness room, a restaurant, a pizzeria and a coffee bar. Student dormitory Ivan Goran Kovačić is at Franje Čandeka 4 and has a laundry room, a computer room, restaurant Mini, a small gym and sports fields. All rooms have free internet access.",
+   "sources": [
+    "guide",
+    "welcome"
+   ],
+   "keywords": [
+    "dorm",
+    "dorm facilities",
+    "gym",
+    "laundry",
+    "internet",
+    "Trsat dorm",
+    "Ivan Goran Kovacic"
+   ]
+  },
+  {
+   "id": "kb18",
+   "topic": "accommodation",
+   "title": "Private housing and rent prices",
+   "text": "ESN Rijeka and your Erasmus buddy can help you find private accommodation. Estimated prices are 250 to 350 EUR per month for a room with a landlord and 400 to 600 EUR per month for a flat. The best time to look for an apartment is August and early September, and in February between semesters. The worst period is late September and October, when many students search and prices are higher.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "private accommodation",
+    "rent",
+    "apartment",
+    "flat",
+    "room price",
+    "housing search"
+   ]
+  },
+  {
+   "id": "kb19",
+   "topic": "accommodation",
+   "title": "Hostels and hotels",
+   "text": "Hotels in the region are expensive, about 100 EUR per day and more. HI Hostel Rijeka is a 19th century villa in the Pećine neighbourhood with 61 beds, and Erasmus students receive a 20 percent discount on its rates. Booking in advance is strongly recommended.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "hostel",
+    "hotel",
+    "short stay",
+    "temporary accommodation",
+    "first nights"
+   ]
+  },
+  {
+   "id": "kb20",
+   "topic": "money",
+   "title": "Living costs",
+   "text": "The guide estimates the monthly cost of living at around 830 EUR: about 500 EUR for accommodation and utilities, 300 EUR for food and 30 EUR for public transport. Much depends on your lifestyle and housing. Example prices are bread 1.5 EUR, coffee 2 EUR, beer 3 EUR, hamburger 7 EUR and pizza 12 EUR.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "budget",
+    "cost of living",
+    "monthly expenses",
+    "how much money",
+    "prices"
+   ],
+   "intent": "cost"
+  },
+  {
+   "id": "kb21",
+   "topic": "student life",
+   "title": "Student card (X-card)",
+   "text": "Erasmus students are entitled to a student identity card (X-card) during their stay. The faculty provides it. It proves student status, lets you eat in student cafeterias and restaurants at a reduced price, and gives discounts on some tickets and services.",
+   "sources": [
+    "welcome",
+    "guide"
+   ],
+   "keywords": [
+    "X-card",
+    "student card",
+    "student ID",
+    "discounts"
+   ]
+  },
+  {
+   "id": "kb22",
+   "topic": "student life",
+   "title": "OIB personal identification number (Welcome Letter)",
+   "text": "To obtain the X-card you must first apply for the personal identification number (OIB in Croatian) at the Tax Department at Riva 10, Rijeka. Fill in the form you receive there and bring the original passport and a copy. You receive the OIB number the same day.",
+   "caution": "The International Student Guide lists a different Tax Department address (Riva 2). Confirm the current address before travelling.",
+   "sources": [
+    "welcome"
+   ],
+   "keywords": [
+    "OIB",
+    "tax number",
+    "personal identification number",
+    "tax office"
+   ]
+  },
+  {
+   "id": "kb23",
+   "topic": "student life",
+   "title": "OIB personal identification number (Student Guide)",
+   "text": "The International Student Guide also explains that students apply for the OIB at the Tax Department (the guide gives the address as Riva 2, Rijeka), with the original passport and a copy, and the number is issued on the same day. The Welcome Letter gives Riva 10, so confirm the address before going.",
+   "caution": "This differs from the Welcome Letter's Riva 10 address. Confirm the current address before travelling.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "OIB",
+    "tax number",
+    "personal identification number",
+    "tax office"
+   ]
+  },
+  {
+   "id": "kb24",
+   "topic": "student life",
+   "title": "Subsidized student restaurants",
+   "text": "You can use the X-card for subsidized meals at restaurant Kampus (Radmile Matejčić 5), restaurant Indeks, also written Index (Krešimirova 18), restaurant Mini (Čandekova 4) and Slano i slatko (Trg 128. brigade Republike Hrvatske). A full list of student restaurants and coffee shops is on the Student Centre website.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "student restaurant",
+    "subsidized meals",
+    "X-card meals",
+    "canteen",
+    "Indeks",
+    "Index"
+   ]
+  },
+  {
+   "id": "kb25",
+   "topic": "transport",
+   "title": "Bus tickets and prices",
+   "text": "Local buses are run by Autotrolej. Prices listed in the guide for city lines are a monthly pass of 21.37 EUR for students and 44.06 EUR for non-students, a one-way ticket of 2.00 EUR (only on the bus), a round-trip ticket of 2.80 EUR from newsstands, a day ticket of 3.19 EUR and a weekly ticket of 12.74 EUR. The guide was printed some time ago, so check current prices.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "bus ticket price",
+    "fare",
+    "monthly pass",
+    "single ticket",
+    "day ticket"
+   ],
+   "caution": "These prices come from the International Student Guide (copyright 2024). Autotrolej's own price page lists a student monthly ticket at €22 for zone 1 (see the student monthly ticket passage). Confirm the current fare with Autotrolej before buying."
+  },
+  {
+   "id": "kb26",
+   "topic": "transport",
+   "title": "Getting a student bus pass",
+   "text": "For a monthly student bus pass, bring a photo (3 x 3.5 cm), a certificate of attendance from your faculty's administrative office and a completed, verified application for a bus pass, which you can get at the Autotrolej office on Jelačić Square. Visitors who are not students can also buy a slightly more expensive pass with an easier procedure.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "bus pass",
+    "student bus pass",
+    "how to get bus pass",
+    "Autotrolej office"
+   ],
+   "caution": "The University of Rijeka and Autotrolej pages describe the requirements differently (see the student bus pass application passage). Confirm the current documents with Autotrolej before you go."
+  },
+  {
+   "id": "kb27",
+   "topic": "transport",
+   "title": "Getting to Opatija",
+   "text": "A local bus, line 32, runs from Jelačić Square in Rijeka to Opatija approximately every 20 minutes.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "Opatija",
+    "bus to Opatija",
+    "line 32"
+   ]
+  },
+  {
+   "id": "kb28",
+   "topic": "transport",
+   "title": "Travelling to Rijeka",
+   "text": "From Zagreb the Inter-City train takes less than 3 hours and runs twice a day, and there are direct trains from Ljubljana, Budapest, Munich and Vienna. Rijeka Airport is on the island of Krk, about 27 km from the centre, and a bus takes about 45 minutes. Zagreb Airport is 175 km away with a direct bus to Rijeka taking about 2 hours. Trieste, Pula and Ljubljana airports are also relatively close. Arriva runs international coach connections.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "train",
+    "airport",
+    "travel to Rijeka",
+    "Zagreb airport",
+    "arrival",
+    "coach",
+    "how to get to Rijeka",
+    "get to Rijeka",
+    "how far from Zagreb"
+   ],
+   "intent": "travel"
+  },
+  {
+   "id": "kb29",
+   "topic": "transport",
+   "title": "Taxi stands",
+   "text": "There are taxi stands at the bus station (Trg Žabica 1), in the city centre at Jelačić Square and at the railway station (Krešimirova 5). A full list of taxi providers is on the visitRijeka website.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "taxi",
+    "cab",
+    "taxi stand"
+   ]
+  },
+  {
+   "id": "kb30",
+   "topic": "emergency",
+   "title": "Emergency numbers",
+   "text": "The unique emergency number is 112. Police 192, fire brigade 193, ambulance (Emergency Medical Service) 194, sea rescue 195. The University of Rijeka switchboard is +385 51 406 500 and the Student Counselling Centre is +385 51 265 841.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "emergency",
+    "112",
+    "police number",
+    "ambulance",
+    "help"
+   ]
+  },
+  {
+   "id": "kb31",
+   "topic": "health",
+   "title": "Hospitals in Rijeka",
+   "text": "Rijeka has three hospital locations. The main hospital is at Krešimirova 42 (telephone +385 51 658 111). Hospital Sušak is at Tome Strižića 3 (telephone +385 51 407 111), and the new Sušak hospital complex for women's and children's healthcare is at Vjekoslava Dukića 7. Opatija has a health-care centre.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "hospital",
+    "doctor",
+    "emergency room",
+    "KBC"
+   ]
+  },
+  {
+   "id": "kb32",
+   "topic": "health",
+   "title": "Pharmacies",
+   "text": "Pharmacies are normally open from 8 to 20 h. The pharmacy Centar at Riva 18, near the beginning of Korzo, is open 24 hours a day.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "pharmacy",
+    "medicine",
+    "night pharmacy",
+    "24 hours"
+   ]
+  },
+  {
+   "id": "kb33",
+   "topic": "daily life",
+   "title": "Shop and bank opening hours",
+   "text": "Shops are usually open on weekdays from 8 to 20 h and on Saturdays until noon. Sunday work is generally prohibited, but shops may open up to 16 Sundays a year. Supermarkets are usually open from 7 h until 21 or 22 h. Banks are open on weekdays from 8 to 19 h and on Saturdays until 12 h. Post offices are usually open from 7 to 20 h and on Saturdays until 13 h.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "opening hours",
+    "shops",
+    "supermarket",
+    "Sunday",
+    "bank hours",
+    "post office"
+   ]
+  },
+  {
+   "id": "kb34",
+   "topic": "daily life",
+   "title": "Currency and payments",
+   "text": "The currency is the euro. Visa, Diners Club and Mastercard are accepted almost everywhere, and ATMs are easy to find. Foreign currency can be exchanged at banks, exchange offices and post offices.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "card payment",
+    "pay by card",
+    "credit card",
+    "debit card",
+    "cash",
+    "ATM",
+    "money exchange",
+    "euro"
+   ]
+  },
+  {
+   "id": "kb35",
+   "topic": "daily life",
+   "title": "Mobile phones and SIM cards",
+   "text": "Arrange roaming with your home provider before departure if you need it. In Croatia the three networks are A1, T-Mobile and Telemach, and you can buy a prepaid start package. Free Wi-Fi is available in most hotels, restaurants, bars and public places.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "SIM card",
+    "phone",
+    "mobile",
+    "internet",
+    "Wi-Fi",
+    "roaming"
+   ]
+  },
+  {
+   "id": "kb36",
+   "topic": "daily life",
+   "title": "Electricity and tap water",
+   "text": "Croatia uses 220 to 230 V at 50 Hz and type F (Schuko) sockets, so you may need a plug adapter. Tap water is drinkable. No vaccination is required.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "plug",
+    "adapter",
+    "socket",
+    "tap water",
+    "drinking water",
+    "vaccination"
+   ]
+  },
+  {
+   "id": "kb37",
+   "topic": "language",
+   "title": "Languages spoken",
+   "text": "The official language is Croatian. In the coastal region Italian can be useful because the local population speaks a related dialect. Most younger people and officials speak English, so you should have no trouble getting around if you know English.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "language",
+    "English",
+    "Italian",
+    "Croatian"
+   ]
+  },
+  {
+   "id": "kb38",
+   "topic": "language",
+   "title": "Croatian language courses",
+   "text": "The Rijeka School of Croatian Studies (Faculty of Humanities and Social Sciences) offers Croatian as a Foreign Language 1 (beginner), 2 (intermediate) and 3 (advanced). Each course has 60 lessons, two hours twice a week, and is worth 4 ECTS credits. The courses are part of the Learning Agreement, so tell your host Erasmus coordinator. The Welcome Day also gives information on Croatian language courses.",
+   "sources": [
+    "guide",
+    "incoming"
+   ],
+   "keywords": [
+    "Croatian course",
+    "language course",
+    "learn Croatian",
+    "ECTS"
+   ]
+  },
+  {
+   "id": "kb39",
+   "topic": "student life",
+   "title": "ESN Rijeka and the buddy programme",
+   "text": "ESN Rijeka is a voluntary student organisation, \"Students helping students\". It runs a buddy programme that pairs you with a local student who helps with information, accommodation and administration, a welcome week each semester, excursions and events, and sells the ESNcard for discounts. Contact: esn.rijeka@gmail.com or the Facebook page ErasmusRijeka.",
+   "sources": [
+    "guide",
+    "keydata"
+   ],
+   "caution": "ESN Rijeka's events page was unavailable when checked on 7 Dec 2026. Verify current events and contact details before relying on information in this university guide.",
+   "keywords": [
+    "ESN",
+    "buddy",
+    "Erasmus Student Network",
+    "ESNcard",
+    "meet people"
+   ]
+  },
+  {
+   "id": "kb40",
+   "topic": "contacts",
+   "title": "International Mobility Office contact and hours",
+   "text": "The International Mobility Centre is at Radmile Matejčić 3, in the Faculty of Civil Engineering building, room G-033. Telephone +385 51 584 840 to 584 844, e-mail international@uniri.hr. Opening hours for international students are Monday to Friday, 8.00 to 10.30 and 13.00 to 14.30.",
+   "sources": [
+    "welcome",
+    "keydata",
+    "incoming"
+   ],
+   "keywords": [
+    "Erasmus office",
+    "international office",
+    "office hours",
+    "contact",
+    "email"
+   ]
+  },
+  {
+   "id": "kb41",
+   "topic": "student life",
+   "title": "Welcome Day",
+   "text": "The International Mobility Office and the faculties organise Welcome Days. You are informed of the dates and programme by e-mail after registration. At the Welcome Day you meet the staff and get information about the University, living and studying in Croatia, health insurance, residence regulations and Croatian language courses.",
+   "sources": [
+    "welcome",
+    "incoming"
+   ],
+   "keywords": [
+    "Welcome Day",
+    "orientation",
+    "introduction day"
+   ]
+  },
+  {
+   "id": "kb42",
+   "topic": "support",
+   "title": "Student support services",
+   "text": "The University Counselling Centre (Radmile Matejčić 3) offers free services: psychological counselling (ssc@ssc.uniri.hr, +385 51 265 841), the Office for Students with Disabilities (uredssi@uniri.hr, +385 51 265 844) and the Career Office (karijere@uniri.hr, +385 51 584 757). The university also has a diversity and inclusion contact at diversity@uniri.hr.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "counselling",
+    "mental health",
+    "psychologist",
+    "disability",
+    "career office"
+   ]
+  },
+  {
+   "id": "kb43",
+   "topic": "academics",
+   "title": "Grading system",
+   "text": "Croatian grades range from 1 to 5, where 1 is the lowest and 5 is the highest. Grade 5 is excellent, 4 very good, 3 good, 2 satisfactory and 1 unsatisfactory. An ECTS-compatible grading system from A to F is also used.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "grades",
+    "grading scale",
+    "ECTS grades",
+    "marks"
+   ]
+  },
+  {
+   "id": "kb44",
+   "topic": "academics",
+   "title": "Teaching system",
+   "text": "Most studies combine theoretical lectures with practical work, often in seminars for a limited number of students. Final assessment is usually at the end of the semester or year with written and oral examinations, often based on performance during the semester.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "exams",
+    "lectures",
+    "seminars",
+    "oral exam",
+    "written exam"
+   ]
+  },
+  {
+   "id": "kb45",
+   "topic": "culture",
+   "title": "Customs and personal space",
+   "text": "Croatia, like many Mediterranean countries, has a smaller interpersonal distance, so it is common for people to stand close when talking, waiting in line or in crowded places. Warm relationships and friendly communication styles, even with strangers, are typical. Food and drinks play an important role in the culture. Croatia is generally safe, and the main risk is pickpocketing in crowded tourist areas in summer.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "culture",
+    "personal space",
+    "safety",
+    "safe",
+    "customs",
+    "pickpocket"
+   ]
+  },
+  {
+   "id": "kb46",
+   "topic": "daily life",
+   "title": "National holidays",
+   "text": "National holidays are 1 January, 6 January (Epiphany), Easter and Easter Monday, 1 May, 30 May (Statehood Day), Corpus Christi, 22 June (Anti-Fascism Day), 5 August (Victory and Homeland Gratitude Day), 15 August (Assumption), 1 November (All Saints' Day), 18 November (Remembrance Day) and 25 and 26 December.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "public holidays",
+    "national holidays",
+    "days off"
+   ]
+  },
+  {
+   "id": "kb47",
+   "topic": "daily life",
+   "title": "Climate and weather",
+   "text": "Rijeka has a Mediterranean climate with warm summers and relatively mild winters. January averages about 5.2 degrees Celsius and July about 23 degrees, and rain is not unusual. The cold bora wind can blow down the mountains and cause a sudden drop in temperature, the sirocco brings cloud and rain, and the mistral cools hot summer days.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "weather",
+    "climate",
+    "temperature",
+    "bora",
+    "winter",
+    "rain"
+   ]
+  },
+  {
+   "id": "kb48",
+   "topic": "campus",
+   "title": "Trsat campus",
+   "text": "The University Campus in Trsat is home to the Academy of Applied Arts, the Faculty of Humanities and Social Sciences, the Faculty of Teacher Education, the Faculty of Civil Engineering, the Faculty of Mathematics, the Faculty of Informatics and Digital Technologies, the Faculty of Physics, the Faculty of Biotechnology and Drug Research and the Faculty of Speech and Language Pathology.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "campus",
+    "faculties",
+    "university campus",
+    "Trsat campus"
+   ]
+  },
+  {
+   "id": "kb49",
+   "topic": "student life",
+   "title": "Libraries",
+   "text": "The University Library Rijeka is at Dolac 1 (posudba@svkri.hr) and the City Library Rijeka is at Krešimirova 26.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "library",
+    "study place",
+    "books"
+   ]
+  },
+  {
+   "id": "kb50",
+   "topic": "food",
+   "title": "Affordable student meals in Rijeka",
+   "text": "For affordable meals, students can start with the Student Centre Rijeka (SCRI) dining service. SCRI operates student restaurants including Index, Kampus, Mini and Slano & Slatko, as well as several bistros and cafeterias. Eligible students can use subsidized student meals; check current eligibility, subsidy and prices with SCRI. Today's menus are published online.",
+   "keywords": [
+    "cheap food",
+    "low cost lunch",
+    "student canteen",
+    "student cafeteria",
+    "student restaurant",
+    "subsidized meals",
+    "subsidised meals",
+    "affordable meals"
+   ],
+   "sources": [
+    "scri_food",
+    "scri_menus",
+    "guide"
+   ]
+  },
+  {
+   "id": "kb51",
+   "topic": "food",
+   "title": "Today's student meal menus and prices",
+   "text": "SCRI publishes daily menus for its food venues and a current price list. Menus and prices can change, so open the live SCRI menu and price pages before choosing where to eat. SCRI's dining venues include restaurants, bistros, a buffet, cafes and a canteen.",
+   "keywords": [
+    "today menu",
+    "daily menu",
+    "what to eat",
+    "meal prices",
+    "canteen menu",
+    "student food",
+    "lunch today"
+   ],
+   "sources": [
+    "scri_food",
+    "scri_menus"
+   ]
+  },
+  {
+   "id": "kb52",
+   "topic": "food",
+   "title": "Where students can eat at SCRI",
+   "text": "SCRI's student dining network includes the restaurants Index, Kampus, Mini and Slano & Slatko; bistros Mul, Pomorac, Pravri, Riteh and EFRI; the Medicinar buffet; and Dentina canteen. Check the SCRI page for current locations, opening notices, menus and prices.",
+   "keywords": [
+    "where to eat",
+    "cheap restaurants",
+    "cafeteria locations",
+    "student food places",
+    "student canteens",
+    "food on campus"
+   ],
+   "sources": [
+    "scri_food"
+   ]
+  },
+  {
+   "id": "kb53",
+   "topic": "food",
+   "title": "Ordering a weekday meal from SCRI",
+   "text": "SCRI's marenda service offers weekday meal orders for pickup at listed locations. The page says orders are accepted by 9:00 on weekdays and are not accepted on weekends or public holidays. Pickup locations and the current offer can change, so check the live ordering page before going.",
+   "keywords": [
+    "marenda",
+    "order lunch",
+    "meal takeaway",
+    "weekday meal",
+    "food pickup",
+    "lunch order"
+   ],
+   "sources": [
+    "scri_menus"
+   ]
+  },
+  {
+   "id": "kb54",
+   "topic": "food",
+   "title": "Affordable local food near Rijeka City Market",
+   "text": "Visit Rijeka's city guide recommends the City Market, also called Placa, for fresh food and nearby taverns where visitors can eat at a good price. It is a useful place to explore local produce and fish-market food. Restaurant menus and prices vary, so check the venue directly.",
+   "keywords": [
+    "cheap lunch",
+    "affordable food",
+    "local market",
+    "Placa",
+    "fish market",
+    "budget meals",
+    "Rijeka market"
+   ],
+   "sources": [
+    "visitrijeka_day"
+   ]
+  },
+  {
+   "id": "kb55",
+   "topic": "food",
+   "title": "Rijeka food and dietary options",
+   "text": "The Rijeka Tourist Board's gastronomy guide lists restaurants and food experiences across categories such as local produce, seafood, vegan dishes and international flavours. Use its current directory to find places that fit your preferences, then check each restaurant's menu, opening hours and prices directly.",
+   "keywords": [
+    "vegan",
+    "vegetarian",
+    "seafood",
+    "restaurants",
+    "food recommendations",
+    "local cuisine",
+    "where to eat",
+    "dietary"
+   ],
+   "sources": [
+    "visitrijeka_food"
+   ]
+  },
+  {
+   "id": "kb56",
+   "topic": "places",
+   "title": "A first walk through Rijeka city centre",
+   "text": "For a first walk, Visit Rijeka suggests starting on Korzo, the main city promenade, then exploring the City Tower, the old town, the Roman Gate, St Vitus Cathedral and nearby museums. The City Market and waterfront are also close to the centre. Many central sights can be visited on foot.",
+   "keywords": [
+    "things to do",
+    "sightseeing",
+    "city center",
+    "city centre",
+    "old town",
+    "walking tour",
+    "tourist attractions",
+    "first visit"
+   ],
+   "sources": [
+    "visitrijeka_day"
+   ]
+  },
+  {
+   "id": "kb57",
+   "topic": "places",
+   "title": "Trsat Castle, shrine and steps",
+   "text": "Trsat is a hilltop area with views over Rijeka and Kvarner. Visitors can explore Trsat Castle, the Shrine of Our Lady of Trsat and nearby parks. The Petar Kružić Steps connect the city centre to Trsat; the walk climbs many steps. Autotrolej route 2 also serves Trsat. Check official pages for current opening hours, admission and bus times.",
+   "keywords": [
+    "castle",
+    "Trsat",
+    "viewpoint",
+    "church",
+    "shrine",
+    "steps",
+    "walk",
+    "tourist places"
+   ],
+   "sources": [
+    "visitrijeka_trsat",
+    "visitrijeka_day",
+    "autotrolej_routes"
+   ]
+  },
+  {
+   "id": "kb58",
+   "topic": "places",
+   "title": "Choosing a beach in Rijeka",
+   "text": "Rijeka has beaches on both sides of the city. West-side options include Preluk, Bivio and Kantrida beaches; east-side options near Pećine include Brajdica, Križić, Sablićevo, Glavanovo and Grčevo. The Visit Rijeka beach guide has a map and filters for beach type and facilities. Check local conditions before swimming.",
+   "keywords": [
+    "swimming",
+    "sea",
+    "beach",
+    "beaches",
+    "summer",
+    "where to swim",
+    "Kantrida",
+    "Pecine",
+    "Pećine"
+   ],
+   "sources": [
+    "visitrijeka_beaches"
+   ]
+  },
+  {
+   "id": "kb59",
+   "topic": "places",
+   "title": "Accessible beaches, parks and outdoor activities",
+   "text": "The City of Rijeka lists recreation options including beaches adapted for people with disabilities, dog beaches, parks, walking paths, cycling trails and outdoor sports locations. Use the city's recreation page for links to current maps and facility details.",
+   "keywords": [
+    "accessible",
+    "wheelchair",
+    "dog beach",
+    "park",
+    "cycling",
+    "bike",
+    "hiking",
+    "walking path",
+    "outdoors",
+    "nature"
+   ],
+   "sources": [
+    "city_recreation"
+   ]
+  },
+  {
+   "id": "kb60",
+   "topic": "culture",
+   "title": "Museums, galleries and theatres in Rijeka",
+   "text": "Rijeka's central cultural options include the City Museum, Maritime and History Museum, Natural History Museum, Museum of Modern and Contemporary Art, Peek & Poke museums, galleries and theatres. Visit Rijeka's cultural guide describes the main sights; check individual venues for current exhibitions, opening hours and tickets.",
+   "keywords": [
+    "museum",
+    "gallery",
+    "theatre",
+    "theater",
+    "culture",
+    "exhibition",
+    "history",
+    "what to visit"
+   ],
+   "sources": [
+    "visitrijeka_culture"
+   ]
+  },
+  {
+   "id": "kb61",
+   "topic": "culture",
+   "title": "Rijeka Tunnel visit",
+   "text": "The Rijeka Tunnel is a historic underground passage in the city centre, built as an air-raid shelter during the Second World War and now open to visitors. Visit Rijeka lists current opening hours and admission information; check its page before you go because seasonal times and prices may change.",
+   "keywords": [
+    "WWII",
+    "world war",
+    "history",
+    "underground",
+    "tunnel",
+    "sightseeing",
+    "historic site"
+   ],
+   "sources": [
+    "visitrijeka_tunnel"
+   ]
+  },
+  {
+   "id": "kb62",
+   "topic": "places",
+   "title": "Walking and cycling around Rijeka",
+   "text": "The City of Rijeka points visitors to local walking paths, parks, cycling routes and outdoor recreation locations. Visit Rijeka also recommends walking the central waterfront and exploring the city on foot. Use the linked maps for route details and check terrain and access before setting out.",
+   "keywords": [
+    "walk",
+    "hike",
+    "walking",
+    "cycling",
+    "biking",
+    "bike route",
+    "parks",
+    "nature",
+    "recreation"
+   ],
+   "sources": [
+    "city_recreation",
+    "visitrijeka_day"
+   ]
+  },
+  {
+   "id": "kb63",
+   "topic": "places",
+   "title": "Molo Longo waterfront promenade",
+   "text": "Molo Longo is Rijeka's long waterfront breakwater promenade, with views of the city, harbour and bay. It is a simple central option for a walk and can be combined with Korzo, the old town and the City Market. Check local access notices if conditions are poor.",
+   "keywords": [
+    "waterfront",
+    "harbour",
+    "port",
+    "promenade",
+    "sea walk",
+    "Molo Longo",
+    "things to do"
+   ],
+   "sources": [
+    "visitrijeka_day"
+   ]
+  },
+  {
+   "id": "kb64",
+   "topic": "events",
+   "title": "Finding current events and activities in Rijeka",
+   "text": "Event programmes change through the year. Visit Rijeka publishes city news and cultural, entertainment and seasonal event information; SCRI posts student outings, workshops, lectures and quizzes. Check these live pages or their linked channels for dates, registration and availability rather than relying on an old event listing.",
+   "keywords": [
+    "what is happening",
+    "events today",
+    "concert",
+    "festival",
+    "student events",
+    "activities",
+    "workshop",
+    "quiz",
+    "things to do tonight"
+   ],
+   "sources": [
+    "visitrijeka_home",
+    "scri_activities"
+   ]
+  },
+  {
+   "id": "kb65",
+   "topic": "student life",
+   "title": "Student activities open to all University of Rijeka students",
+   "text": "SCRI organizes activities such as trips, workshops, talks and quizzes. Its activities page says these are open to students whether or not they live in a student residence. SCRI also links students with local associations, cultural institutions and student organizations. Check SCRI's latest notices and social channels for upcoming dates.",
+   "keywords": [
+    "student life",
+    "meet people",
+    "join activities",
+    "excursions",
+    "trips",
+    "workshops",
+    "lectures",
+    "quizzes",
+    "social events",
+    "make friends"
+   ],
+   "sources": [
+    "scri_activities"
+   ]
+  },
+  {
+   "id": "kb66",
+   "topic": "student life",
+   "title": "Sports and games at the Trsat student residence",
+   "text": "SCRI lists leisure facilities at the Trsat student residence, including sports equipment, table tennis, volleyball, billiards, board games and a PlayStation room. Some equipment is borrowed at reception with a residence card, and availability or access rules can change. Ask the residence reception for current details.",
+   "keywords": [
+    "gym",
+    "sports",
+    "games",
+    "PlayStation",
+    "pool",
+    "billiards",
+    "volleyball",
+    "residence activities",
+    "dorm activities"
+   ],
+   "sources": [
+    "scri_trsat"
+   ]
+  },
+  {
+   "id": "kb67",
+   "topic": "transport",
+   "title": "Student monthly bus ticket prices in Rijeka",
+   "text": "Autotrolej's checked price page lists student monthly tickets at €22 for zone 1, €31 for zone 2, €39.50 for zone 3 and €47.50 for zone 4. The page describes eligibility for students who are not employed and have registered permanent or temporary residence in the service area. Prices and eligibility can change; confirm the current fare with Autotrolej before buying.",
+   "keywords": [
+    "bus pass cost",
+    "student bus price",
+    "monthly ticket",
+    "fare",
+    "public transport",
+    "bus card",
+    "cost",
+    "price"
+   ],
+   "sources": [
+    "autotrolej_tickets"
+   ],
+   "caution": "The International Student Guide lists an older student monthly price of €21.37. Autotrolej's page is the more recent source; confirm before buying."
+  },
+  {
+   "id": "kb68",
+   "topic": "transport",
+   "title": "How to apply for a student bus pass",
+   "text": "Autotrolej and the University of Rijeka publish student ticket requirements. The University page lists a student-status certificate, a recent photograph and an enrolled semester in the student record book; Autotrolej describes residence and employment eligibility. Requirements may vary by ticket and current rules, so check both official pages or contact Autotrolej before applying.",
+   "keywords": [
+    "apply",
+    "bus pass",
+    "student card",
+    "ticket",
+    "documents",
+    "certificate",
+    "transport discount",
+    "student eligibility"
+   ],
+   "sources": [
+    "uniri_transport",
+    "autotrolej_tickets"
+   ],
+   "caution": "The International Student Guide describes a different procedure (photo, certificate of attendance and an application form from the Autotrolej office on Jelačić Square). Confirm the current documents with Autotrolej."
+  },
+  {
+   "id": "kb69",
+   "topic": "transport",
+   "title": "Local bus routes and live timetables",
+   "text": "Autotrolej operates local, night and suburban routes around Rijeka and nearby towns. Its routes page includes a route map, line lists and timetable links; the passenger information system provides live planning information. Bus times and routes change, so check the current operator page for the day you travel.",
+   "keywords": [
+    "bus schedule",
+    "bus timetable",
+    "bus line",
+    "which bus",
+    "night bus",
+    "suburban",
+    "route planner",
+    "public transport"
+   ],
+   "sources": [
+    "autotrolej_routes"
+   ]
+  },
+  {
+   "id": "kb70",
+   "topic": "transport",
+   "title": "Getting to Trsat and the University Campus by bus",
+   "text": "Autotrolej lists line 2 between Trsat and Srdoči, and line 8 between Trsat, the Campus and Torpedo. Check the operator's live timetable and route map before travelling, since routes and times may change.",
+   "keywords": [
+    "campus",
+    "Trsat",
+    "bus to university",
+    "bus route",
+    "line 2",
+    "line 8",
+    "getting around"
+   ],
+   "sources": [
+    "autotrolej_routes",
+    "visitrijeka_trsat"
+   ]
+  },
+  {
+   "id": "kb71",
+   "topic": "travel",
+   "title": "Day trips from Rijeka",
+   "text": "Visit Rijeka suggests nearby destinations such as Opatija, Volosko, Kastav, Grobnik, Učka, Crikvenica, Novi Vinodolski and the island of Krk. The best option depends on the season and transport available. Check official bus, rail or ferry schedules before planning the trip.",
+   "keywords": [
+    "excursion",
+    "weekend trip",
+    "nearby towns",
+    "day out",
+    "island",
+    "Opatija",
+    "Kastav",
+    "Krk",
+    "Ucka",
+    "Učka",
+    "Crikvenica"
+   ],
+   "sources": [
+    "visitrijeka_week",
+    "arriva_routes",
+    "hzpp_timetable",
+    "jadrolinija"
+   ]
+  },
+  {
+   "id": "kb72",
+   "topic": "travel",
+   "title": "Checking train, intercity bus and ferry schedules",
+   "text": "For trips from Rijeka, use the transport operator's current search page: HŽ Passenger Transport for trains, Arriva Croatia for its intercity buses, and Jadrolinija for ferries. Timetables, fares and seasonal services change; search by route and travel date on the operator's official page before leaving.",
+   "keywords": [
+    "train timetable",
+    "bus timetable",
+    "ferry schedule",
+    "travel tickets",
+    "transport to islands",
+    "trip planner",
+    "how to travel"
+   ],
+   "sources": [
+    "hzpp_timetable",
+    "arriva_routes",
+    "jadrolinija"
+   ]
+  },
+  {
+   "id": "kb73",
+   "topic": "places",
+   "title": "Rijeka nightlife and evening ideas",
+   "text": "Rijeka has bars, cafes, clubs, restaurants and cultural venues, including options in the city centre. The Tourist Board's entertainment page is a starting point, but venue listings and programmes can become outdated. Check the venue or current city event listings for tonight's opening hours and events.",
+   "keywords": [
+    "nightlife",
+    "bars",
+    "clubs",
+    "going out",
+    "evening",
+    "where to go tonight",
+    "entertainment"
+   ],
+   "sources": [
+    "visitrijeka_entertainment"
+   ]
+  },
+  {
+   "id": "kb74",
+   "topic": "places",
+   "title": "Plan a longer stay in Rijeka",
+   "text": "For a longer stay, combine city walks and museums with time at the beaches, Trsat, the waterfront and nearby towns. Visit Rijeka's weekly guide offers itinerary ideas, while its live pages provide current destination and visitor information. Check transport links and opening hours before each outing.",
+   "keywords": [
+    "weekend in Rijeka",
+    "itinerary",
+    "one week",
+    "places to visit",
+    "what to do",
+    "tourist guide",
+    "visitor guide"
+   ],
+   "sources": [
+    "visitrijeka_week",
+    "visitrijeka_day",
+    "visitrijeka_beaches"
+   ]
+  },
+  {
+   "id": "kb75",
+   "topic": "about Rijeka",
+   "title": "Where is Rijeka? The city at a glance",
+   "text": "Rijeka is a port city in Croatia. It lies on the Kvarner Bay, in the northernmost part of the Adriatic Sea, not far from the Italian and Slovenian borders. With about 130,000 inhabitants it is the third largest city in Croatia and the largest Croatian port. The city is in Primorje-Gorski Kotar County (Primorsko-goranska) and is surrounded by mountains, from Učka over Gorski kotar to Velebit, and by many small coastal towns. Zagreb, the capital, is less than 3 hours away by train.",
+   "sources": [
+    "guide"
+   ],
+   "keywords": [
+    "where is Rijeka",
+    "location",
+    "located",
+    "map",
+    "Kvarner",
+    "Adriatic",
+    "sea",
+    "coast",
+    "region",
+    "county",
+    "part of Croatia",
+    "population",
+    "inhabitants",
+    "how big",
+    "about Rijeka",
+    "city overview",
+    "third largest city",
+    "port",
+    "how many people live",
+    "people live in Rijeka"
+   ],
+   "overview": true
+  },
+  {
+   "id": "kb76",
+   "topic": "sport",
+   "title": "HNK Rijeka football club and stadium",
+   "text": "HNK Rijeka is the city's main football club. Its players are called the 'Riječki bijeli' (Rijeka's Whites), the club colours are white and blue, and it plays in the top Croatian league (HNL). It was Croatian champion in 2016-17 and 2024-25 and has won the Croatian Cup seven times. Since August 2015 the club has played its home matches at Stadion Rujevica (the HNK Rijeka stadium), which holds about 8,000 spectators. Tickets are sold online at ulaznice.nk-rijeka.hr and at the stadium box office; for some big matches sales are limited, so check the club's news before the game.",
+   "keywords": [
+    "football",
+    "soccer",
+    "HNK",
+    "NK Rijeka",
+    "stadium",
+    "Rujevica",
+    "match",
+    "tickets",
+    "club",
+    "sport"
+   ],
+   "sources": [
+    "hnk_wiki",
+    "rujevica_wiki",
+    "hnk_tickets"
+   ],
+   "key": "hnk_rijeka"
+  },
+  {
+   "id": "kb77",
+   "topic": "sport",
+   "title": "Swimming pools at Kantrida",
+   "text": "The Kantrida swimming pool complex, run by the city company Rijeka Sport, is used both by athletes and by the general public for recreational swimming. It has an indoor Olympic pool with a retractable roof, an outdoor Olympic pool by the sea, a 25 m pool, a shallow pool, a children's pool and a diving pool, plus fitness, wellness and a café. In winter two of the outdoor pools are covered by a dome. Check Rijeka Sport's page for public swimming hours and tickets.",
+   "keywords": [
+    "swimming",
+    "swim",
+    "pool",
+    "pools",
+    "Kantrida",
+    "indoor pool",
+    "Olympic",
+    "water polo",
+    "diving"
+   ],
+   "sources": [
+    "rijekasport_kantrida"
+   ],
+   "key": "pools"
+  },
+  {
+   "id": "kb78",
+   "topic": "sport",
+   "title": "Sports and recreation for students and citizens",
+   "text": "Rijeka Sport, the city's sports company, offers recreation for citizens at its venues: futsal, basketball, badminton, table tennis, bowling, tennis, padel, swimming, water polo, jogging and yoga or aerobics. There are monthly packages (for example swimming plus fitness at Kantrida) at the same price for all ages. You can book a sport and a time in its online application (rezervacije.rijekasport.hr) or ask for an offer by e-mail at rekreacija@rijekasport.hr.",
+   "keywords": [
+    "sport",
+    "sports",
+    "gym",
+    "fitness",
+    "basketball",
+    "badminton",
+    "tennis",
+    "padel",
+    "table tennis",
+    "futsal",
+    "yoga",
+    "recreation",
+    "play",
+    "club"
+   ],
+   "sources": [
+    "rijekasport_recreation"
+   ],
+   "key": "sports_clubs"
+  },
+  {
+   "id": "kb79",
+   "topic": "events",
+   "title": "Rijeka Carnival",
+   "text": "The Rijeka Carnival is the city's biggest festival. The carnival season starts in January with the presentation of the master of ceremonies and the election of the Carnival Queen, and the highlight is the International Carnival Parade on the Sunday before Shrove Tuesday, usually in February. The parade brings hundreds of floats, thousands of masked participants and, according to Time Out, around 100,000 visitors. The modern carnival was first organised by the Rijeka Tourist Board in 1982, and the morčić is its official mascot. Check Visit Rijeka for this year's dates.",
+   "keywords": [
+    "carnival",
+    "karneval",
+    "parade",
+    "masks",
+    "costume",
+    "festival",
+    "February",
+    "winter festival",
+    "Shrove Tuesday"
+   ],
+   "sources": [
+    "visitrijeka_carnival",
+    "timeout_carnival"
+   ],
+   "key": "carnival"
+  },
+  {
+   "id": "kb80",
+   "topic": "food",
+   "title": "Traditional food of Rijeka and Kvarner",
+   "text": "The Kvarner region is known for seafood. Its most famous product is Kvarner scampi, which grow slowly in the cold, muddy sea floor and are served grilled, 'buzara' style in a tomato and white wine sauce, in pasta or risotto, or raw. Other traditional dishes of the region include fish soup, octopus salad, squid and mussels from the islands, lamb from Cres, and, inland in Gorski kotar, mushrooms, berries, freshwater fish and venison stew with gnocchi or dumplings. Šurlice pasta and Vrbnička žlahtina white wine come from the nearby island of Krk.",
+   "keywords": [
+    "traditional",
+    "typical",
+    "local food",
+    "dishes",
+    "cuisine",
+    "Kvarner",
+    "scampi",
+    "seafood",
+    "fish",
+    "buzara",
+    "šurlice",
+    "try",
+    "eat"
+   ],
+   "sources": [
+    "michelin_scampi",
+    "visitrijeka_gastro"
+   ],
+   "key": "traditional_food"
+  },
+  {
+   "id": "kb81",
+   "topic": "food",
+   "title": "Restaurants: the Rijeka Gastronomic Ports",
+   "text": "To find a restaurant, Visit Rijeka runs the 'Rijeka Gastronomic Ports' guide: 36 restaurants, bistros and bars with 55 special labels. The labels help you choose by style, for example fishermen's ports (fresh seafood), barbecue, wine, daily meals, vegan, family-friendly, unique places and 'global flavours' for international food. Opening hours and menus change, so check the restaurant's own page before you go.",
+   "keywords": [
+    "restaurant",
+    "restaurants",
+    "where to eat",
+    "international food",
+    "fast food",
+    "pizza",
+    "burger",
+    "vegan",
+    "barbecue",
+    "grill",
+    "dinner",
+    "global",
+    "cuisine"
+   ],
+   "sources": [
+    "visitrijeka_gastro"
+   ],
+   "key": "gastro_ports"
+  },
+  {
+   "id": "kb82",
+   "topic": "nature",
+   "title": "Hiking on Učka mountain",
+   "text": "Učka Nature Park rises above the coast west of Rijeka. Its highest peak, Vojak (1,401 m), has a stone lookout tower built in 1911. The easiest hike starts at Poklon (922 m), where the park's visitor centre is: the loop Poklon - Vojak - Poklon is about 7 km with 451 m of climbing. Longer and harder routes start at the coast in Lovran or Medveja (about 15-19 km and 1,400 m of climbing). The visitor centre sells an outdoor guide to the park.",
+   "keywords": [
+    "hiking",
+    "hike",
+    "Učka",
+    "Ucka",
+    "Vojak",
+    "mountain",
+    "trail",
+    "trekking",
+    "nature park",
+    "walk",
+    "climb",
+    "peak",
+    "top"
+   ],
+   "sources": [
+    "ucka_hiking"
+   ],
+   "key": "ucka"
+  },
+  {
+   "id": "kb83",
+   "topic": "nature",
+   "title": "Risnjak National Park",
+   "text": "Risnjak National Park is the closest national park to Rijeka, about 35 km away near the Rijeka-Zagreb motorway. Its highest peak is Veliki Risnjak (1,528 m). Tickets are sold in the mountain village of Crni Lug, where the park administration, a hostel and a guesthouse are. The Leska educational trail (4.2 km, 23 information boards) is good for an easy visit; there are also hiking routes to Snježnik and Veliki Risnjak and marked mountain-bike routes.",
+   "keywords": [
+    "national park",
+    "Risnjak",
+    "Crni Lug",
+    "Leska",
+    "nature",
+    "hiking",
+    "forest",
+    "Gorski kotar",
+    "wildlife",
+    "park"
+   ],
+   "sources": [
+    "risnjak"
+   ],
+   "key": "risnjak"
+  },
+  {
+   "id": "kb84",
+   "topic": "nature",
+   "title": "Skiing at Platak",
+   "text": "Platak is a small ski resort in the mountains north of Rijeka, in Primorje-Gorski Kotar County. Its ski area lies between about 1,100 and 1,363 m and has around 6.5 km of easy and intermediate slopes and seven lifts. Snow conditions vary from year to year, so check whether the resort is open before you go.",
+   "keywords": [
+    "ski",
+    "skiing",
+    "snow",
+    "Platak",
+    "winter sports",
+    "sledge",
+    "snowboard",
+    "slopes",
+    "mountain"
+   ],
+   "sources": [
+    "platak_wiki",
+    "platak_skiresort"
+   ],
+   "key": "platak"
+  },
+  {
+   "id": "kb85",
+   "topic": "events",
+   "title": "St. Vitus Days, the Day of the City of Rijeka",
+   "text": "St. Vitus (Sveti Vid) is the patron saint of Rijeka, and his feast on 15 June is the Day of the City. Around mid-June the City and the Archdiocese of Rijeka organise the St. Vitus Days with religious, cultural, entertainment and sports events. The big procession on 15 June is the main religious event, and the city also gives its public awards at a ceremony.",
+   "keywords": [
+    "city day",
+    "St. Vitus",
+    "Sveti Vid",
+    "patron saint",
+    "15 June",
+    "June",
+    "celebration",
+    "Dan grada"
+   ],
+   "sources": [
+    "rijeka_stvitus"
+   ],
+   "key": "city_day"
+  },
+  {
+   "id": "kb86",
+   "topic": "student life",
+   "title": "Volunteering in Rijeka",
+   "text": "The main volunteer centre for Rijeka and the region is the SMART association - Volunteer Centre Rijeka. It promotes volunteering, supports organisations that work with volunteers and encourages more people to volunteer. The City of Rijeka also supports volunteering.",
+   "keywords": [
+    "volunteer",
+    "volunteering",
+    "volunteers",
+    "help",
+    "charity",
+    "NGO",
+    "SMART",
+    "community",
+    "civil society"
+   ],
+   "sources": [
+    "rijeka_volunteering"
+   ],
+   "key": "volunteering"
+  },
+  {
+   "id": "kb87",
+   "topic": "culture",
+   "title": "Rijeka City Library and its programmes for new citizens",
+   "text": "Rijeka City Library (Gradska knjižnica Rijeka) organises programmes for newcomers to the city, including in English. One programme teaches the basics of the Croatian language and introduces Rijeka's culture through lectures, workshops and online exercises; the library also runs a book club and English-language workshops for new citizens. Registration is done through an online form on the library's website. For membership and borrowing rules, ask the library directly. The University Library at Dolac 1 is another place to study and borrow books.",
+   "keywords": [
+    "library",
+    "city library",
+    "Gradska knjižnica",
+    "GKR",
+    "membership",
+    "member",
+    "books",
+    "borrow",
+    "book club",
+    "read"
+   ],
+   "sources": [
+    "gkr_newcitizens"
+   ],
+   "key": "city_library"
+  },
+  {
+   "id": "kb88",
+   "topic": "about Rijeka",
+   "title": "A short history of Rijeka",
+   "text": "In Roman times the town, called Tarsatica, stood where the Old Town is today. In the Middle Ages the town was known as Flumen Sancti Viti (the river of St. Vitus) and from 1466 it was ruled by the Habsburgs. In the 18th century Emperor Charles VI made Rijeka a free port, and in the 19th century it became an industrial city and, from 1868, Hungary's main seaport. After the First World War Italy occupied it, Gabriele D'Annunzio ruled it for a time and a short-lived independent state followed, then Italy took control in 1924. The city was liberated on 3 May 1945, became part of Croatia within Yugoslavia in 1947, merged with Sušak in 1948, and was European Capital of Culture in 2020.",
+   "keywords": [
+    "history",
+    "historical",
+    "past",
+    "Tarsatica",
+    "Fiume",
+    "D'Annunzio",
+    "Habsburg",
+    "Austria-Hungary",
+    "Italy",
+    "Yugoslavia",
+    "old"
+   ],
+   "sources": [
+    "rijeka_history"
+   ],
+   "key": "history"
+  },
+  {
+   "id": "kb89",
+   "topic": "about Rijeka",
+   "title": "Rijeka and the first torpedo",
+   "text": "The torpedo was developed in Rijeka. The idea came from Giovanni Luppis, a citizen of Rijeka, and Robert Whitehead, director of the Rijeka Technical Institute, developed it; the prototype was tested in 1866. In 1875 the institute became the Whitehead torpedo factory, the first in the world. The factory is closed today, but its torpedo launch station from 1930 still stands on the shore at Milutina Barača 56a.",
+   "keywords": [
+    "torpedo",
+    "Whitehead",
+    "Luppis",
+    "Lupis",
+    "invention",
+    "invented",
+    "factory",
+    "launch station",
+    "industry"
+   ],
+   "sources": [
+    "visitrijeka_torpedo"
+   ],
+   "key": "torpedo"
+  },
+  {
+   "id": "kb90",
+   "topic": "about Rijeka",
+   "title": "Famous people from Rijeka",
+   "text": "Well-known names connected to Rijeka include the poet Janko Polić Kamov (1886-1910), born in Sušak, who is called the first Croatian 'poet of the asphalt' and whose bold writing shocked readers of his time, and his brother, the composer Milutin Polić. Rijeka is also remembered through Giovanni Luppis and Robert Whitehead, who created the first torpedo here.",
+   "keywords": [
+    "famous",
+    "famous people",
+    "born",
+    "poet",
+    "writer",
+    "Kamov",
+    "celebrities",
+    "who",
+    "personalities"
+   ],
+   "sources": [
+    "visitrijeka_kamov",
+    "visitrijeka_torpedo"
+   ],
+   "key": "famous_people"
+  },
+  {
+   "id": "kb91",
+   "topic": "culture",
+   "title": "Rijeka, European Capital of Culture 2020",
+   "text": "Rijeka was chosen on 24 March 2016 as a European Capital of Culture for 2020, together with Galway in Ireland. Its programme was called 'Port of Diversity'. Its goals included high-quality cultural programmes, a stronger European dimension, more participation of citizens and better cultural buildings; projects included the renovation of the former Rikard Benčić factory complex and the old sugar refinery palace.",
+   "keywords": [
+    "European Capital of Culture",
+    "2020",
+    "Port of Diversity",
+    "ECoC",
+    "culture capital",
+    "Galway",
+    "Benčić"
+   ],
+   "sources": [
+    "rijeka_ecoc",
+    "ec_ecoc"
+   ],
+   "key": "ecoc"
+  },
+  {
+   "id": "kb92",
+   "topic": "culture",
+   "title": "The morčić, Rijeka's good luck charm",
+   "text": "The morčić is traditional jewellery from Rijeka and the Kvarner coast, most often an earring showing a black Moor's head with a white turban. It is one of the best-known symbols of the city, a good luck charm and, since 1991, the official mascot of the Rijeka Carnival. Legends link it to a victory over the Ottomans in the 16th century. Visit Rijeka mentions Mala galerija Bruketa in the old town as a maker of the original ceramic version, so it is a typical souvenir.",
+   "keywords": [
+    "morčić",
+    "morcic",
+    "souvenir",
+    "jewellery",
+    "earring",
+    "symbol",
+    "good luck",
+    "charm",
+    "gift"
+   ],
+   "sources": [
+    "visitrijeka_morcic"
+   ],
+   "key": "morcic"
+  },
+  {
+   "id": "kb93",
+   "topic": "culture",
+   "title": "The City Tower and the double-headed eagle",
+   "text": "The City Tower stands in the middle of Korzo, the main promenade, and has carried a city clock since the 17th century. Below the clock is Rijeka's coat of arms, granted by Emperor Leopold I in 1659, with the motto INDEFICIENTER ('unfailing'). The city's symbol is a double-headed eagle whose two heads look in the same direction, which is unusual. According to Visit Rijeka, after the First World War Italian soldiers cut off one head of the eagle sculpture on the tower, and after the Second World War the sculpture was removed.",
+   "keywords": [
+    "City Tower",
+    "clock",
+    "clock tower",
+    "eagle",
+    "double-headed eagle",
+    "coat of arms",
+    "symbol",
+    "Korzo",
+    "Indeficienter"
+   ],
+   "sources": [
+    "visitrijeka_tower"
+   ],
+   "key": "city_symbols"
+  },
+  {
+   "id": "kb94",
+   "topic": "culture",
+   "title": "Astronomical Centre Rijeka and planetarium",
+   "text": "The Astronomical Centre Rijeka has a digital planetarium with about 50 seats under an 8 m dome, an observatory with telescopes and halls for lectures. It shows planetarium presentations and films for school groups and the general public on a regular programme or by appointment. Films are in Croatian, but some are offered in other languages, usually English, Italian or French. It is run by Rijeka Sport; check its page for the current programme.",
+   "keywords": [
+    "planetarium",
+    "astronomy",
+    "stars",
+    "telescope",
+    "observatory",
+    "space",
+    "sky",
+    "Astronomical Centre"
+   ],
+   "sources": [
+    "rijekasport_astro"
+   ],
+   "key": "astronomy"
+  },
+  {
+   "id": "kb95",
+   "topic": "culture",
+   "title": "Cinemas in Rijeka",
+   "text": "Art-kino Croatia at Krešimirova 2 is the city's art cinema. It shows new independent films from Croatia, Europe and the world, classics, retrospectives and visiting film festivals. For mainstream films, the Tower Center shopping centre at Pećine has a CineStar multiplex. Check the cinemas' websites for programmes and the language of films.",
+   "keywords": [
+    "cinema",
+    "cinemas",
+    "movie",
+    "movies",
+    "film",
+    "films",
+    "Art-kino",
+    "CineStar",
+    "watch"
+   ],
+   "sources": [
+    "visitrijeka_artkino",
+    "arrival_tower"
+   ],
+   "key": "cinema"
+  },
+  {
+   "id": "kb96",
+   "topic": "culture",
+   "title": "Peek&Poke computer museum",
+   "text": "Peek&Poke, opened in 2007 by a retro computer club, was the first Croatian museum of computers. It has over 2,000 items of computer, audio, video and photo technology, including an Apple II, a Sinclair ZX80, an Amiga 1000, the original IBM PC and the first European pocket calculator, made in Croatia in 1971. It is in the city centre at Ivana Grohovca 2.",
+   "keywords": [
+    "computer museum",
+    "Peek&Poke",
+    "Peek and Poke",
+    "computers",
+    "retro",
+    "technology",
+    "museum",
+    "games"
+   ],
+   "sources": [
+    "visitrijeka_peekpoke"
+   ],
+   "key": "peek_poke"
+  },
+  {
+   "id": "kb97",
+   "topic": "culture",
+   "title": "The Sugar Palace (City Museum of Rijeka)",
+   "text": "The Sugar Palace at Krešimirova 28 is a late-Baroque palace that was the office building of Rijeka's sugar refinery, the city's first industrial plant (founded in 1750; the offices moved into the palace in 1786). Since late 2020 it has housed the City Museum of Rijeka, with a permanent exhibition on two floors about the history of the city.",
+   "keywords": [
+    "Sugar Palace",
+    "Palača šećerane",
+    "sugar refinery",
+    "City Museum",
+    "museum",
+    "Baroque",
+    "palace",
+    "history museum"
+   ],
+   "sources": [
+    "visitrijeka_sugar"
+   ],
+   "key": "sugar_palace"
+  },
+  {
+   "id": "kb98",
+   "topic": "daily life",
+   "title": "Shopping centres in Rijeka",
+   "text": "Besides the shops on Korzo in the centre, Rijeka has two big shopping centres. Tower Center Rijeka at Pećine has about 150 shops and several large stores, a supermarket, restaurants and a cinema, and is open every day. ZTC (Zapadni trgovački centar) at Zvonimirova 3, west of the centre, has over 50 shops on three floors, cafés and a sea view from its panoramic lifts.",
+   "keywords": [
+    "shopping",
+    "shop",
+    "shops",
+    "mall",
+    "shopping centre",
+    "clothes",
+    "Tower Center",
+    "ZTC",
+    "buy",
+    "stores"
+   ],
+   "sources": [
+    "arrival_tower",
+    "arrival_ztc"
+   ],
+   "key": "shopping"
+  },
+  {
+   "id": "kb99",
+   "topic": "events",
+   "title": "Advent and Christmas in Rijeka",
+   "text": "In December Rijeka celebrates Advent. In 2026 the programme opened on 28 November on Kobler Square, and the Advent market on Korzo is open daily from 10:00 to 22:00, with fritule (small doughnuts), decorations, local food and gifts. Trsat Castle becomes a 'Fortress of Light' with Santa Claus's post office and family events, and a small Santa's train runs along Korzo. Check Visit Rijeka for this year's programme.",
+   "keywords": [
+    "Advent",
+    "Christmas",
+    "Christmas market",
+    "December",
+    "fritule",
+    "winter",
+    "holiday market",
+    "New Year",
+    "Korzo"
+   ],
+   "sources": [
+    "visitrijeka_advent"
+   ],
+   "key": "advent"
+  },
+  {
+   "id": "kb100",
+   "topic": "travel",
+   "title": "Catamarans from Rijeka to the islands",
+   "text": "From Rijeka, Jadrolinija runs passenger catamarans to the islands. Line 9308 sails daily to Cres and on to Unije, Susak, Ilovik and Mali Lošinj (about 4.5 hours to the end of the line). Line 9309 goes to the town of Rab (about 1 hour 45 minutes) and on to Novalja on the island of Pag. Timetables change with the season, so check Jadrolinija's schedule and buy tickets in advance in summer.",
+   "keywords": [
+    "island",
+    "islands",
+    "ferry",
+    "catamaran",
+    "boat",
+    "Cres",
+    "Lošinj",
+    "Rab",
+    "Pag",
+    "Novalja",
+    "Jadrolinija",
+    "sea trip"
+   ],
+   "sources": [
+    "jadrolinija_9308",
+    "jadrolinija_9309"
+   ],
+   "key": "islands"
+  },
+  {
+   "id": "kb101",
+   "topic": "daily life",
+   "title": "Post office on Korzo",
+   "text": "The main post office in the city centre is in the Main Post Office Palace at Korzo 13, a building from 1887 that still houses the Croatian Post (Hrvatska pošta). You can send letters and parcels there; for opening hours and other branches, check the Croatian Post website.",
+   "keywords": [
+    "post office",
+    "post",
+    "mail",
+    "letter",
+    "parcel",
+    "package",
+    "stamps",
+    "Hrvatska pošta",
+    "send"
+   ],
+   "sources": [
+    "heritage_post"
+   ],
+   "key": "post"
+  },
+  {
+   "id": "kb102",
+   "topic": "food",
+   "title": "City Market: fish market and green market",
+   "text": "Rijeka's City Market (Velika tržnica) is in the centre, on Vatroslava Lisinskog street near the sea. The fish market hall sells fresh fish and seafood, and the market pavilions and stalls around it sell fruit, vegetables and other local products. The first fish market was built in 1866, the pavilions from 1880, and the Art Nouveau fish market building by Carlo Pergoli in 1914-1916. According to Visit Rijeka, the market is open Monday to Saturday from 7:00 to 13:00 and on Sunday from 7:00 to 12:00.",
+   "keywords": [
+    "market",
+    "fish market",
+    "green market",
+    "tržnica",
+    "fruit",
+    "vegetables",
+    "fresh fish",
+    "seafood",
+    "groceries",
+    "buy food",
+    "farmers"
+   ],
+   "sources": [
+    "visitrijeka_market"
+   ],
+   "key": "market"
+  },
+  {
+   "id": "kb103",
+   "topic": "student life",
+   "title": "Student jobs through the Student Centre (Student Service)",
+   "text": "Students in Croatia usually work through a student service. The Student Centre Rijeka's Student Service accepts full-time and part-time students, including exchange students studying in Croatia. To join you need a certificate of study or exchange certificate, your student card (X-card) and ID, an OIB, a Croatian bank account (IBAN), health insurance (Croatian or the EHIC) and the forms from the Student Centre's website. You can enrol at the campus office on Trsat or send scanned documents to studentservis@scri.uniri.hr. Students who are already employed cannot work through the Student Service.",
+   "keywords": [
+    "job",
+    "jobs",
+    "work",
+    "student job",
+    "part-time",
+    "Student Service",
+    "student servis",
+    "earn money",
+    "employment",
+    "opportunities"
+   ],
+   "sources": [
+    "scri_service"
+   ],
+   "key": "student_jobs"
+  },
+  {
+   "id": "kb104",
+   "topic": "student life",
+   "title": "Places to study on campus",
+   "text": "The University Library Rijeka has a reading room at the Campus branch on Trsat with 44 study places, computers, a scanner and printer, and Wi-Fi. It is open Monday to Friday from 9:00 to 19:00; tell the library staff when you come in. Anyone over 18 can become a member, but only students and staff of the University of Rijeka with annual membership can borrow books. The main University Library is at Dolac 1 in the centre.",
+   "keywords": [
+    "study",
+    "quiet place",
+    "reading room",
+    "study place",
+    "library",
+    "learn",
+    "campus library",
+    "Wi-Fi",
+    "print",
+    "printer"
+   ],
+   "sources": [
+    "svkri_campus"
+   ],
+   "key": "study_places"
+  },
+  {
+   "id": "kb105",
+   "topic": "academics",
+   "title": "The University of Rijeka",
+   "text": "The University of Rijeka was founded on 17 May 1973. It has 17 academic units (faculties, academies and departments), and many of them are on the modern campus at Trsat, together with student housing and services. The Faculty of Informatics and Digital Technologies (FIDIT) is one of them.",
+   "keywords": [
+    "university",
+    "UNIRI",
+    "faculties",
+    "faculty",
+    "departments",
+    "schools",
+    "academy",
+    "founded",
+    "educational institutions",
+    "campus"
+   ],
+   "sources": [
+    "uniri_about"
+   ],
+   "key": "university"
+  },
+  {
+   "id": "kb106",
+   "topic": "culture",
+   "title": "Croatian National Theatre Ivan pl. Zajc",
+   "text": "The Croatian National Theatre Ivan pl. Zajc at Verdijeva street is Rijeka's main theatre. It shows Croatian drama, Italian drama, opera and ballet. The building was designed by the Viennese studio Fellner and Helmer and opened in 1885 with Verdi's opera Aida, and its ceiling paintings are by Franz Matsch and the brothers Ernst and Gustav Klimt. Check the theatre's programme for performances and tickets.",
+   "keywords": [
+    "theatre",
+    "theater",
+    "opera",
+    "ballet",
+    "drama",
+    "play",
+    "HNK",
+    "Zajc",
+    "Klimt",
+    "concert",
+    "show"
+   ],
+   "sources": [
+    "visitrijeka_theatre"
+   ],
+   "key": "theatre"
+  },
+  {
+   "id": "kb107",
+   "topic": "culture",
+   "title": "St. Vitus' Cathedral",
+   "text": "St. Vitus' Cathedral in the old town (Grivica 11) is dedicated to the city's patron saint. The Jesuits started building it in 1638 and it was consecrated in 1742. It is a round Baroque church modelled on Santa Maria della Salute in Venice, described as the only monumental Baroque rotunda in Croatia. Inside, an early Gothic crucifix is linked to a local legend about a gambler who threw a stone at it.",
+   "keywords": [
+    "cathedral",
+    "church",
+    "St. Vitus",
+    "Sveti Vid",
+    "rotunda",
+    "Baroque",
+    "Jesuits",
+    "landmark",
+    "religion"
+   ],
+   "sources": [
+    "visitrijeka_cathedral"
+   ],
+   "key": "cathedral"
+  },
+  {
+   "id": "kb108",
+   "topic": "food",
+   "title": "Coffee and cafés on Korzo",
+   "text": "Coffee culture is part of daily life in Rijeka, and Korzo, the main promenade, is lined with café bars where people meet, especially in the morning; in the evening some of them turn into bars with music. One long-established example is the Filodrammatica Bookshop Café at Korzo 28, a café with a terrace in the same building as a bookshop, which Time Out lists as open from 7:00 to 23:00.",
+   "keywords": [
+    "coffee",
+    "café",
+    "cafe",
+    "cafes",
+    "caffe",
+    "espresso",
+    "cappuccino",
+    "bar",
+    "drink",
+    "Korzo",
+    "meet friends"
+   ],
+   "sources": [
+    "visitrijeka_korzo",
+    "timeout_filodrammatica"
+   ],
+   "key": "cafes"
+  }
+ ]
 }

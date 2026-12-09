@@ -1,0 +1,498 @@
+{
+  "tfidf": {
+    "n": 40,
+    "top1": 0.925,
+    "top3": 0.975,
+    "mrr": 0.95,
+    "threshold": 0.19166891835262034,
+    "decisions": {
+      "n_valid": 40,
+      "n_off_topic": 12,
+      "valid_answered": 36,
+      "valid_warning": 1,
+      "valid_refused": 3,
+      "valid_correct_shown": 36,
+      "off_topic_refused": 10,
+      "off_topic_warning": 1,
+      "off_topic_answered": 1,
+      "off_topic_not_refused": [
+        "How many people live in Zagreb?",
+        "What is the capital of Australia?"
+      ]
+    },
+    "failures_top1": [
+      {
+        "q": "Where can I hike near Rijeka?",
+        "gold": [
+          "kb82"
+        ],
+        "set": "",
+        "top3": [
+          "kb54",
+          "kb83",
+          "kb82"
+        ],
+        "top1_score": 0.17558674627207108,
+        "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "How do I become a member of the city library?",
+        "gold": [
+          "kb87"
+        ],
+        "set": "",
+        "top3": [
+          "kb49",
+          "kb87",
+          "kb104"
+        ],
+        "top1_score": 0.2563333863810733,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Where can I work out in a gym?",
+        "gold": [
+          "kb78"
+        ],
+        "set": "",
+        "top3": [
+          "kb17",
+          "kb103",
+          "kb44"
+        ],
+        "top1_score": 0.09982766122448485,
+        "rank": 6,
+        "unknown": []
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Who won the Champions League final in 2024?",
+        "top1": "kb76",
+        "top1_score": 0.13643750864323942,
+        "unknown": []
+      },
+      {
+        "q": "How do I renew my Italian passport?",
+        "top1": "kb06",
+        "top1_score": 0.09813731265917039,
+        "unknown": []
+      },
+      {
+        "q": "What is the best hiking trail in the Swiss Alps?",
+        "top1": "kb82",
+        "top1_score": 0.1269381799315369,
+        "unknown": [
+          "swiss",
+          "alps"
+        ]
+      },
+      {
+        "q": "How many people live in Zagreb?",
+        "top1": "kb75",
+        "top1_score": 0.2034425419023463,
+        "unknown": []
+      },
+      {
+        "q": "Can you recommend a good laptop for programming?",
+        "top1": "kb92",
+        "top1_score": 0.09851579321931775,
+        "unknown": [
+          "laptop"
+        ]
+      },
+      {
+        "q": "What time is it in New York now?",
+        "top1": "kb61",
+        "top1_score": 0.07753730663984848,
+        "unknown": [
+          "york"
+        ]
+      },
+      {
+        "q": "How do I cook spaghetti carbonara?",
+        "top1": "kb01",
+        "top1_score": 0.0,
+        "unknown": [
+          "cook",
+          "spaghetti",
+          "carbonara"
+        ]
+      },
+      {
+        "q": "Which bank in Germany has the lowest fees?",
+        "top1": "kb33",
+        "top1_score": 0.10774492448943472,
+        "unknown": [
+          "germany",
+          "fees"
+        ]
+      },
+      {
+        "q": "Who is the president of the United States?",
+        "top1": "kb105",
+        "top1_score": 0.11884343141070561,
+        "unknown": [
+          "president",
+          "states"
+        ]
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "top1": "kb91",
+        "top1_score": 0.20337723296713617,
+        "unknown": [
+          "australia"
+        ]
+      },
+      {
+        "q": "Where can I buy a train ticket in Vienna?",
+        "top1": "kb28",
+        "top1_score": 0.13382761948044924,
+        "unknown": []
+      },
+      {
+        "q": "What are the best nightclubs in Ibiza?",
+        "top1": "kb71",
+        "top1_score": 0.08863222047295882,
+        "unknown": [
+          "nightclubs",
+          "ibiza"
+        ]
+      }
+    ]
+  },
+  "bm25": {
+    "n": 40,
+    "top1": 0.925,
+    "top3": 0.975,
+    "mrr": 0.95,
+    "threshold": 7.049709390508623,
+    "decisions": {
+      "n_valid": 40,
+      "n_off_topic": 12,
+      "valid_answered": 37,
+      "valid_warning": 1,
+      "valid_refused": 2,
+      "valid_correct_shown": 37,
+      "off_topic_refused": 8,
+      "off_topic_warning": 1,
+      "off_topic_answered": 3,
+      "off_topic_not_refused": [
+        "Who won the Champions League final in 2024?",
+        "What is the best hiking trail in the Swiss Alps?",
+        "How many people live in Zagreb?",
+        "Where can I buy a train ticket in Vienna?"
+      ]
+    },
+    "failures_top1": [
+      {
+        "q": "Where can I hike near Rijeka?",
+        "gold": [
+          "kb82"
+        ],
+        "set": "",
+        "top3": [
+          "kb54",
+          "kb62",
+          "kb82"
+        ],
+        "top1_score": 5.817461271773038,
+        "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "How do I become a member of the city library?",
+        "gold": [
+          "kb87"
+        ],
+        "set": "",
+        "top3": [
+          "kb104",
+          "kb87",
+          "kb49"
+        ],
+        "top1_score": 13.215670847603974,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Where can I work out in a gym?",
+        "gold": [
+          "kb78"
+        ],
+        "set": "",
+        "top3": [
+          "kb17",
+          "kb103",
+          "kb44"
+        ],
+        "top1_score": 4.751926688383268,
+        "rank": 6,
+        "unknown": []
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Who won the Champions League final in 2024?",
+        "top1": "kb76",
+        "top1_score": 13.232542476001958,
+        "unknown": []
+      },
+      {
+        "q": "How do I renew my Italian passport?",
+        "top1": "kb06",
+        "top1_score": 5.4579125692908725,
+        "unknown": []
+      },
+      {
+        "q": "What is the best hiking trail in the Swiss Alps?",
+        "top1": "kb82",
+        "top1_score": 8.013670475007341,
+        "unknown": [
+          "swiss",
+          "alps"
+        ]
+      },
+      {
+        "q": "How many people live in Zagreb?",
+        "top1": "kb75",
+        "top1_score": 8.845298683283222,
+        "unknown": []
+      },
+      {
+        "q": "Can you recommend a good laptop for programming?",
+        "top1": "kb54",
+        "top1_score": 6.086316152665239,
+        "unknown": [
+          "laptop"
+        ]
+      },
+      {
+        "q": "What time is it in New York now?",
+        "top1": "kb61",
+        "top1_score": 4.521332508784067,
+        "unknown": [
+          "york"
+        ]
+      },
+      {
+        "q": "How do I cook spaghetti carbonara?",
+        "top1": "kb01",
+        "top1_score": 0.0,
+        "unknown": [
+          "cook",
+          "spaghetti",
+          "carbonara"
+        ]
+      },
+      {
+        "q": "Which bank in Germany has the lowest fees?",
+        "top1": "kb33",
+        "top1_score": 5.92862347535843,
+        "unknown": [
+          "germany",
+          "fees"
+        ]
+      },
+      {
+        "q": "Who is the president of the United States?",
+        "top1": "kb105",
+        "top1_score": 4.765175145358307,
+        "unknown": [
+          "president",
+          "states"
+        ]
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "top1": "kb91",
+        "top1_score": 6.407753804654088,
+        "unknown": [
+          "australia"
+        ]
+      },
+      {
+        "q": "Where can I buy a train ticket in Vienna?",
+        "top1": "kb28",
+        "top1_score": 8.962660153980277,
+        "unknown": []
+      },
+      {
+        "q": "What are the best nightclubs in Ibiza?",
+        "top1": "kb71",
+        "top1_score": 3.3572849629078707,
+        "unknown": [
+          "nightclubs",
+          "ibiza"
+        ]
+      }
+    ]
+  },
+  "chars": {
+    "n": 40,
+    "top1": 0.925,
+    "top3": 0.975,
+    "mrr": 0.9486111111111111,
+    "threshold": 0.2379377534941601,
+    "decisions": {
+      "n_valid": 40,
+      "n_off_topic": 12,
+      "valid_answered": 37,
+      "valid_warning": 1,
+      "valid_refused": 2,
+      "valid_correct_shown": 36,
+      "off_topic_refused": 11,
+      "off_topic_warning": 1,
+      "off_topic_answered": 0,
+      "off_topic_not_refused": [
+        "What are the best nightclubs in Ibiza?"
+      ]
+    },
+    "failures_top1": [
+      {
+        "q": "How do I become a member of the city library?",
+        "gold": [
+          "kb87"
+        ],
+        "set": "",
+        "top3": [
+          "kb104",
+          "kb49",
+          "kb87"
+        ],
+        "top1_score": 0.42137446238322507,
+        "rank": 3,
+        "unknown": []
+      },
+      {
+        "q": "Can Erasmus students find a student job in Rijeka?",
+        "gold": [
+          "kb103"
+        ],
+        "set": "",
+        "top3": [
+          "kb21",
+          "kb103",
+          "kb39"
+        ],
+        "top1_score": 0.27093144658164453,
+        "rank": 2,
+        "unknown": []
+      },
+      {
+        "q": "Where can I work out in a gym?",
+        "gold": [
+          "kb78"
+        ],
+        "set": "",
+        "top3": [
+          "kb17",
+          "kb103",
+          "kb44"
+        ],
+        "top1_score": 0.10923598331879925,
+        "rank": 9,
+        "unknown": []
+      }
+    ],
+    "out_of_scope_rows": [
+      {
+        "q": "Who won the Champions League final in 2024?",
+        "top1": "kb76",
+        "top1_score": 0.21121537792633735,
+        "unknown": []
+      },
+      {
+        "q": "How do I renew my Italian passport?",
+        "top1": "kb37",
+        "top1_score": 0.17525868253648844,
+        "unknown": []
+      },
+      {
+        "q": "What is the best hiking trail in the Swiss Alps?",
+        "top1": "kb82",
+        "top1_score": 0.201002806634915,
+        "unknown": [
+          "swiss",
+          "alps"
+        ]
+      },
+      {
+        "q": "How many people live in Zagreb?",
+        "top1": "kb28",
+        "top1_score": 0.2292677673285423,
+        "unknown": []
+      },
+      {
+        "q": "Can you recommend a good laptop for programming?",
+        "top1": "kb54",
+        "top1_score": 0.15914051486743092,
+        "unknown": [
+          "laptop"
+        ]
+      },
+      {
+        "q": "What time is it in New York now?",
+        "top1": "kb103",
+        "top1_score": 0.09777555503521904,
+        "unknown": [
+          "york"
+        ]
+      },
+      {
+        "q": "How do I cook spaghetti carbonara?",
+        "top1": "kb63",
+        "top1_score": 0.0534093801068247,
+        "unknown": [
+          "cook",
+          "spaghetti",
+          "carbonara"
+        ]
+      },
+      {
+        "q": "Which bank in Germany has the lowest fees?",
+        "top1": "kb33",
+        "top1_score": 0.14599423927584024,
+        "unknown": [
+          "germany",
+          "fees"
+        ]
+      },
+      {
+        "q": "Who is the president of the United States?",
+        "top1": "kb12",
+        "top1_score": 0.1643014230035437,
+        "unknown": [
+          "president",
+          "states"
+        ]
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "top1": "kb91",
+        "top1_score": 0.23541706015871053,
+        "unknown": [
+          "australia"
+        ]
+      },
+      {
+        "q": "Where can I buy a train ticket in Vienna?",
+        "top1": "kb25",
+        "top1_score": 0.19911757853245945,
+        "unknown": []
+      },
+      {
+        "q": "What are the best nightclubs in Ibiza?",
+        "top1": "kb73",
+        "top1_score": 0.25966506729637073,
+        "unknown": [
+          "nightclubs",
+          "ibiza"
+        ]
+      }
+    ]
+  }
+}

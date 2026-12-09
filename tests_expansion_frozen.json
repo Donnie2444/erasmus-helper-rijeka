@@ -1,0 +1,203 @@
+{
+ "note": "Expansion test set written on 9 Dec 2026 BEFORE the new passages were researched or written. Gold answers are given as topic keys; after the passages were written, each key was mapped to the new passage with that key (field 'key' in kb.json). Not used for tuning. Second batch of 10 questions added at 02:40 UTC on 9 Dec 2026, after the user's extra topic list and BEFORE researching those topics; 'beaches_existing' maps to the existing beach passage kb58.",
+ "in_scope": [
+  {
+   "q": "When does HNK Rijeka play at home and where is the stadium?",
+   "gold_key": "hnk_rijeka"
+  },
+  {
+   "q": "Which football team is from Rijeka?",
+   "gold_key": "hnk_rijeka"
+  },
+  {
+   "q": "Where can I go swimming in a pool in Rijeka?",
+   "gold_key": "pools"
+  },
+  {
+   "q": "What is the Rijeka Carnival and when is it?",
+   "gold_key": "carnival"
+  },
+  {
+   "q": "Is there a big festival in Rijeka in winter?",
+   "gold_key": "carnival"
+  },
+  {
+   "q": "What traditional dishes should I try in Rijeka?",
+   "gold_key": "traditional_food"
+  },
+  {
+   "q": "What is typical Kvarner food?",
+   "gold_key": "traditional_food"
+  },
+  {
+   "q": "Where can I hike near Rijeka?",
+   "gold_key": "ucka"
+  },
+  {
+   "q": "How do I get to the top of Učka mountain?",
+   "gold_key": "ucka"
+  },
+  {
+   "q": "Is there a national park near Rijeka?",
+   "gold_key": "risnjak"
+  },
+  {
+   "q": "Can I go skiing near Rijeka?",
+   "gold_key": "platak"
+  },
+  {
+   "q": "Which day is the city day of Rijeka?",
+   "gold_key": "city_day"
+  },
+  {
+   "q": "What are the public holidays in Croatia?",
+   "gold_key": "holidays"
+  },
+  {
+   "q": "How can I volunteer in Rijeka as a student?",
+   "gold_key": "volunteering"
+  },
+  {
+   "q": "How do I become a member of the city library?",
+   "gold_key": "city_library"
+  },
+  {
+   "q": "What is the history of Rijeka in short?",
+   "gold_key": "history"
+  },
+  {
+   "q": "Was the torpedo invented in Rijeka?",
+   "gold_key": "torpedo"
+  },
+  {
+   "q": "Which famous people come from Rijeka?",
+   "gold_key": "famous_people"
+  },
+  {
+   "q": "Why was Rijeka European Capital of Culture?",
+   "gold_key": "ecoc"
+  },
+  {
+   "q": "What is the morčić?",
+   "gold_key": "morcic"
+  },
+  {
+   "q": "What does the double-headed eagle on the clock tower mean?",
+   "gold_key": "city_symbols"
+  },
+  {
+   "q": "Is there a planetarium in Rijeka?",
+   "gold_key": "astronomy"
+  },
+  {
+   "q": "Where can I watch films at a cinema in Rijeka?",
+   "gold_key": "cinema"
+  },
+  {
+   "q": "Is there a computer museum in Rijeka?",
+   "gold_key": "peek_poke"
+  },
+  {
+   "q": "What is the Sugar Palace?",
+   "gold_key": "sugar_palace"
+  },
+  {
+   "q": "Where can I go shopping for clothes in Rijeka?",
+   "gold_key": "shopping"
+  },
+  {
+   "q": "Are there Christmas markets in Rijeka in December?",
+   "gold_key": "advent"
+  },
+  {
+   "q": "Can I take a ferry to an island from Rijeka?",
+   "gold_key": "islands"
+  },
+  {
+   "q": "Where is the main post office in Rijeka?",
+   "gold_key": "post"
+  },
+  {
+   "q": "Where can I play basketball or other sports in a club?",
+   "gold_key": "sports_clubs"
+  },
+  {
+   "q": "Where is the fish market in Rijeka?",
+   "gold_key": "market"
+  },
+  {
+   "q": "Where can I buy fresh fruit and vegetables?",
+   "gold_key": "market"
+  },
+  {
+   "q": "Can Erasmus students find a student job in Rijeka?",
+   "gold_key": "student_jobs"
+  },
+  {
+   "q": "Where is a quiet place to study on campus?",
+   "gold_key": "study_places"
+  },
+  {
+   "q": "How many faculties does the University of Rijeka have?",
+   "gold_key": "university"
+  },
+  {
+   "q": "Where can I see a theatre play or opera?",
+   "gold_key": "theatre"
+  },
+  {
+   "q": "What is the cathedral of Rijeka?",
+   "gold_key": "cathedral"
+  },
+  {
+   "q": "Where can I drink a good coffee in Rijeka?",
+   "gold_key": "cafes"
+  },
+  {
+   "q": "Where can I work out in a gym?",
+   "gold_key": "sports_clubs"
+  },
+  {
+   "q": "Which beach is closest to the city centre?",
+   "gold_key": "beaches_existing"
+  }
+ ],
+ "out_of_scope": [
+  {
+   "q": "Who won the Champions League final in 2024?"
+  },
+  {
+   "q": "How do I renew my Italian passport?"
+  },
+  {
+   "q": "What is the best hiking trail in the Swiss Alps?"
+  },
+  {
+   "q": "How many people live in Zagreb?"
+  },
+  {
+   "q": "Can you recommend a good laptop for programming?"
+  },
+  {
+   "q": "What time is it in New York now?"
+  },
+  {
+   "q": "How do I cook spaghetti carbonara?"
+  },
+  {
+   "q": "Which bank in Germany has the lowest fees?"
+  },
+  {
+   "q": "Who is the president of the United States?"
+  },
+  {
+   "q": "What is the capital of Australia?"
+  },
+  {
+   "q": "Where can I buy a train ticket in Vienna?"
+  },
+  {
+   "q": "What are the best nightclubs in Ibiza?"
+  }
+ ]
+}
