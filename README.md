@@ -2,66 +2,185 @@
 
 # 🎓 Erasmus Helper — Rijeka
 
-**A friendly, source-linked chatbot for exchange students at the University of Rijeka.**
+**A source-linked chatbot that answers the practical questions of exchange students at the University of Rijeka, and says so honestly when it does not know.**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-web%20app-FF4B4B?logo=streamlit&logoColor=white)
-![No LLM](https://img.shields.io/badge/answers-retrieval%20only%2C%20no%20LLM-2E7D32)
+![Retrieval only](https://img.shields.io/badge/answers-retrieval%20only%2C%20no%20LLM-2E7D32)
 ![No API key](https://img.shields.io/badge/API%20key-not%20needed-555555)
 ![Knowledge base](https://img.shields.io/badge/knowledge%20base-108%20passages%20%C2%B7%2065%20sources-F08A24)
+![Pilot test](https://img.shields.io/badge/pilot%20test-6%20students-8E44AD)
 
 <img src="docs/figures/demo.gif" alt="Clicking a sample question and getting the answer at the top of the page" width="820">
 
-*Click a question, get a short answer with its official source.*
+### [▶ Watch the 2.5-minute demo video](video/Erasmus_Helper_demo.mp4) · [📄 Read the seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [🚀 Run it yourself](#-quick-start-windows)
 
 </div>
 
 ---
 
+## Contents
+
+- [Why I built this](#-why-i-built-this)
+- [Demo video and screenshots](#-demo-video-and-screenshots)
+- [How it works](#%EF%B8%8F-how-it-works)
+- [The approach: why keyword search and not an AI model](#-the-approach-why-keyword-search-and-not-an-ai-model)
+- [How I built it, step by step](#%EF%B8%8F-how-i-built-it-step-by-step)
+- [How it was tested](#-how-it-was-tested)
+- [Quick start (Windows)](#-quick-start-windows)
+- [Project structure](#-project-structure)
+- [Sources](#-sources)
+- [Limitations](#%EF%B8%8F-limitations)
+
+---
+
 ## 💡 Why I built this
 
-When I arrived in Rijeka as an Erasmus student, I had many small questions: Where do I register my address? How do I get a bus pass? Where can I eat cheaply? The answers existed, but they were spread over long PDFs and many websites. Erasmus Helper puts them in one place. It does **not** invent answers: it finds the best matching passage from official university, student-centre, city and transport sources and always shows the link, so you can check it yourself.
+When I arrived in Rijeka as an Erasmus student, I had many small but important questions. Where do I register my address? How do I get a student bus pass? What does the police need for the residence permit? Where can I eat cheaply?
 
-## 📸 What it looks like
+The answers existed, but they were spread over long PDF documents and many websites, and sometimes two official documents even said different things. For me this is a **communication problem** as much as a technical one: the university has sent the information, but students do not find it at the moment they need it.
+
+Erasmus Helper puts those answers in one place. It **never invents text**. It finds the best matching passage from official university, student-centre, city, tourist-board and transport sources, and it **always shows the link**, so every student can check the answer.
+
+| | |
+|---|---|
+| 🎯 **Users** | Incoming exchange students in Rijeka, before arrival and in the first weeks |
+| 📚 **Knowledge** | 108 short passages written by hand from 65 sources |
+| 🔎 **Search** | BM25, TF-IDF and character n-grams, written in plain Python |
+| 🛡️ **Safety** | Three possible responses: answer, warning or refusal |
+| 💻 **Runs on** | Any ordinary laptop. No account, no API key, no internet needed after installation |
+
+---
+
+## 🎬 Demo video and screenshots
+
+<div align="center">
+<a href="video/Erasmus_Helper_demo.mp4"><img src="video/screenshots/02_home_topics.png" alt="Click to watch the demo video" width="760"></a>
+
+**[▶ Watch the demo video](video/Erasmus_Helper_demo.mp4)** (2.5 minutes, MP4). It shows the welcome screen, the topic cards and sample questions, answers with their sources, a refusal with suggested topics and a warning for an unknown word.
+</div>
+
+All screenshots below are taken from the video and are in [`video/screenshots/`](video/screenshots/).
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/figures/screen_home.png" alt="Start screen"><br><b>Start screen.</b> Six topic cards, 43 sample questions and a short "how it works" guide.</td>
-    <td width="50%"><img src="docs/figures/screen_answer_overview.png" alt="Answer about where Rijeka is"><br><b>A clear answer.</b> The newest answer is always at the top, with its source.</td>
+    <td width="50%"><img src="video/screenshots/01_welcome.png" alt="Welcome screen"><br><b>1. Welcome.</b> An optional first name; nothing else is asked and the name is not saved.</td>
+    <td width="50%"><img src="video/screenshots/03_sample_questions.png" alt="Sample questions"><br><b>2. Not sure what to ask?</b> 43 sample questions in ten groups, one click each.</td>
   </tr>
   <tr>
-    <td><img src="docs/figures/screen_answer_bus.png" alt="Answer with a caution note"><br><b>Honest about conflicts.</b> When official sources disagree, a caution note says so.</td>
-    <td><img src="docs/figures/screen_warning.png" alt="Answer with a warning"><br><b>Careful when unsure.</b> Unknown words (here "password") trigger a warning, with other topics to click.</td>
+    <td><img src="video/screenshots/05_answer_rent.png" alt="Answer about rent prices"><br><b>3. A clear answer.</b> The passage, its topic, a green "Answer from an official source" label and the link.</td>
+    <td><img src="video/screenshots/06_answer_meals.png" alt="Answer about student meals"><br><b>4. More than one source.</b> When a passage combines sources, all of them are linked, with the date I checked the page.</td>
   </tr>
   <tr>
-    <td><img src="docs/figures/screen_refusal.png" alt="Refusal of an off-topic question"><br><b>Says "I don't know".</b> Off-topic questions are refused instead of guessed, with the closest topics as buttons.</td>
-    <td><img src="docs/figures/screen_welcome.png" alt="Welcome screen"><br><b>Welcome.</b> An optional first name; nothing else is asked.</td>
+    <td><img src="video/screenshots/08_refusal_suggested_topics.png" alt="Refusal with suggested topics"><br><b>5. Says "I don't know".</b> "What is the password for university wifi?" is refused instead of guessed, with three topics to click and the International Mobility Office e-mail.</td>
+    <td><img src="video/screenshots/09_warning_unknown_word.png" alt="Warning for an unknown word"><br><b>6. Careful when unsure.</b> "What is the weather like in Paris?" The guide knows nothing about "Paris", so the closest passage is shown with an orange warning.</td>
   </tr>
 </table>
 
-## 🚀 Try it in one minute (Windows)
-
-1. Install [Python 3.10 or newer](https://www.python.org/downloads/) and tick **"Add Python to PATH"**.
-2. Download this repository (green **Code** button → **Download ZIP**) and unzip it.
-3. Double-click **`start_chatbot.bat`**. The chatbot opens in your browser.
-
-Prefer the terminal? Run `py -m pip install -r requirements.txt` and then `py -m streamlit run app.py` (on macOS or Linux use `python3`).
+---
 
 ## ⚙️ How it works
 
-<img src="docs/figures/fig1_architecture.png" alt="Architecture of the Erasmus Helper" width="820">
+### The big picture
 
-| The chatbot... | When |
-|---|---|
-| ✅ **answers** with the passage and its source | the best match is strong enough (or every topic word of a short question is in the passage) |
-| 🤔 **warns** and shows the closest passage | the question has words that never appear in the knowledge base |
-| 🙅 **refuses** and points to the International Mobility Office | nothing in the knowledge base matches well |
+```mermaid
+flowchart TD
+    subgraph prep ["Prepared once"]
+        direction LR
+        S["65 official sources<br/>university, student centre,<br/>city, tourist board, transport"] -->|"summarised by hand"| KB["kb.json<br/>108 passages<br/>title, text, keywords,<br/>source, caution note"]
+        KB --> TP["Text preparation<br/>lower case, no accents,<br/>stop words, light stemming"]
+        TP --> IDX["Three indexes<br/>BM25 · TF-IDF ·<br/>character n-grams"]
+    end
+    subgraph live ["For every question"]
+        direction LR
+        Q["🧑‍🎓 Student question<br/>web app or terminal"] --> ST["Small talk rules<br/>+ same text preparation"]
+        ST --> R["Rank all passages,<br/>check best score<br/>and unknown words"]
+    end
+    IDX --> R
+    R --> A["✅ Answer<br/>passage + source link<br/>+ caution note"]
+    R --> W["🤔 Warning<br/>closest passage<br/>+ 2 other topics"]
+    R --> X["🙅 Refusal<br/>3 suggested topics<br/>+ Mobility Office"]
+```
 
-Three search methods are written in plain Python, with no compiled libraries: **BM25**, **TF-IDF** on words and **TF-IDF on character n-grams**. You can switch between them in the sidebar.
+### From a question to a reply
 
-## 📊 Results at a glance
+This is exactly what `retriever.py` (the `decide` function) and `app.py` do with every message:
 
-On 30 held-out questions that were frozen before the final changes (first run):
+```mermaid
+flowchart TD
+    Q(["Student sends a question"]) --> SM{"Small talk only?<br/>hi · thanks · bye · what can you do"}
+    SM -->|yes| SR["👋 Short friendly reply"]
+    SM -->|no| CITY{"Only names the city,<br/>or asks how to get there<br/>or what it costs?"}
+    CITY -->|yes| FIX["📍 Fixed passage:<br/>city overview, travel<br/>or living costs"]
+    CITY -->|no| SCORE["Prepare the text, score all<br/>passages, take the best one"]
+    SCORE --> T{"Best score ≥ threshold?"}
+    T -->|yes| U{"Words that are not<br/>in the knowledge base?"}
+    U -->|yes| WARN["🤔 Warning + closest passage<br/>+ 2 other topics"]
+    U -->|no| ANS["✅ Answer: passage, source link,<br/>caution note if any"]
+    T -->|no| FULL{"No unknown words, and every<br/>topic word in the best passage?"}
+    FULL -->|yes| ANS
+    FULL -->|no| REF["🙅 Refusal + 3 suggested topics<br/>+ International Mobility Office"]
+```
+
+**Why the "unknown words" check?** A question like *"What is the Wi-Fi password in the library?"* shares the words "Wi-Fi" and "library" with the guide, so the score can be high. But "password" appears nowhere in the knowledge base, so the passage is probably only about a related topic. The chatbot then warns instead of answering with confidence.
+
+**Why caution notes?** While building the knowledge base I found places where official documents disagree (for example 24 or 48 hours for address registration, two different tax-office addresses, two different bus pass prices). Nine passages carry a yellow caution note that says so, instead of hiding the conflict.
+
+---
+
+## 🧠 The approach: why keyword search and not an AI model
+
+The course material shows a Streamlit chatbot that searches web articles and, when it finds nothing, lets a large language model (Gemini) answer. I chose a different design on purpose:
+
+| Question | My choice | Why |
+|---|---|---|
+| Generate text or show existing text? | **Show existing text (retrieval only)** | A language model can sound sure and still be wrong. For an Erasmus student, a wrong visa date is worse than no answer. |
+| What if nothing matches? | **Refuse and point to a person** | An honest "I don't know" keeps trust; the pilot students trusted the answers *because* they showed a source. |
+| Which search? | **BM25, TF-IDF and character n-grams, compared** | The vocabulary is small and specific (OIB, Learning Agreement, Autotrolej, X-card). A rare word like "OIB" should decide the result; a common word like "student" should count very little. |
+| Which libraries? | **Plain Python only** | Windows Smart App Control blocked the usual machine-learning libraries on my laptop. I rewrote the formulas myself and checked that the results were identical. |
+| Can I explain an answer? | **Yes, for every answer** | I can see which words matched and why, and explain it to a student or to the university. |
+
+The three methods in one line each:
+
+- **TF-IDF:** a word counts more when it is frequent in a passage and rare in the whole knowledge base.
+- **BM25:** like TF-IDF, but repeated words saturate and long passages are normalised. This is the standard ranking function of search engines.
+- **Character n-grams:** compares pieces of words, so "monthly" can still match "month".
+
+You can switch between them in the sidebar of the web app (**Search settings**).
+
+---
+
+## 🛠️ How I built it, step by step
+
+```mermaid
+timeline
+    title Erasmus Helper in five stages
+    Stage 1 · First version : 49 passages from 4 University of Rijeka documents : TF-IDF vs BM25 on 44 + 8 questions
+    Stage 2 · Bigger knowledge base : 74 passages with keyword lists : caution notes where sources disagree : rewrite in plain Python
+    Stage 3 · Honest when unsure : warning for unknown words : third method, character n-grams : 👍/👎 feedback buttons : frozen held-out test
+    Stage 4 · Fixes from real use : Where is Rijeka fix and short-question rule : pilot test with 6 students : clearer not-sure message and suggested topics : new design and small talk
+    Stage 5 · More of student life : 108 passages from 65 sources : 40 + 12 new test questions
+```
+
+<p align="center"><img src="docs/figures/fig_build_stages.png" alt="The chatbot at different stages" width="760"><br><i>(a) an earlier start page · (b) an earlier answer with a caution note and the first refusal message · (c) the warning for an unknown word and the feedback buttons · (d) the final design</i></p>
+
+---
+
+## 🧪 How it was tested
+
+I tested the chatbot in two ways: with my own question sets, and with real students.
+
+```mermaid
+flowchart LR
+    D["Development set<br/>78 valid + 16 off-topic<br/><i>used to improve the system</i>"] --> H["Held-out set<br/>30 valid + 16 off-topic<br/><i>frozen, run once at the end</i>"]
+    H --> B["Beginner questions<br/>15 valid + 6 off-topic<br/><i>before/after a fix</i>"]
+    B --> P["Pilot test<br/>6 students + Google Form"]
+    P --> E["Expansion test<br/>40 valid + 12 off-topic<br/><i>written before the new passages</i>"]
+```
+
+### 1. Held-out questions: the most honest numbers
+
+30 valid and 16 off-topic questions, written and frozen before the final changes, never used for any decision (first run, 75 passages):
 
 | Method | Correct passage first | Correct passage in top 3 | Off-topic questions answered with confidence |
 |---|---|---|---|
@@ -69,19 +188,23 @@ On 30 held-out questions that were frozen before the final changes (first run):
 | **BM25** | **29/30** | **30/30** | **0/16** |
 | Character n-grams | 28/30 | 30/30 | 0/16 |
 
-### Pilot test with six students
+No off-topic question got a confident answer. The price is that some valid questions were refused or got a warning: the system is careful on purpose.
 
-Six students (3 Erasmus, 2 local, 1 other international) tried the chatbot and filled in an anonymous form. All six gave consent.
+### 2. Pilot test with six students
+
+Six students (3 Erasmus, 2 local, 1 other international) tried the chatbot and filled in an [anonymous Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdgFRZOhyJs2mDYsgUMjmmrLOcQr1sx7Xehui9F8FJEHXHVWg/viewform). All six gave consent for their answers to be used.
 
 <p align="center"><img src="docs/figures/fig6_ratings.png" width="640" alt="Mean ratings from the pilot test"></p>
 
-All six fully trusted the answers because they show the official source. The "not sure" message was the weakest point (3.5 of 5). For the open questions the testers had a printed list of example answers, so those answers are not independent.
+- **Trust: 5.0 / 5.** All six fully trusted the answers *because they showed an official source*.
+- **Easy to use: 4.67 · Useful: 4.67 · Would use it: 4.33.**
+- **The weakest point: the "not sure" message (3.5 / 5).** So I rewrote it, added clickable topic suggestions, and made short questions like "How do I get to Rijeka?" and "Is Rijeka expensive?" find the right passage. The held-out results did not change.
 
-After the pilot I made the "not sure" message clearer, added clickable topic suggestions, and made short questions such as "How do I get to Rijeka?" and "Is Rijeka expensive?" find the right passage. The held-out results did not change.
+To be transparent: for the open questions the testers had a printed list of example answers, so those answers are not independent. Six students make this a small pilot, not a full usability study.
 
-### A bigger knowledge base (108 passages)
+### 3. A bigger knowledge base (108 passages)
 
-In a last step I extended the guide from 75 to 108 passages (culture, sport, food, events, markets, student jobs and daily life; 41 more official or reputable sources, each with the date I checked it). Before the research I wrote and froze 40 new questions and 12 new off-topic questions (`tests_expansion.json`). Thresholds and methods were not changed.
+In the last stage I extended the guide from 75 to 108 passages (culture, sport, food, events, markets, student jobs and daily life; 41 more official or reputable sources, each with the date I checked it). Before the research I wrote and froze 40 new questions and 12 new off-topic questions. Thresholds and methods were not changed.
 
 | Method | New questions: Top-1 | New: correct shown / off-topic answered | Held-out Top-1 (before → after) | Held-out off-topic answered (before → after) |
 |---|---|---|---|---|
@@ -89,125 +212,127 @@ In a last step I extended the guide from 75 to 108 passages (culture, sport, foo
 | BM25 | 37/40 | 37 / 3 of 12 | 29 → 27 | 0 → 1 |
 | Character n-grams | 37/40 | 36 / 0 of 12 | 28 → 27 | 0 → 1 |
 
-The bigger guide answers far more student questions, but it is less strict: each method lost one or two held-out questions, and a few off-topic questions (for example "Who won the football World Cup in 2018?") now get a confident answer. I kept the bigger guide and report the drop instead of tuning on the test questions. The results of the 75-passage version are kept in `results_before_expansion/`.
+The bigger guide answers far more student questions, but it is less strict. I kept it and report the drop honestly instead of tuning on the test questions. The 75-passage results are kept in `results_before_expansion/`.
 
 **Tried the chatbot? Please leave feedback:** [anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdgFRZOhyJs2mDYsgUMjmmrLOcQr1sx7Xehui9F8FJEHXHVWg/viewform)
 
-The full evaluation, including what still fails, is in the seminar paper in [`docs/`](docs/) and in the sections below.
+<details>
+<summary><b>Reproduce every number (evaluation commands)</b></summary>
+
+```powershell
+py evaluate.py --keep-thresholds        # development set, keeps the saved thresholds
+py evaluate.py tests_heldout.json       # held-out set (46 questions)
+py evaluate.py tests_beginner.json      # beginner questions (before/after only)
+py evaluate.py tests_expansion.json     # questions for the 108-passage guide
+py test_smalltalk.py                    # checks that no test question is caught by small talk
+```
+
+- The script reports Top-1, Top-3, MRR, the decisions (answer, warning, refuse) and failure examples.
+- Running `py evaluate.py` **without** `--keep-thresholds` chooses the thresholds again and overwrites `results.json`, which the apps read. Use it only if you want new thresholds.
+- `results-heldout-run1.json` is the first held-out run (74 passages); `results-paper-baseline.json` is the first version (49 passages, 44 + 8 questions).
+- The keyword lists for the first 49 passages were added after the first evaluation, so the development results on those questions are optimistic. The held-out numbers are the fair ones.
+
+</details>
 
 ---
 
-## Features
+## 🚀 Quick start (Windows)
 
-- Works locally after installation; no API key or account is required.
-- Offers a Streamlit chat interface and a simple command-line interface.
-- Provides quick-start cards plus 43 clickable sample questions grouped by topic, conversation controls, and visible source-conflict notes in the web interface.
-- Opens with an optional name prompt; the name is used only to personalize the current chat session.
-- Includes three retrieval methods implemented in plain Python: BM25, TF-IDF on words, and TF-IDF on character n-grams (parts of words).
-- Shows a warning instead of a confident answer when the question contains words that never appear in the knowledge base.
-- Has 👍/👎 buttons and saves every question, answer decision and feedback to `feedback_log.csv` for user testing.
-- Refuses questions when the best match falls below the selected method's threshold, unless every topic word of a short question appears in the best passage.
-- Answers questions that only name the city ("Where is Rijeka?", "Tell me about Rijeka") with a short city overview.
-- Shows the newest answer at the top of the page and scrolls to it, so you never have to search for the answer.
-- Includes a reproducible evaluation set and script for comparing retrieval quality.
+**Easiest way:**
 
-## Run the web app
+1. Install [Python 3.10 or newer](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"**.
+2. Download this repository (green **Code** button → **Download ZIP**) and unzip it.
+3. Double-click **`start_chatbot.bat`**. The chatbot opens in your browser.
 
-1. Install Python 3.10 or newer.
-2. Install the web interface dependency:
+**From PowerShell:**
 
-   ```bash
-   py -m pip install -r requirements.txt
-   ```
+```powershell
+cd erasmus-helper-rijeka
+py -m pip install -r requirements.txt
+py -m streamlit run app.py      # web app in the browser
+py chat.py                      # or: simple chat in the terminal (type quit to exit)
+```
 
-   On macOS or Linux, use `python3 -m pip install -r requirements.txt`.
+On macOS or Linux, use `python3` instead of `py`.
 
-3. Start the app from this folder:
-
-   ```bash
-   py -m streamlit run app.py
-   ```
-
-   On macOS or Linux, use `python3 -m streamlit run app.py`.
-
-To use the terminal interface instead, run `py chat.py` (or `python3 chat.py`). Type `quit` to exit.
-
-## Evaluate retrieval
-
-Run `py evaluate.py` (or `python3 evaluate.py`) to compare the three methods on the development questions in `tests.json`. The script reports Top-1, Top-3, MRR, answer decisions (answer, warning, refuse) and failure examples, chooses the refusal thresholds and writes `results.json`.
-
-Run `py evaluate.py tests_heldout.json` to test the frozen system on the 46 held-out questions. These questions were written before the last changes and never used for any choice. The result is written to `results-heldout.json`.
-
-Run `py evaluate.py tests_expansion.json` for the 40 + 12 questions written before the knowledge base was extended to 108 passages; the result is written to `results-expansion.json`.
-
-Run `py evaluate.py tests_beginner.json` for the 21 beginner questions (15 answerable, 6 off-topic) written on 8 December 2026 after a tester asked "Where is Rijeka?" and got a refusal. They were written before the fix, but the fix was made with them in view, so they show the before/after change and are not an unbiased test. The result is written to `results-beginner.json`. The first held-out run, before this fix, is kept in `results-heldout-run1.json`.
-
-After the city overview passage (kb75) and the two new rules were added, the thresholds were not chosen again: `py evaluate.py --keep-thresholds` re-runs the development questions with the thresholds already in `results.json`.
-
-Running the evaluation without `--keep-thresholds` replaces the thresholds in `results.json`. The web app and the terminal app read their refusal thresholds from this file, so re-running the evaluation can change when the chatbot refuses.
-
-The saved `results.json` belongs to the final version (108 passages; 78 answerable and 16 out-of-scope development questions). The same files for the 75-passage version are in `results_before_expansion/`. The results of the first version (49 passages, 44 + 8 questions) are kept in `results-paper-baseline.json` for comparison. Each test question has a `set` label (`v1`, `v1-moved` or `v2`), and the script also reports results per set.
-
-## Project files
-
-| File | Purpose |
-|---|---|
-| `app.py` | Streamlit chat interface |
-| `chat.py` | Terminal chat interface |
-| `retriever.py` | Plain-Python BM25, TF-IDF and character n-gram retrieval |
-| `kb.json` | Knowledge base and official source links |
-| `tests.json` | Development set: 78 answerable and 16 out-of-scope questions |
-| `tests_heldout.json` | Held-out set: 30 answerable and 16 out-of-scope questions |
-| `results-heldout.json` | Results on the held-out set (second run, after kb75) |
-| `results-heldout-run1.json` | First held-out run (74 passages) |
-| `tests_beginner.json` | Beginner questions: 15 answerable and 6 out-of-scope |
-| `results-beginner.json` | Results on the beginner questions |
-| `tests_expansion.json` | Questions for the bigger knowledge base: 40 answerable and 12 out-of-scope, written before the new passages |
-| `results-expansion.json` | Results on those questions |
-| `results_before_expansion/` | Development, held-out and beginner results of the 75-passage version |
-| `smalltalk.py` / `test_smalltalk.py` | Greetings and small talk, and their check |
-| `feedback_log.csv` | Created when the web app is used; one line per question and per 👍/👎 |
-| `evaluate.py` | Retrieval and refusal evaluation |
-| `results.json` | Saved evaluation results and refusal thresholds |
-| `results-paper-baseline.json` | Results of the first version (49 passages) |
-| `requirements.txt` | Dependency for the web interface |
-
-## How answers are selected
-
-Greetings, thanks, goodbyes and questions such as "What can you do?" get a short friendly reply from `smalltalk.py` without a search, and a greeting at the start of a real question ("Hi, where is the dormitory?") is removed before the search. Run `py test_smalltalk.py` to check that none of the 217 test questions is caught by these rules.
-
-The retriever normalizes the question and knowledge-base passages (title, text and a short keyword list of synonyms for each passage), ranks passages with the selected method, and returns the highest-ranked match. A question that only names the city gets the overview passage. A short city question about travel or cost ("How do I get to Rijeka?", "Is Rijeka expensive?") gets the passage marked with that `intent` in `kb.json` (added after the pilot test). If the score is below the method's threshold and the question is short, the chatbot still answers when every topic word of the question is in the best passage and none of its words is unknown. Otherwise, if the score is below the threshold, the chatbot says it has no reliable answer, offers the three closest topics as buttons, and gives the International Mobility Office e-mail. If the score is high enough but the question contains words that never appear in the knowledge base (for example "password"), it shows the closest passage with a warning and two other topics as buttons. Otherwise, it shows the passage and its official source. Related passages can also be opened for comparison.
-
-The knowledge base contains 108 short summaries from University of Rijeka and Student Centre Rijeka resources, city and tourism pages, nature parks, sports and culture institutions, and transport providers (65 sources). The summaries are not university-approved. Some official resources contain conflicting details, including address-registration deadlines, the OIB office address, and student bus prices and requirements; the chatbot flags those conflicts and directs students to confirm current requirements with the relevant office. Newly added source links display when the page was checked.
-
-## Sources by topic
-
-- **University and student services:** [University of Rijeka](https://uniri.hr/) and [Student Centre Rijeka](https://scri.uniri.hr/)
-- **Student meals and activities:** [SCRI dining](https://scri.uniri.hr/prehrana/), [daily menus](https://app.scri.hr/marende?page=1), and [student activities](https://scri.uniri.hr/slobodno-vrijeme/aktivnosti-za-sve/)
-- **Places, food, beaches and culture:** [Visit Rijeka](https://visitrijeka.hr/en/) and the [City of Rijeka](https://www.rijeka.hr/en/)
-- **Local transport:** [Autotrolej](https://www.autotrolej.hr/en/routes/) and University of Rijeka student guidance
-- **Regional trips:** [HŽ Passenger Transport](https://hzpp.hr/en/timetable), [Arriva Croatia](https://www.arriva.com.hr/en-us/routes), and [Jadrolinija](https://www.jadrolinija.hr/en/homepage)
-
-Menus, events, prices, opening hours and transport schedules can change. The chatbot links to the provider's current page for those details. ESN Rijeka's events page was unavailable when checked, so new event answers use current SCRI and Visit Rijeka sources instead.
-
-## User test
+<details>
+<summary><b>Running a user test with other students</b></summary>
 
 1. Start the app with `py -m streamlit run app.py`. Streamlit prints a Local URL and a Network URL.
 2. Testers on the same Wi-Fi can open the Network URL on their phone or laptop. (If the university Wi-Fi blocks this, let them use your laptop.)
 3. Each tester asks at least five questions in their own words and presses 👍 or 👎 after each answer.
-4. All questions and feedback are saved in `feedback_log.csv` in this folder. Delete the file before the test so it only contains the test.
+4. Questions, decisions and feedback are saved in `feedback_log.csv` (names are not saved). Delete the file before the test so it only contains the test.
 
-For testers in other places, the app can be put online for free with Streamlit Community Cloud (it needs a GitHub account and this folder in a GitHub repository). Open the app address with `?admin=1` at the end to see a "Download test log" button in the sidebar. Files on the cloud server can be lost when the app restarts or sleeps, so download the log right after the test.
+The app can also be put online for free with Streamlit Community Cloud. Add `?admin=1` to the address to get a "Download test log" button in the sidebar, and download the log right after the test, because cloud files can be lost when the app sleeps.
 
-## Limitations
+</details>
 
-- BM25 and TF-IDF match words rather than meaning, so unfamiliar wording can lead to a weak result.
-- The bigger knowledge base (108 passages) is less strict: a few off-topic questions with words from the new topics now get a confident answer, and each method lost one or two held-out questions.
-- The evaluation questions were written by the project author and are a small sample; results may not reflect how other students phrase questions.
-- The keyword lists for the first 49 passages were added after the first evaluation, partly to fix its failures, so the results on those 44 questions are optimistic. The 33 newer questions are a fairer measure.
-- The summaries and source documents can become outdated. Check the linked official source for current rules, prices, and deadlines.
-- The chatbot is currently English-only and does not cover every faculty-specific question.
+---
 
-## 📄 Documents
+## 📁 Project structure
 
-The seminar paper and all figures are in the [`docs`](docs/) folder. Testers can find simple instructions in [`HOW_TO_RUN.txt`](HOW_TO_RUN.txt).
+```
+erasmus-helper-rijeka/
+├── app.py                  # Streamlit web app: cards, answers, feedback log
+├── retriever.py            # text preparation, BM25 / TF-IDF / n-grams, decide()
+├── smalltalk.py            # greetings, thanks, goodbyes, "what can you do?"
+├── chat.py                 # the same logic as a terminal chat
+├── evaluate.py             # runs the test sets, chooses thresholds, writes results
+├── kb.json                 # knowledge base: 108 passages + 65 sources with links
+├── tests*.json             # development, held-out, beginner and expansion questions
+├── results*.json           # saved results and refusal thresholds
+├── start_chatbot.bat       # one double-click to install and start (Windows)
+├── docs/                   # seminar paper (Word) and all figures
+└── video/                  # demo video, screenshots from it, paper as PDF
+```
+
+```mermaid
+flowchart LR
+    APP["app.py<br/>web page"] --> SMALL["smalltalk.py"]
+    APP --> RET["retriever.py"]
+    CHAT["chat.py<br/>terminal"] --> SMALL
+    CHAT --> RET
+    EVAL["evaluate.py"] --> RET
+    RET --> KB[("kb.json")]
+    EVAL --> RES[("results.json<br/>thresholds")]
+    RES --> APP
+    RES --> CHAT
+    APP --> LOG[("feedback_log.csv")]
+```
+
+Because the knowledge base is a separate file, adding a new passage only means editing `kb.json`. No code has to change.
+
+---
+
+## 📚 Sources
+
+All 65 sources are listed with their links in `kb.json` and in Appendix D of the seminar paper. The main groups:
+
+- **University and student services:** [University of Rijeka](https://uniri.hr/) (Welcome Letter, Erasmus Key Data, International Student Guide, incoming Erasmus page) and [Student Centre Rijeka](https://scri.uniri.hr/)
+- **Student meals and activities:** [SCRI dining](https://scri.uniri.hr/prehrana/), [daily menus](https://app.scri.hr/marende?page=1) and [student activities](https://scri.uniri.hr/slobodno-vrijeme/aktivnosti-za-sve/)
+- **Places, food, beaches and culture:** [Visit Rijeka](https://visitrijeka.hr/en/) and the [City of Rijeka](https://www.rijeka.hr/en/)
+- **Local transport:** [Autotrolej](https://www.autotrolej.hr/en/routes/)
+- **Regional trips:** [HŽ Passenger Transport](https://hzpp.hr/en/timetable), [Arriva Croatia](https://www.arriva.com.hr/en-us/routes) and [Jadrolinija](https://www.jadrolinija.hr/en/homepage)
+
+The summaries are my own and are **not approved by the university**. Menus, events, prices, opening hours and timetables change, so the chatbot always links to the provider's current page.
+
+---
+
+## ⚠️ Limitations
+
+- BM25 and TF-IDF match **words, not meaning**, so unusual wording can lead to a weak result or a refusal.
+- The bigger knowledge base (108 passages) is **less strict**: a few off-topic questions now get a confident answer, and each method lost one or two held-out questions.
+- I wrote the knowledge base and all test questions myself, so the tests are **not independent** of me.
+- The pilot test is **small** (six students), and the open answers were steered by a list of examples.
+- The chatbot is **English only** and does not cover every faculty-specific question.
+- Sources can become **outdated**: always check the linked page for current rules, prices and deadlines.
+
+---
+
+<div align="center">
+
+**Seminar project** · Business Communication and Communication Technologies · Faculty of Informatics and Digital Technologies (FIDIT), University of Rijeka · 2026
+
+[📄 Seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [📝 Word version](docs/Seminar_Paper_Erasmus_Helper_Rijeka.docx) · [▶ Demo video](video/Erasmus_Helper_demo.mp4) · [📋 Simple instructions for testers](HOW_TO_RUN.txt)
+
+</div>
