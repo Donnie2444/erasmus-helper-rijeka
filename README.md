@@ -10,8 +10,13 @@
 ![No API key](https://img.shields.io/badge/API%20key-not%20needed-555555)
 ![Knowledge base](https://img.shields.io/badge/knowledge%20base-108%20passages%20%C2%B7%2065%20sources-F08A24)
 ![Pilot test](https://img.shields.io/badge/pilot%20test-6%20students-8E44AD)
+[![Live app](https://img.shields.io/badge/live%20app-open-E8590C?logo=streamlit&logoColor=white)](https://erasmus-rijeka-guide.streamlit.app)
 
 <img src="docs/figures/demo.gif" alt="Clicking a sample question and getting the answer at the top of the page" width="820">
+
+## [🌐 Try it online — no installation](https://erasmus-rijeka-guide.streamlit.app)
+
+<sub>Live at <a href="https://erasmus-rijeka-guide.streamlit.app">erasmus-rijeka-guide.streamlit.app</a> (Streamlit Community Cloud). If it has been asleep, the first load takes about 30 seconds.</sub>
 
 ### [▶ Watch the 2.5-minute demo video](video/Erasmus_Helper_demo.mp4) · [📄 Read the seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [🚀 Run it yourself](#-quick-start-windows)
 
@@ -48,7 +53,7 @@ Erasmus Helper puts those answers in one place. It **never invents text**. It fi
 | 📚 **Knowledge** | 108 short passages written by hand from 65 sources |
 | 🔎 **Search** | BM25, TF-IDF and character n-grams, written in plain Python |
 | 🛡️ **Safety** | Three possible responses: answer, warning or refusal |
-| 💻 **Runs on** | Any ordinary laptop. No account, no API key, no internet needed after installation |
+| 💻 **Runs on** | [Online in any browser](https://erasmus-rijeka-guide.streamlit.app), or on any ordinary laptop (no internet needed after installation). No account, no API key |
 
 ---
 
@@ -180,7 +185,7 @@ flowchart LR
 
 ### 1. Held-out questions: the most honest numbers
 
-30 valid and 16 off-topic questions, written and frozen before the final changes, never used for any decision (first run, 75 passages):
+30 valid and 16 off-topic questions, written and frozen before the final changes, never used for any decision (first run, before the knowledge base grew to 108 passages):
 
 | Method | Correct passage first | Correct passage in top 3 | Off-topic questions answered with confidence |
 |---|---|---|---|
@@ -238,6 +243,8 @@ py test_smalltalk.py                    # checks that no test question is caught
 
 ## 🚀 Quick start (Windows)
 
+> **Just want to try it?** Open the live version at **https://erasmus-rijeka-guide.streamlit.app**. The steps below are for running it on your own computer.
+
 **Easiest way:**
 
 1. Install [Python 3.10 or newer](https://www.python.org/downloads/) and tick **"Add python.exe to PATH"**.
@@ -258,12 +265,12 @@ On macOS or Linux, use `python3` instead of `py`.
 <details>
 <summary><b>Running a user test with other students</b></summary>
 
-1. Start the app with `py -m streamlit run app.py`. Streamlit prints a Local URL and a Network URL.
-2. Testers on the same Wi-Fi can open the Network URL on their phone or laptop. (If the university Wi-Fi blocks this, let them use your laptop.)
+1. The simplest way: send testers the live link, https://erasmus-rijeka-guide.streamlit.app. They need only a browser.
+2. Or run it yourself with `py -m streamlit run app.py`. Streamlit prints a Local URL and a Network URL, and testers on the same Wi-Fi can open the Network URL on their phone or laptop. (If the university Wi-Fi blocks this, let them use your laptop.)
 3. Each tester asks at least five questions in their own words and presses 👍 or 👎 after each answer.
-4. Questions, decisions and feedback are saved in `feedback_log.csv` (names are not saved). Delete the file before the test so it only contains the test.
+4. On your own computer, questions, decisions and feedback are saved in `feedback_log.csv` (names are not saved). Delete the file before the test so it only contains the test.
 
-The app can also be put online for free with Streamlit Community Cloud. Add `?admin=1` to the address to get a "Download test log" button in the sidebar, and download the log right after the test, because cloud files can be lost when the app sleeps.
+On the live version (Streamlit Community Cloud) the log is temporary. Add `?admin=1` to the address to get a "Download test log" button in the sidebar, and download the log right after the test, because cloud files can be lost when the app sleeps.
 
 </details>
 
@@ -333,6 +340,6 @@ The summaries are my own and are **not approved by the university**. Menus, even
 
 **Seminar project** · Business Communication and Communication Technologies · Faculty of Informatics and Digital Technologies (FIDIT), University of Rijeka · 2026
 
-[📄 Seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [📝 Word version](docs/Seminar_Paper_Erasmus_Helper_Rijeka.docx) · [▶ Demo video](video/Erasmus_Helper_demo.mp4) · [📋 Simple instructions for testers](HOW_TO_RUN.txt)
+[📄 Seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [📝 Word version](docs/Seminar_Paper_Erasmus_Helper_Rijeka.docx) · [▶ Demo video](video/Erasmus_Helper_demo.mp4) · [📋 Simple instructions to try it](HOW_TO_RUN.txt)
 
 </div>
