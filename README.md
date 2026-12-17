@@ -12,13 +12,24 @@
 ![Pilot test](https://img.shields.io/badge/pilot%20test-6%20students-8E44AD)
 [![Live app](https://img.shields.io/badge/live%20app-open-E8590C?logo=streamlit&logoColor=white)](https://erasmus-rijeka-guide.streamlit.app)
 
-<img src="docs/figures/demo.gif" alt="Clicking a sample question and getting the answer at the top of the page" width="820">
-
 ## [🌐 Try it online — no installation](https://erasmus-rijeka-guide.streamlit.app)
 
 <sub>Live at <a href="https://erasmus-rijeka-guide.streamlit.app">erasmus-rijeka-guide.streamlit.app</a> (Streamlit Community Cloud). If it has been asleep, the first load takes about 30 seconds.</sub>
 
 ### [▶ Watch the 2.5-minute demo video](video/Erasmus_Helper_demo.mp4) · [📄 Read the seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [🚀 Run it yourself](#-quick-start-windows)
+
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>📚 108</h2>passages from<br><b>65 official sources</b></td>
+    <td align="center" width="25%"><h2>🎯 30/30</h2>held-out questions with the<br><b>right passage in the top 3</b></td>
+    <td align="center" width="25%"><h2>🆕 37/40</h2>new student-life questions<br><b>answered with the right passage first</b></td>
+    <td align="center" width="25%"><h2>🤝 5.0/5</h2>trust from the<br><b>pilot test with 6 students</b></td>
+  </tr>
+</table>
+
+<sub>Numbers for the final version with BM25. Details and the less good numbers are in <a href="#-how-it-was-tested">How it was tested</a>.</sub>
 
 </div>
 
@@ -27,6 +38,7 @@
 ## Contents
 
 - [Why I built this](#-why-i-built-this)
+- [Try these questions](#-try-these-questions)
 - [Demo video and screenshots](#-demo-video-and-screenshots)
 - [How it works](#%EF%B8%8F-how-it-works)
 - [The approach: why keyword search and not an AI model](#-the-approach-why-keyword-search-and-not-an-ai-model)
@@ -36,6 +48,7 @@
 - [Project structure](#-project-structure)
 - [Sources](#-sources)
 - [Limitations](#%EF%B8%8F-limitations)
+- [How this repository connects to my seminar paper](#-how-this-repository-connects-to-my-seminar-paper)
 
 ---
 
@@ -43,7 +56,7 @@
 
 When I arrived in Rijeka as an Erasmus student, I had many small but important questions. Where do I register my address? How do I get a student bus pass? What does the police need for the residence permit? Where can I eat cheaply?
 
-The answers existed, but they were spread over long PDF documents and many websites, and sometimes two official documents even said different things. For me this is a **communication problem** as much as a technical one: the university has sent the information, but students do not find it at the moment they need it.
+The answers existed, but they were spread over long PDF documents and many websites, and sometimes two official documents even said different things. For me this is a **communication problem** as much as a technical one: the university has sent the information, but students do not find it at the moment they need it. In my seminar paper (Chapter 6) I look at the chatbot as a new **communication channel** between the university and its students: it does not replace the Mobility Office, it helps students find the official message and then points them to a person when it cannot help.
 
 Erasmus Helper puts those answers in one place. It **never invents text**. It finds the best matching passage from official university, student-centre, city, tourist-board and transport sources, and it **always shows the link**, so every student can check the answer.
 
@@ -54,6 +67,20 @@ Erasmus Helper puts those answers in one place. It **never invents text**. It fi
 | 🔎 **Search** | BM25, TF-IDF and character n-grams, written in plain Python |
 | 🛡️ **Safety** | Three possible responses: answer, warning or refusal |
 | 💻 **Runs on** | [Online in any browser](https://erasmus-rijeka-guide.streamlit.app), or on any ordinary laptop (no internet needed after installation). No account, no API key |
+
+---
+
+## 💬 Try these questions
+
+Copy one into the [live app](https://erasmus-rijeka-guide.streamlit.app) and see what happens:
+
+| Question | What the chatbot does |
+|---|---|
+| *What is OIB and how do I get it?* | ✅ **Answer.** Where to apply and what to bring, from the university's Welcome Letter, with the source link. |
+| *How do I get a student bus pass?* | ✅ **Answer.** What to bring and where to get the application (the Autotrolej office), with the source link. |
+| *Where can I eat cheap student meals?* | ✅ **Answer.** The Student Centre restaurants and subsidised meals, with a link to today's menus. |
+| *What is the weather like in Paris?* | 🤔 **Warning.** The guide knows nothing about "Paris", so it shows the closest passage (weather in Rijeka) and says it is not sure. |
+| *What is the password for university wifi?* | 🙅 **Refusal.** It does not guess. It suggests three topics and gives the International Mobility Office e-mail. |
 
 ---
 
@@ -336,7 +363,29 @@ The summaries are my own and are **not approved by the university**. Menus, even
 
 ---
 
+## 📖 How this repository connects to my seminar paper
+
+The full paper is in [`video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf`](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) (Word version in [`docs/`](docs/Seminar_Paper_Erasmus_Helper_Rijeka.docx)). This table shows where each chapter can be found in the code and in this README.
+
+| Paper chapter | In this repository |
+|---|---|
+| 1. Introduction | [Why I built this](#-why-i-built-this) |
+| 2. Background and related work | [The approach](#-the-approach-why-keyword-search-and-not-an-ai-model) |
+| 3. System design | [How it works](#%EF%B8%8F-how-it-works), [How I built it](#%EF%B8%8F-how-i-built-it-step-by-step), `retriever.py`, `app.py`, `kb.json` |
+| 4. Evaluation method | `evaluate.py` and the `tests*.json` files |
+| 5. Results | [How it was tested](#-how-it-was-tested) and the `results*.json` files |
+| 6. The chatbot as a communication channel | [Why I built this](#-why-i-built-this), the refusal message that points to the Mobility Office |
+| 7. Discussion and 8. Limitations | [Limitations](#%EF%B8%8F-limitations) |
+| 9. Conclusion | The [live app](https://erasmus-rijeka-guide.streamlit.app) and the [demo video](video/Erasmus_Helper_demo.mp4) |
+| Appendix A. How to run the chatbot | [Quick start](#-quick-start-windows) and [`HOW_TO_RUN.txt`](HOW_TO_RUN.txt) |
+| Appendix B. Feedback form | [Anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdgFRZOhyJs2mDYsgUMjmmrLOcQr1sx7Xehui9F8FJEHXHVWg/viewform) |
+| Appendix D. Sources | [Sources](#-sources) and the `sources` list in `kb.json` |
+
+---
+
 <div align="center">
+
+Made by **Adonay**, Erasmus student
 
 **Seminar project** · Business Communication and Communication Technologies · Faculty of Informatics and Digital Technologies (FIDIT), University of Rijeka · 2026
 
