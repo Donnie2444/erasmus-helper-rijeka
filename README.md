@@ -16,7 +16,7 @@
 
 <sub>Live at <a href="https://erasmus-rijeka-guide.streamlit.app">erasmus-rijeka-guide.streamlit.app</a> (Streamlit Community Cloud). If it has been asleep, the first load takes about 30 seconds.</sub>
 
-### [▶ Watch the 2.5-minute demo video](video/Erasmus_Helper_demo.mp4) · [📄 Read the seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [🚀 Run it yourself](#-quick-start-windows)
+### [▶ Watch the 2.5-minute demo video](https://youtu.be/XQeaQ-AvaiI) · [📄 Read the seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [🚀 Run it yourself](#-quick-start-windows)
 
 <br>
 
@@ -87,9 +87,9 @@ Copy one into the [live app](https://erasmus-rijeka-guide.streamlit.app) and see
 ## 🎬 Demo video and screenshots
 
 <div align="center">
-<a href="video/Erasmus_Helper_demo.mp4"><img src="video/screenshots/02_home_topics.png" alt="Click to watch the demo video" width="760"></a>
+<a href="https://youtu.be/XQeaQ-AvaiI"><img src="video/screenshots/02_home_topics.png" alt="Click to watch the demo video" width="760"></a>
 
-**[▶ Watch the demo video](video/Erasmus_Helper_demo.mp4)** (2.5 minutes, MP4). It shows the welcome screen, the topic cards and sample questions, answers with their sources, a refusal with suggested topics and a warning for an unknown word.
+**[▶ Watch the demo video](https://youtu.be/XQeaQ-AvaiI)** (2.5 minutes, MP4). It shows the welcome screen, the topic cards and sample questions, answers with their sources, a refusal with suggested topics and a warning for an unknown word.
 </div>
 
 All screenshots below are taken from the video and are in [`video/screenshots/`](video/screenshots/).
@@ -376,7 +376,7 @@ The full paper is in [`video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf`](video/Sem
 | 5. Results | [How it was tested](#-how-it-was-tested) and the `results*.json` files |
 | 6. The chatbot as a communication channel | [Why I built this](#-why-i-built-this), the refusal message that points to the Mobility Office |
 | 7. Discussion and 8. Limitations | [Limitations](#%EF%B8%8F-limitations) |
-| 9. Conclusion | The [live app](https://erasmus-rijeka-guide.streamlit.app) and the [demo video](video/Erasmus_Helper_demo.mp4) |
+| 9. Conclusion | The [live app](https://erasmus-rijeka-guide.streamlit.app) and the [demo video](https://youtu.be/XQeaQ-AvaiI) |
 | Appendix A. How to run the chatbot | [Quick start](#-quick-start-windows) and [`HOW_TO_RUN.txt`](HOW_TO_RUN.txt) |
 | Appendix B. Feedback form | [Anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdgFRZOhyJs2mDYsgUMjmmrLOcQr1sx7Xehui9F8FJEHXHVWg/viewform) |
 | Appendix D. Sources | [Sources](#-sources) and the `sources` list in `kb.json` |
@@ -389,6 +389,6 @@ Made by **Adonay**, Erasmus student
 
 **Seminar project** · Business Communication and Communication Technologies · Faculty of Informatics and Digital Technologies (FIDIT), University of Rijeka · 2026
 
-[📄 Seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [📝 Word version](docs/Seminar_Paper_Erasmus_Helper_Rijeka.docx) · [▶ Demo video](video/Erasmus_Helper_demo.mp4) · [📋 Simple instructions to try it](HOW_TO_RUN.txt)
+[📄 Seminar paper (PDF)](video/Seminar_Paper_Erasmus_Helper_Rijeka.pdf) · [📝 Word version](docs/Seminar_Paper_Erasmus_Helper_Rijeka.docx) · [▶ Demo video](https://youtu.be/XQeaQ-AvaiI) · [📋 Simple instructions to try it](HOW_TO_RUN.txt)
 
 </div>
